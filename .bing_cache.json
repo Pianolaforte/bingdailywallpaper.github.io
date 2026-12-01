@@ -1,4 +1,292 @@
 {
+  "EmperorAntarctica": {
+    "name": "EmperorAntarctica",
+    "urlbase": "/th?id=OHR.EmperorAntarctica_EN-US6872270978",
+    "date": "20261201",
+    "dateFormatted": "December 01, 2026",
+    "markets": [
+      {
+        "code": "en-US",
+        "name": "US",
+        "flag": "us"
+      },
+      {
+        "code": "en-GB",
+        "name": "UK",
+        "flag": "gb"
+      },
+      {
+        "code": "en-CA",
+        "name": "CA",
+        "flag": "ca"
+      },
+      {
+        "code": "de-DE",
+        "name": "DE",
+        "flag": "de"
+      },
+      {
+        "code": "fr-FR",
+        "name": "FR",
+        "flag": "fr"
+      },
+      {
+        "code": "it-IT",
+        "name": "IT",
+        "flag": "it"
+      },
+      {
+        "code": "es-ES",
+        "name": "ES",
+        "flag": "es"
+      },
+      {
+        "code": "pt-BR",
+        "name": "BR",
+        "flag": "br"
+      },
+      {
+        "code": "ja-JP",
+        "name": "JP",
+        "flag": "jp"
+      },
+      {
+        "code": "zh-CN",
+        "name": "CN",
+        "flag": "cn"
+      },
+      {
+        "code": "en-IN",
+        "name": "IN",
+        "flag": "in"
+      }
+    ],
+    "titles": {
+      "en-US": "Home of the emperors. Antarctica Day",
+      "en-GB": "Home of the emperors. Antarctica Day",
+      "en-CA": "Home of the emperors. Antarctica Day",
+      "de-DE": "Kaiserliches Reich. Internationaler Antarktis-Tag",
+      "fr-FR": "Le royaume des empereurs. Jour de l’Antarctique",
+      "it-IT": "La casa degli imperatori",
+      "es-ES": "El hogar de los emperadores. Día de la Antártida",
+      "pt-BR": "Realeza de fraque",
+      "ja-JP": "氷の大地に暮らす皇帝たち. 南極のコウテイペンギン",
+      "zh-CN": "帝企鹅，毛德皇后地，南极洲",
+      "en-IN": "Home of the emperors. Antarctica Day"
+    },
+    "copyrights": {
+      "en-US": "Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)",
+      "en-GB": "Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)",
+      "en-CA": "Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)",
+      "de-DE": "Kaiserpinguine, Königin-Maud-Land, Antarktis (© Stefan Christmann/Nature Picture Library)",
+      "fr-FR": "Manchots empereurs, Terre de la Reine Maud, Antarctique (© Stefan Christmann/Nature Picture Library)",
+      "it-IT": "Pinguini Imperatore, Terra della Regina Maud, Antartide (© Stefan Christmann/Nature Picture Library)",
+      "es-ES": "Pingüinos emperador, Tierra de la Reina Maud, Antártida (© Stefan Christmann/Nature Picture Library)",
+      "pt-BR": "Pinguins-imperadores, Terra da Rainha Maud, Antártida (© Stefan Christmann/Nature Picture Library)",
+      "ja-JP": "コウテイペンギン、クイーンモードランド、南極 (© Stefan Christmann/Nature Picture Library)",
+      "zh-CN": "帝企鹅，毛德皇后地，南极洲 (© Stefan Christmann/Nature Picture Library)",
+      "en-IN": "Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)"
+    },
+    "descs": {
+      "en-US": "Who better to wish us a happy Antarctica Day than this waddle of emperor penguins, one of the frozen continent's most iconic species. While humans here are restricted to scientific research stations and expeditions, emperor penguins have learned to adapt to Antarctica's inhospitable climate. The emperors' dense feathers and fat reserves help to keep them warm. And this sociable bunch know how to share—they huddle together in groups, shuffling around so each gets a turn in the center, where it's warmest.",
+      "en-GB": "Who better to wish us a happy Antarctica Day than this waddle of emperor penguins, one of the frozen continent's most iconic species. While humans here are restricted to scientific research stations and expeditions, emperor penguins have learnt to adapt to Antarctica's inhospitable climate. Their dense feathers and fat reserves help to keep them warm. And this sociable bunch know how to share – they huddle together in groups, shuffling around so each gets a turn in the centre, where it's warmest.",
+      "en-CA": "In the vast, frozen expanse of Antarctica, emperor penguins are among the continent's most remarkable and recognizable residents. Perfectly adapted to one of the harshest environments on Earth, they rely on dense feathers, insulating fat reserves and close-knit social behaviour to survive extreme cold. During the Antarctic winter, these birds gather in large groups, taking turns standing at the warmer centre of the huddle while others face the elements. Their survival is closely tied to the sea ice they use for breeding and raising their chicks, making them an important symbol of Antarctica's fragile ecosystem and the environmental changes affecting the polar regions.",
+      "de-DE": "Was könnte besser zum Antarktis-Tag passen als diese watschelnde Gruppe von Kaiserpinguinen, eine der bekanntesten Tierarten des eisigen Kontinents. Während sich Menschen hier auf wissenschaftliche Forschungsstationen und Expeditionen beschränken, haben Kaiserpinguine gelernt, sich an das unwirtliche Klima der Antarktis anzupassen. Das dichte Gefieder und die Fettreserven der Kaiserpinguine helfen ihnen, sich warm zu halten. Diese geselligen Tiere wissen außerdem, wie man miteinander teilt – sie drängen sich in Gruppen zusammen und wechseln sich ab, sodass jeder einmal in der Mitte stehen kann, wo es am wärmsten ist.",
+      "fr-FR": "Célébrons le jour de l’Antarctique avec ces manchots empereurs, espèce emblématique du continent glacé. Le 1er décembre marque l’anniversaire du Traité sur l’Antarctique de 1959, conçu pour préserver ce continent austral en le dédiant à la recherche scientifique et à des fins pacifiques. Chaque année, des scientifiques y mènent des recherches, notamment sur le changement climatique qui reste la plus grande menace pesant sur la banquise. Les manchots empereurs en dépendent pour se reproduire et élever leurs petits.",
+      "es-ES": "¿Quién mejor que esta colonia de pingüinos emperador, una de las especies más emblemáticas del continente helado, para desearnos un feliz Día de la Antártida? Mientras que a los humanos solo se les permite permanecer en estaciones de investigación científica y expediciones, los pingüinos emperador han aprendido a adaptarse al inhóspito clima antártico. Su denso plumaje y sus reservas de grasa los ayudan a mantenerse calientes. Y este grupo sociable sabe compartir: se apiñan y van rotando para que cada uno pase un tiempo en el centro, que es la zona más cálida.",
+      "ja-JP": "南極の厳しい寒さの中で暮らすコウテイペンギンは、ペンギンの中で最も体が大きい種類です。密集した羽毛と厚い脂肪のおかげで、氷点下の世界でもたくましく生きています。寒さが厳しくなると、仲間同士で体を寄せ合い、ぎゅっと集まって暖を取ります。さらに、少しずつ場所を入れ替わりながら、どのペンギンも暖かい中心に入れるようにしているのです。コウテイペンギンの子育てに欠かせない海氷も、気候変動によって脅かされています。",
+      "en-IN": "Who better to wish us a happy Antarctica Day than this waddle of emperor penguins, one of the frozen continent's most iconic species. While humans here are restricted to scientific research stations and expeditions, emperor penguins have learned to adapt to Antarctica's inhospitable climate. The emperors' dense feathers and fat reserves help to keep them warm. And this sociable bunch know how to share – they huddle together in groups, shuffling around so each gets a turn in the centre, where it's warmest.",
+      "it-IT": "Chi meglio dei pinguini imperatore per celebrare la Giornata dell’Antartide? Questi simpatici animali, dotati di un fitto piumaggio e abbondanti riserve di grasso, si stringono in gruppo per affrontare il gelo polare, scambiandosi a turno verso il centro alla ricerca di un po’ di tepore. Il 1° dicembre è l’anniversario del Trattato Antartico, nato nel 1959 per preservare il continente attraverso la ricerca scientifica. Ogni anno migliaia di studiosi raggiungono quest'area remota del pianeta per cercare soluzioni al cambiamento climatico, la minaccia più grande per il ghiaccio marino e le specie animali che abitano l'Antartide.",
+      "pt-BR": "Quem melhor para nos desejar um feliz Dia da Antártica do que este grupo de pinguins-imperadores, uma das espécies mais emblemáticas do continente gelado? Enquanto a presença humana por lá se limita a estações de pesquisa científica e expedições, os pinguins-imperadores aprenderam a se adaptar ao clima inóspito da Antártica. Sua densa plumagem e suas reservas de gordura ajudam a mantê-los aquecidos. E esse grupo sociável sabe compartilhar o calor: eles se juntam e vão mudando de posição para que todos tenham a chance de ficar no centro, onde é mais quente.",
+      "zh-CN": "还有谁比这群帝企鹅更适合向我们送上南极洲日的祝福？它们是这片冰封大陆最具代表性的物种之一。人类在这里的活动仅限于科考站和考察任务，而帝企鹅早已学会适应南极洲严酷的气候。浓密的羽毛和厚厚的脂肪层帮它们御寒。这群善于合作的伙伴还懂得分享温暖：它们挤成一团，不断轮换位置，让每只企鹅都有机会待在最暖和的中央。"
+    },
+    "quickFacts": {
+      "zh-CN": "雄性帝企鹅将唯一的一枚蛋放在脚上孵化65至75天，期间禁食，直到雏鸟破壳。"
+    },
+    "captions": {
+      "en-US": "Antarctica Day",
+      "en-GB": "Antarctica Day",
+      "en-CA": "Antarctica Day",
+      "de-DE": "Internationaler Antarktis-Tag",
+      "fr-FR": "Jour de l’Antarctique",
+      "it-IT": "",
+      "es-ES": "Día de la Antártida",
+      "pt-BR": "",
+      "ja-JP": "南極のコウテイペンギン",
+      "zh-CN": "",
+      "en-IN": "Antarctica Day"
+    },
+    "copyrightlinks": {
+      "en-US": "https://www.bing.com/search?q=Antarctica+Day&form=hpcapt&filters=HpDate%3a%2220261201_0800%22",
+      "en-GB": "https://www.bing.com/search?q=Antarctica+Day&form=hpcapt&filters=HpDate%3a%2220261201_0000%22",
+      "en-CA": "https://www.bing.com/search?q=Antarctica+Day&form=hpcapt&filters=HpDate%3a%2220261201_0500%22",
+      "de-DE": "https://www.bing.com/search?q=Antarktis-Tag&form=hpcapt&filters=HpDate%3a%2220261130_2300%22",
+      "fr-FR": "https://www.bing.com/search?q=Jour+de+l%27Antarctique&form=hpcapt&filters=HpDate%3a%2220261130_2300%22",
+      "it-IT": "https://www.bing.com/search?q=Giornata+dell%e2%80%99Antartide&form=hpcapt",
+      "es-ES": "https://www.bing.com/search?q=D%c3%ada+de+la+Ant%c3%a1rtida&form=hpcapt&filters=HpDate%3a%2220261130_2300%22",
+      "pt-BR": "https://www.bing.com/search?q=Dia+da+Ant%c3%a1rtica&form=hpcapt&mkt=pt-br",
+      "ja-JP": "https://www.bing.com/search?q=%e3%82%b3%e3%82%a6%e3%83%86%e3%82%a4%e3%83%9a%e3%83%b3%e3%82%ae%e3%83%b3&form=hpcapt&filters=HpDate%3a%2220261130_1500%22",
+      "zh-CN": "https://www.bing.com/search?q=%e5%8d%97%e6%9e%81%e6%b4%b2%e6%97%a5&form=hpcapt&mkt=zh-cn",
+      "en-IN": "https://www.bing.com/search?q=Antarctica+Day&form=hpcapt&filters=HpDate%3a%2220261130_1830%22"
+    },
+    "urlbases": {
+      "en-US": "/th?id=OHR.EmperorAntarctica_EN-US6872270978",
+      "en-GB": "/th?id=OHR.EmperorAntarctica_EN-GB9528770369",
+      "en-CA": "/th?id=OHR.EmperorAntarctica_EN-CA9624004180",
+      "de-DE": "/th?id=OHR.EmperorAntarctica_DE-DE3841709810",
+      "fr-FR": "/th?id=OHR.EmperorAntarctica_FR-FR3759602204",
+      "it-IT": "/th?id=OHR.EmperorAntarctica_IT-IT6418038587",
+      "es-ES": "/th?id=OHR.EmperorAntarctica_ES-ES7170202449",
+      "pt-BR": "/th?id=OHR.EmperorAntarctica_PT-BR4857749452",
+      "ja-JP": "/th?id=OHR.EmperorAntarctica_JA-JP6380186191",
+      "zh-CN": "/th?id=OHR.EmperorAntarctica_ZH-CN2597241765",
+      "en-IN": "/th?id=OHR.EmperorAntarctica_EN-IN7975920153"
+    }
+  },
+  "QuiraingSkye": {
+    "name": "QuiraingSkye",
+    "urlbase": "/th?id=OHR.QuiraingSkye_EN-US6751305839",
+    "date": "20261130",
+    "dateFormatted": "November 30, 2026",
+    "markets": [
+      {
+        "code": "en-US",
+        "name": "US",
+        "flag": "us"
+      },
+      {
+        "code": "en-GB",
+        "name": "UK",
+        "flag": "gb"
+      },
+      {
+        "code": "en-CA",
+        "name": "CA",
+        "flag": "ca"
+      },
+      {
+        "code": "de-DE",
+        "name": "DE",
+        "flag": "de"
+      },
+      {
+        "code": "fr-FR",
+        "name": "FR",
+        "flag": "fr"
+      },
+      {
+        "code": "it-IT",
+        "name": "IT",
+        "flag": "it"
+      },
+      {
+        "code": "es-ES",
+        "name": "ES",
+        "flag": "es"
+      },
+      {
+        "code": "pt-BR",
+        "name": "BR",
+        "flag": "br"
+      },
+      {
+        "code": "ja-JP",
+        "name": "JP",
+        "flag": "jp"
+      },
+      {
+        "code": "zh-CN",
+        "name": "CN",
+        "flag": "cn"
+      },
+      {
+        "code": "en-IN",
+        "name": "IN",
+        "flag": "in"
+      }
+    ],
+    "titles": {
+      "en-US": "Skye's sliding landscape. St. Andrew's Day",
+      "en-GB": "Skye's sliding landscape. St Andrew's Day",
+      "en-CA": "Skye's sliding landscape. Isle of Skye, Scotland",
+      "de-DE": "Landschaft in Bewegung. Sankt-Andreas-Tag",
+      "fr-FR": "Géologie en mouvement. Le Quiraing, Île de Skye",
+      "it-IT": "Dove la terra si muove",
+      "es-ES": "El paisaje deslizante de Skye. El Quiraing, Isla de Skye, Escocia",
+      "pt-BR": "Skye saiu do lugar?",
+      "ja-JP": "今も動き続ける大地. スカイ島のクイラング",
+      "zh-CN": "奎雷英，特罗特尼什半岛，斯凯岛，苏格兰",
+      "en-IN": "Skye's sliding landscape. The Quiraing, Trotternish, Isle of Skye, Scotland"
+    },
+    "copyrights": {
+      "en-US": "The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)",
+      "en-GB": "The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)",
+      "en-CA": "The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)",
+      "de-DE": "Der Quiraing, Trotternish, Isle of Skye, Schottland (© Matt Anderson Photography/Getty Images)",
+      "fr-FR": "Le Quiraing, Trotternish, Île de Skye, Écosse (© Matt Anderson Photography/Getty Images)",
+      "it-IT": "Quiraing, Trotternish, isola di Skye, Scozia (© Matt Anderson Photography/Getty Images)",
+      "es-ES": "El Quiraing, Trotternish, Isla de Skye, Escocia (© Matt Anderson Photography/Getty Images)",
+      "pt-BR": "O Quiraing, Trotternish, Ilha de Skye, Escócia (© Matt Anderson Photography/Getty Images)",
+      "ja-JP": "クイラング、トロッターニッシュ半島、スカイ島、スコットランド (© Matt Anderson Photography/Getty Images)",
+      "zh-CN": "奎雷英，特罗特尼什半岛，斯凯岛，苏格兰 (© Matt Anderson Photography/Getty Images)",
+      "en-IN": "The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)"
+    },
+    "descs": {
+      "en-US": "Happy St. Andrew's Day! To celebrate the Scottish holiday, we're looking out over one of Scotland's most otherworldly landscapes, formed by ancient landslides on the Isle of Skye. Millions of years ago, layers of heavy lava settled here on top of soft clay and rock, before gradually sliding down toward the sea. It left steep slopes, hidden plateaus, and jagged rock formations along the Trotternish Peninsula, which forms Skye's northernmost tip.",
+      "en-GB": "Happy St Andrew's Day! To celebrate Scotland's national day, we're looking out over one of the country's most otherworldly landscapes, formed by ancient landslides on the Isle of Skye. Millions of years ago, thick layers of lava settled here on top of weaker sedimentary rocks, before gradually sliding down towards the sea. This created steep slopes, hidden plateaus and jagged rock formations along the Trotternish Peninsula, which forms the northernmost tip of Skye.",
+      "en-CA": "On the northern edge of Scotland's Isle of Skye, the Quiraing showcases a landscape shaped by powerful geological forces over millions of years. Towering cliffs, rolling plateaus and rugged rock formations create one of the country's most dramatic vistas, drawing hikers, photographers and nature lovers from around the world. Formed when layers of volcanic rock gradually slipped over softer ground, the area remains in slow motion today, with parts of the landslide still shifting each year. Beyond its striking scenery, the Quiraing is steeped in local history and legend, while the surrounding Isle of Skye offers a rich mix of coastal views, ancient castles and picturesque villages set against some of Scotland's most spectacular natural scenery.",
+      "de-DE": "Frohen Sankt-Andreas-Tag! Um diesen schottischen Feiertag zu feiern, werfen wir einen Blick auf eine der außergewöhnlichsten Landschaften Schottlands, die durch gewaltige Erdrutsche auf der Insel Skye entstanden ist. Vor Millionen von Jahren lagerten sich hier Schichten aus schwerer Lava auf weichem Lehm und Felsgestein ab, bevor sie allmählich in Richtung Meer abrutschten. So entstanden steile Hänge, versteckte Hochebenen und zerklüftete Felsformationen auf der Halbinsel Trotternish, die die nördlichste Spitze von Skye bildet.",
+      "fr-FR": "Nous vous invitons aujourd’hui à contempler l'un des paysages les plus singuliers d'Écosse. Il y a des millions d'années sur l'île de Skye, des couches de lave se sont déposées sur les sols d'argile et de roches tendres, avant de glisser progressivement vers la mer. Ce phénomène a donné naissance à des formations rocheuses déchiquetées le long de la péninsule de Trotternish, au nord de l'île de Skye.",
+      "es-ES": "¡Feliz Día de San Andrés! Para celebrar la fiesta escocesa, contemplamos uno de los paisajes más extraordinarios de Escocia, formado por antiguos deslizamientos de tierra en la isla de Skye. Hace millones de años, capas de lava pesada se asentaron aquí sobre arcilla y roca blandas y fueron deslizándose poco a poco hacia el mar. De ese proceso resultaron empinadas laderas, mesetas ocultas y formaciones rocosas escarpadas a lo largo de la península de Trotternish, que constituye el extremo norte de Skye.",
+      "ja-JP": "今も動き続ける大地. クイラング、トロッターニッシュ半島、スカイ島、スコットランド. スコットランドのスカイ島にあるクイラングは、長い年月をかけた地滑りによって生まれた不思議な景観で知られています。かつて重い溶岩の層が柔らかい岩の上に重なり、少しずつ海に向かって滑り落ちたことで、切り立った崖や独特の形をした岩が生まれました。驚くことに、今も地面は毎年数cmずつ動いているといわれています。緑豊かな丘と荒々しい岩山が織りなす景色は、スカイ島ならではの見どころです。",
+      "en-IN": "We're looking out over one of Scotland's most otherworldly landscapes, formed by ancient landslides on the Isle of Skye. Millions of years ago, layers of heavy lava settled here on top of soft clay and rock, before gradually sliding down towards the sea. It left steep slopes, hidden plateaus and jagged rock formations along the Trotternish Peninsula, which forms Skye's northernmost tip.",
+      "it-IT": "Oggi è il giorno di Sant’Andrea e, per celebrare il patrono della Scozia, lo sguardo si posa sul Quiraing, uno dei paesaggi più sorprendenti dell’isola di Skye. Milioni di anni fa, pesanti strati di lava scivolarono lentamente verso il mare, creando le formazioni frastagliate che vediamo oggi sulla penisola di Trotternish, dove la terra continua a muoversi di qualche centimetro ogni anno. Si racconta che un tempo i contadini del luogo nascondessero il bestiame tra queste rocce, per sottrarlo alle razzie vichinghe. Tra storie del passato, antichi castelli e villaggi pittoreschi, Skye conserva ancora oggi il suo fascino selvaggio.",
+      "pt-BR": "Hoje é Dia de Santo André. Na Escócia, a data tem um significado especial, já que ele é o santo padroeiro do país. Para marcar a ocasião, a imagem de hoje nos leva a uma das paisagens mais impressionantes da Escócia, formada por antigos deslizamentos de terra na Ilha de Skye. Há milhões de anos, pesadas camadas de lava se acumularam sobre argila e rochas mais macias e, aos poucos, deslizaram em direção ao mar. Esse processo deixou encostas íngremes, planaltos escondidos e formações rochosas irregulares ao longo da Península de Trotternish, que forma a extremidade norte da Ilha de Skye.",
+      "zh-CN": "圣安德鲁日快乐！值此苏格兰节日，我们来欣赏斯凯岛上一片宛如异世的景观，它由古老的山体滑坡塑造。数百万年前，厚重的熔岩层覆盖在较软的黏土和岩石之上，随后逐渐向海边滑移，在斯凯岛最北端的特罗特尼什半岛留下陡坡、隐秘的高地和嶙峋的岩石。"
+    },
+    "quickFacts": {
+      "zh-CN": "相传圣鲁尔将圣安德鲁的圣物从希腊带到苏格兰，并在如今圣安德鲁斯镇附近遭遇海难。"
+    },
+    "captions": {
+      "en-US": "St. Andrew's Day",
+      "en-GB": "St Andrew's Day",
+      "en-CA": "Isle of Skye, Scotland",
+      "de-DE": "Sankt-Andreas-Tag",
+      "fr-FR": "Le Quiraing, Île de Skye",
+      "it-IT": "",
+      "es-ES": "El Quiraing, Isla de Skye, Escocia",
+      "pt-BR": "",
+      "ja-JP": "スカイ島のクイラング",
+      "zh-CN": "",
+      "en-IN": "The Quiraing, Trotternish, Isle of Skye, Scotland"
+    },
+    "copyrightlinks": {
+      "en-US": "https://www.bing.com/search?q=St+Andrew%27s+Day&form=hpcapt&filters=HpDate%3a%2220261130_0800%22",
+      "en-GB": "https://www.bing.com/search?q=St+Andrew%27s+Day&form=hpcapt&filters=HpDate%3a%2220261130_0000%22",
+      "en-CA": "https://www.bing.com/search?q=Isle+of+Skye+Scotland&form=hpcapt&filters=HpDate%3a%2220261130_0500%22",
+      "de-DE": "https://www.bing.com/search?q=Sankt-Andreas-Tag&form=hpcapt&filters=HpDate%3a%2220261129_2300%22",
+      "fr-FR": "https://www.bing.com/search?q=Le+Quiraing%2c+%c3%8ele+de+Skye&form=hpcapt&filters=HpDate%3a%2220261129_2300%22",
+      "it-IT": "https://www.bing.com/search?q=Giorno+di+Sant%27Andrea&form=hpcapt",
+      "es-ES": "https://www.bing.com/search?q=St+Andrew%27s+Day&form=hpcapt&filters=HpDate%3a%2220261129_2300%22",
+      "pt-BR": "https://www.bing.com/search?q=Dia+de+Santo+Andr%c3%a9&form=hpcapt&mkt=pt-br",
+      "ja-JP": "https://www.bing.com/search?q=%e3%82%af%e3%82%a4%e3%83%a9%e3%83%b3%e3%82%b0+%e3%82%b9%e3%82%ab%e3%82%a4%e5%b3%b6&form=hpcapt&filters=HpDate%3a%2220261129_1500%22",
+      "zh-CN": "https://www.bing.com/search?q=%e8%8b%8f%e6%a0%bc%e5%85%b0%e6%96%af%e5%87%af%e5%b2%9b%e7%89%b9%e7%bd%97%e7%89%b9%e5%b0%bc%e4%bb%80%e5%8d%8a%e5%b2%9b&form=hpcapt&mkt=zh-cn",
+      "en-IN": "https://www.bing.com/search?q=The+Quiraing+Isle+of+Skye+Scotland&form=hpcapt&filters=HpDate%3a%2220261129_1830%22"
+    },
+    "urlbases": {
+      "en-US": "/th?id=OHR.QuiraingSkye_EN-US6751305839",
+      "en-GB": "/th?id=OHR.QuiraingSkye_EN-GB0968932187",
+      "en-CA": "/th?id=OHR.QuiraingSkye_EN-CA9494783607",
+      "de-DE": "/th?id=OHR.QuiraingSkye_DE-DE2362722760",
+      "fr-FR": "/th?id=OHR.QuiraingSkye_FR-FR9667514460",
+      "it-IT": "/th?id=OHR.QuiraingSkye_IT-IT5756435802",
+      "es-ES": "/th?id=OHR.QuiraingSkye_ES-ES0028590333",
+      "pt-BR": "/th?id=OHR.QuiraingSkye_PT-BR3981040674",
+      "ja-JP": "/th?id=OHR.QuiraingSkye_JA-JP6082295235",
+      "zh-CN": "/th?id=OHR.QuiraingSkye_ZH-CN0793055710",
+      "en-IN": "/th?id=OHR.QuiraingSkye_EN-IN7608776732"
+    }
+  },
   "SommaroyBridge": {
     "name": "SommaroyBridge",
     "urlbase": "/th?id=OHR.SommaroyBridge_EN-US6643887924",
@@ -681,7 +969,7 @@
       "es-ES": "Preparativos para el invierno. Ardilla roja en el Parque Nacional Cairngorms, Escocia",
       "pt-BR": "Disfarce nível outono",
       "ja-JP": "紅葉にまぎれて. キタリス、ケアンゴームズ国立公園、スコットランド",
-      "zh-CN": "红松鼠，凯恩戈姆斯国家公园，苏格兰高地",
+      "zh-CN": "秋日的保护色",
       "en-IN": "Autumnal camouflage. Red squirrel in Cairngorms National Park, Scotland"
     },
     "copyrights": {
@@ -704,7 +992,7 @@
       "de-DE": "Als einzige einheimische Eichhörnchenart Großbritanniens fühlen sich die eurasischen Eichhörnchen im schottischen Cairngorms-Nationalpark besonders wohl. Der Park ist ein wichtiger Rückzugsort und bietet sowohl uralte kaledonische Kiefernwälder als auch jüngere Nadelwälder, die den Eichhörnchen das ganze Jahr über reichlich Lebensraum und Nahrung bieten, darunter Pinienkerne, Nüsse und andere Leckerbissen. Das heutige Bild zeigt ein Eichhörnchen umgeben von buntem Herbstlaub, das sich in den schottischen Highlands ganz wie zu Hause fühlt, während es seine nächsten Sprünge plant.",
       "fr-FR": "L'écureuil roux (Sciurus vulgaris) prospère dans le parc national des Cairngorms en Écosse. Véritable refuge, ce parc abrite d'anciennes forêts de pins calédoniens ainsi que des boisements de conifères plus récents, offrant ainsi un habitat et une nourriture abondante à cet animal tout au long de l'année. Seule espèce d'écureuil indigène de Grande-Bretagne, les écureuils roux sont toujours à la recherche des graines de pin sylvestre, des noisettes et d'autres mets savoureux.",
       "es-ES": "En el Parque Nacional Cairngorms, en las Tierras Altas de Escocia, una ardilla roja se prepara para los meses fríos. Esta especie euroasiática dedica gran parte del otoño a reunir semillas, piñas y frutos secos, que esconde en numerosos lugares repartidos por su territorio.",
-      "ja-JP": "紅葉にまぎれて. キタリス、ケアンゴームズ国立公園、ハイランド地方、スコットランド. イギリスにもともとすむ唯一のリスであるキタリスは、スコットランドのケアンゴームズ国立公園で元気に暮らしています。公園には古くから残るカレドニアの松林や新しい針葉樹の森が広がり、ヨーロッパアカマツの種や木の実などの食べものが一年中豊富なため、リスたちにとって大切なすみかになっています。写真のキタリスは、オレンジや黄色に色づいた葉の中にちょこんと座り、次は何をしようかと考えているようです。",
+      "ja-JP": "イギリスにもともとすむ唯一のリスであるキタリスは、スコットランドのケアンゴームズ国立公園で元気に暮らしています。公園には古くから残るカレドニアの松林や新しい針葉樹の森が広がり、ヨーロッパアカマツの種や木の実などの食べものが一年中豊富なため、リスたちにとって大切なすみかになっています。写真のキタリスは、オレンジや黄色に色づいた葉の中にちょこんと座り、次は何をしようかと考えているようです。",
       "en-IN": "As Britain's only native squirrel species, red squirrels thrive in Scotland's Cairngorms National Park. An important refuge, the park offers ancient Caledonian pine forests and newer conifer woodlands, with plentiful habitat and food for squirrels foraging for Scots pine seeds, nuts and other tasty morsels year-round. In today's image, a red squirrel is perched amid warm orange and yellow leaves, looking right at home as it ponders its next move in the Scottish Highlands.",
       "it-IT": "Lo scoiattolo rosso, l’unica specie di scoiattolo autoctona della Gran Bretagna, prospera in condizioni ottimali nel Parco Nazionale dei Cairngorms, in Scozia. Tra antiche pinete caledoniane e boschi di conifere, trova habitat ideali e cibo in abbondanza, dai semi di pino silvestre alle noci. Nell’immagine di oggi, uno scoiattolo rosso fa capolino tra le calde sfumature gialle e arancioni delle foglie. Perfettamente a suo agio nel paesaggio autunnale delle Highlands scozzesi, questo simpatico roditore sembra riflettere sulla sua prossima mossa.",
       "pt-BR": "Como a única espécie de esquilo nativa da Grã-Bretanha, o esquilo-vermelho encontra um importante refúgio no Parque Nacional de Cairngorms, na Escócia. O parque abriga antigas florestas de pinheiro-da-escócia e bosques de coníferas mais recentes, oferecendo habitat e alimento em abundância para esses animais, que passam o ano em busca de sementes de pinheiro, nozes e outros alimentos. Na imagem de hoje, um esquilo-vermelho está pousado entre folhas em tons quentes de laranja e amarelo, perfeitamente à vontade enquanto parece decidir seu próximo passo nas Terras Altas da Escócia.",
@@ -1637,6 +1925,139 @@
       "en-IN": "/th?id=OHR.BarnOwlsUnite_EN-IN2617869555"
     }
   },
+  "RFHilo": {
+    "name": "RFHilo",
+    "urlbase": "/th?id=OHR.RFHilo_EN-GB7287228600",
+    "date": "20261126",
+    "dateFormatted": "November 26, 2026",
+    "markets": [
+      {
+        "code": "en-GB",
+        "name": "UK",
+        "flag": "gb"
+      },
+      {
+        "code": "en-CA",
+        "name": "CA",
+        "flag": "ca"
+      },
+      {
+        "code": "de-DE",
+        "name": "DE",
+        "flag": "de"
+      },
+      {
+        "code": "fr-FR",
+        "name": "FR",
+        "flag": "fr"
+      },
+      {
+        "code": "it-IT",
+        "name": "IT",
+        "flag": "it"
+      },
+      {
+        "code": "es-ES",
+        "name": "ES",
+        "flag": "es"
+      },
+      {
+        "code": "pt-BR",
+        "name": "BR",
+        "flag": "br"
+      },
+      {
+        "code": "ja-JP",
+        "name": "JP",
+        "flag": "jp"
+      },
+      {
+        "code": "zh-CN",
+        "name": "CN",
+        "flag": "cn"
+      },
+      {
+        "code": "en-IN",
+        "name": "IN",
+        "flag": "in"
+      }
+    ],
+    "titles": {
+      "en-GB": "Where rainbows fall. Rainbow Falls on the Wailuku River, Hawaii",
+      "en-CA": "Where rainbows fall. Rainbow Falls on the Wailuku River, Hawaii",
+      "de-DE": "Wo Regenbogen fallen. Rainbow Falls am Wailuku River, Hawaii",
+      "fr-FR": "Là où tombent les arcs-en-ciel. Chutes Rainbow sur la rivière Wailuku, Hawaii",
+      "it-IT": "Dove nascono gli arcobaleni",
+      "es-ES": "Un arcoíris entre la selva. Rainbow Falls, río Wailuku, Hilo, Hawái, Estados Unidos",
+      "pt-BR": "Arco-íris em queda livre",
+      "ja-JP": "虹が舞い降りる滝. ワイルク川のレインボー・フォールズ、ハワイ州",
+      "zh-CN": "怀卢库河上的彩虹瀑布，希洛市，夏威夷州，美国",
+      "en-IN": "Where rainbows fall. Rainbow Falls on the Wailuku River, Hawaii"
+    },
+    "copyrights": {
+      "en-GB": "Rainbow Falls on the Wailuku River, Hilo, Hawaii, USA (© Peter Unger/Getty Images)",
+      "en-CA": "Rainbow Falls on the Wailuku River, Hilo, Hawaii, USA (© Peter Unger/Getty Images)",
+      "de-DE": "Rainbow Falls am Wailuku River, Hilo, Hawaii, USA (© Peter Unger/Getty Images)",
+      "fr-FR": "Cascades Rainbow sur la rivière Wailuku, Hilo, Hawaï, États-Unis (© Peter Unger/Getty Images)",
+      "it-IT": "Rainbow Falls sul fiume Wailuku, Hilo, Hawaii, Stati Uniti (© Peter Unger/Getty Images)",
+      "es-ES": "Rainbow Falls, río Wailuku, Hilo, Hawái, Estados Unidos (© Peter Unger/Getty Images)",
+      "pt-BR": "Rainbow Falls no rio Wailuku, Hilo, Havaí, EUA (© Peter Unger/Getty Images)",
+      "ja-JP": "ワイルク川のレインボー・フォールズ、ヒロ、ハワイ州、アメリカ (© Peter Unger/Getty Images)",
+      "zh-CN": "怀卢库河上的彩虹瀑布，希洛市，夏威夷州，美国 (© Peter Unger/Getty Images)",
+      "en-IN": "Rainbow Falls on the Wailuku River, Hilo, Hawaii, USA (© Peter Unger/Getty Images)"
+    },
+    "descs": {
+      "en-GB": "Water, sunlight and lush greenery come together at Rainbow Falls in Hilo, on the island of Hawaii. Here, the Wailuku River plunges around 24 metres over a lava ledge, sending mist into the air as it reaches the pool below. On sunny mornings, the mist can catch the light and produce the colourful rainbows that gave the falls their name. Known in Hawaiian as Waiānuenue, meaning 'rainbow water', this striking waterfall is surrounded by tropical vegetation and has a special place in Hawaiian legend.",
+      "en-CA": "Water, sunlight and lush greenery come together at Rainbow Falls in Hilo, on Hawaii's Big Island. Here, the Wailuku River plunges around 24 metres over a lava ledge, sending mist into the air as it reaches the pool below. On sunny mornings, that mist can catch the light and produce the colourful rainbows that gave the falls their name. Known in Hawaiian as Waiānuenue, meaning 'rainbow water', this striking waterfall is surrounded by tropical vegetation and has a special place in Hawaiian legend.",
+      "de-DE": "Wasser, Sonnenlicht und üppige Vegetation harmonieren perfekt miteinander bei den Rainbow Falls in Hilo auf Hawaiis Big Island. Der Wailuku River fällt 24 Meter über einen Lavafelsen in die Tiefe und wirbelt dabei Wassernebel in die Luft, bevor er in das darunter liegende Becken stürzt. Bei sonnigem Wetter fängt dieser Nebel das Licht ein und erzeugt die farbenprächtigen Regenbögen, die den Wasserfällen ihren Namen gaben. Auf Hawaiianisch als „Waiānuenue“ bekannt, was so viel wie „Regenbogenwasser“ bedeutet, nimmt dieses Naturwunder inmitten der tropischen Landschaft einen besonderen Platz in der hawaiianischen Mythologie ein.",
+      "fr-FR": "L'eau, la lumière et la végétation luxuriante se mêlent harmonieusement pour mettre en valeur les chutes Rainbow de Hilo, sur la Grande Île d'Hawaï. Ici, la rivière Wailuku dévale une paroi de lave de 24 mètres, projetant un voile de brume dans les airs lorsqu'elle atteint le bassin en contrebas. Les matins ensoleillés, cette brume capte la lumière et forme des arcs-en-ciel saisissants qui ont donné leur nom à cette cascade.",
+      "es-ES": "Rainbow Falls cae unos 24 metros sobre una antigua gruta de lava en el río Wailuku, cerca de Hilo, en la isla de Hawái. Su nombre se debe a los arcoíris que suelen formarse en la bruma cuando la luz del sol alcanza la cascada durante la mañana.",
+      "ja-JP": "ハワイ島ヒロにあるレインボー・フォールズでは、水と光、緑豊かな自然がひとつになった景色が広がります。ワイルク川が溶岩の岩棚から約24m下へと流れ落ち、滝つぼからは水しぶきが霧のように立ちのぼります。晴れた日の朝には、この霧に日差しが当たって虹がかかることがあり、それが滝の名前の由来になりました。ハワイ語では「ワイアーヌエヌエ」と呼ばれ、「虹の水」という意味があります。熱帯の木々に囲まれたこの滝は、古くから伝わる伝説にも登場する特別な場所です。",
+      "en-IN": "Water, sunlight and lush greenery come together at Rainbow Falls in Hilo, on Hawaii's Big Island. Here, the Wailuku River plunges 24 metres over a lava ledge, sending mist into the air as it reaches the pool below. On sunny mornings, that mist can catch the light and produce the colourful rainbows that gave the falls their name. Known in Hawaiian as Waiānuenue, meaning 'rainbow water', this striking waterfall is surrounded by tropical vegetation and has a special place in Hawaiian legend.",
+      "it-IT": "Acqua, luce e vegetazione tropicale si incontrano alle Rainbow Falls di Hilo, sulla “Big Island” delle Hawaii. Qui, il fiume Wailuku compie un salto di circa 24 metri da una parete di lava, sollevando una spettacolare nube di spruzzi prima di raggiungere lo specchio d’acqua sottostante. Nelle mattinate di sole, la luce attraversa la nuvola di gocce, creando i suggestivi arcobaleni che danno il nome a questo luogo. Conosciute in hawaiano come Waiānuenue (acqua arcobaleno), e circondate da una vegetazione lussureggiante, queste maestose cascate occupano un posto speciale nelle leggende dell’isola.",
+      "pt-BR": "Água, luz do sol e vegetação exuberante se encontram nas Rainbow Falls, em Hilo, na Ilha Grande do Havaí. Ali, o rio Wailuku despenca cerca de 24 metros sobre uma formação rochosa de lava, criando uma névoa ao atingir o poço abaixo. Nas manhãs ensolaradas, essa névoa pode captar a luz e formar os arco-íris coloridos que deram nome à cachoeira. Conhecida em havaiano como Waiānuenue, que significa “água do arco-íris”, essa impressionante queda-d’água é cercada por vegetação tropical e ocupa um lugar especial nas lendas havaianas.",
+      "zh-CN": "在夏威夷大岛的希洛，水流、阳光与葱郁绿意交汇于彩虹瀑布。威陆库河的河水从80英尺高的熔岩岩壁上奔流而下，落入下方的水潭时激起水雾。晴朗的早晨，阳光照进水雾，便可能映出为瀑布赋名的绚丽彩虹。这座壮观的瀑布在夏威夷语中称为瓦伊阿努埃努埃（Waiānuenue），意为“彩虹之水”；它四周环绕着热带植被，在夏威夷传说中也占有特殊地位。"
+    },
+    "quickFacts": {
+      "zh-CN": "根据夏威夷传说，彩虹瀑布下方的洞穴曾是希娜的居所；她是半神毛伊的母亲。"
+    },
+    "captions": {
+      "en-GB": "Rainbow Falls on the Wailuku River, Hawaii",
+      "en-CA": "Rainbow Falls on the Wailuku River, Hawaii",
+      "de-DE": "Rainbow Falls am Wailuku River, Hawaii",
+      "fr-FR": "Chutes Rainbow sur la rivière Wailuku, Hawaii",
+      "it-IT": "",
+      "es-ES": "Rainbow Falls, río Wailuku, Hilo, Hawái, Estados Unidos",
+      "pt-BR": "",
+      "ja-JP": "ワイルク川のレインボー・フォールズ、ハワイ州",
+      "zh-CN": "",
+      "en-IN": "Rainbow Falls on the Wailuku River, Hawaii"
+    },
+    "copyrightlinks": {
+      "en-GB": "https://www.bing.com/search?q=Rainbow+Falls+Wailuku+River+Hawaii&form=hpcapt&filters=HpDate%3a%2220261126_0000%22",
+      "en-CA": "https://www.bing.com/search?q=Rainbow+Falls+Wailuku+River+Hawaii&form=hpcapt&filters=HpDate%3a%2220261126_0500%22",
+      "de-DE": "https://www.bing.com/search?q=Rainbow+Falls+Hawaii+Vereinigte+Staaten&form=hpcapt&filters=HpDate%3a%2220261125_2300%22",
+      "fr-FR": "https://www.bing.com/search?q=Chutes+Rainbow+Wailuku+Hawa%c3%af&form=hpcapt&filters=HpDate%3a%2220261125_2300%22",
+      "it-IT": "https://www.bing.com/search?q=Cascate+Rainbow+Falls+Fiume+Wailuku+Hawaii&form=hpcapt",
+      "es-ES": "https://www.bing.com/search?q=Rainbow+Falls+R%c3%ado+Wailuku+Haw%c3%a1i&form=hpcapt&filters=HpDate%3a%2220261125_2300%22",
+      "pt-BR": "https://www.bing.com/search?q=Rainbow+Falls+Rio+Wailuku+no+Hava%c3%ad&form=hpcapt&mkt=pt-br",
+      "ja-JP": "https://www.bing.com/search?q=%e3%83%ac%e3%82%a4%e3%83%b3%e3%83%9c%e3%83%bc%e3%83%bb%e3%83%95%e3%82%a9%e3%83%bc%e3%83%ab%e3%82%ba+%e3%83%af%e3%82%a4%e3%83%ab%e3%82%af%e5%b7%9d+%e3%83%8f%e3%83%af%e3%82%a4&form=hpcapt&filters=HpDate%3a%2220261125_1500%22",
+      "zh-CN": "https://www.bing.com/search?q=%e5%a4%8f%e5%a8%81%e5%a4%b7%e5%b7%9e%e6%80%80%e5%8d%a2%e5%ba%93%e6%b2%b3%e7%9a%84%e5%bd%a9%e8%99%b9%e7%80%91%e5%b8%83&form=hpcapt&mkt=zh-cn",
+      "en-IN": "https://www.bing.com/search?q=Rainbow+Falls+Wailuku+River+Hawaii&form=hpcapt&filters=HpDate%3a%2220261125_1830%22"
+    },
+    "urlbases": {
+      "en-GB": "/th?id=OHR.RFHilo_EN-GB7287228600",
+      "en-CA": "/th?id=OHR.RFHilo_EN-CA6698357173",
+      "de-DE": "/th?id=OHR.RFHilo_DE-DE3182652312",
+      "fr-FR": "/th?id=OHR.RFHilo_FR-FR7467471346",
+      "it-IT": "/th?id=OHR.RFHilo_IT-IT3377596162",
+      "es-ES": "/th?id=OHR.RFHilo_ES-ES7516757686",
+      "pt-BR": "/th?id=OHR.RFHilo_PT-BR6954250665",
+      "ja-JP": "/th?id=OHR.RFHilo_JA-JP7653681991",
+      "zh-CN": "/th?id=OHR.RFHilo_ZH-CN5962114314",
+      "en-IN": "/th?id=OHR.RFHilo_EN-IN3818497787"
+    }
+  },
   "TrailCedars": {
     "name": "TrailCedars",
     "urlbase": "/th?id=OHR.TrailCedars_EN-US2240500417",
@@ -1843,275 +2264,6 @@
     },
     "urlbases": {
       "en-US": "/th?id=OHR.GilaCliff_EN-US2139490645"
-    }
-  },
-  "QuiraingSkye": {
-    "name": "QuiraingSkye",
-    "urlbase": "/th?id=OHR.QuiraingSkye_EN-GB0968932187",
-    "date": "20261130",
-    "dateFormatted": "November 30, 2026",
-    "markets": [
-      {
-        "code": "en-GB",
-        "name": "UK",
-        "flag": "gb"
-      },
-      {
-        "code": "en-CA",
-        "name": "CA",
-        "flag": "ca"
-      },
-      {
-        "code": "de-DE",
-        "name": "DE",
-        "flag": "de"
-      },
-      {
-        "code": "fr-FR",
-        "name": "FR",
-        "flag": "fr"
-      },
-      {
-        "code": "it-IT",
-        "name": "IT",
-        "flag": "it"
-      },
-      {
-        "code": "es-ES",
-        "name": "ES",
-        "flag": "es"
-      },
-      {
-        "code": "pt-BR",
-        "name": "BR",
-        "flag": "br"
-      },
-      {
-        "code": "ja-JP",
-        "name": "JP",
-        "flag": "jp"
-      },
-      {
-        "code": "zh-CN",
-        "name": "CN",
-        "flag": "cn"
-      },
-      {
-        "code": "en-IN",
-        "name": "IN",
-        "flag": "in"
-      }
-    ],
-    "titles": {
-      "en-GB": "Skye's sliding landscape. St Andrew's Day",
-      "en-CA": "Skye's sliding landscape. Isle of Skye, Scotland",
-      "de-DE": "Landschaft in Bewegung. Sankt-Andreas-Tag",
-      "fr-FR": "Géologie en mouvement. Le Quiraing, Île de Skye",
-      "it-IT": "Dove la terra si muove",
-      "es-ES": "El paisaje deslizante de Skye. El Quiraing, Isla de Skye, Escocia",
-      "pt-BR": "Skye saiu do lugar?",
-      "ja-JP": "今も動き続ける大地. スカイ島のクイラング",
-      "zh-CN": "奎雷英，特罗特尼什半岛，斯凯岛，苏格兰",
-      "en-IN": "Skye's sliding landscape. The Quiraing, Trotternish, Isle of Skye, Scotland",
-      "en-US": "Skye's sliding landscape. The Quiraing, Trotternish, Isle of Skye, Scotland"
-    },
-    "copyrights": {
-      "en-GB": "The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)",
-      "en-CA": "The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)",
-      "de-DE": "Der Quiraing, Trotternish, Isle of Skye, Schottland (© Matt Anderson Photography/Getty Images)",
-      "fr-FR": "Le Quiraing, Trotternish, Île de Skye, Écosse (© Matt Anderson Photography/Getty Images)",
-      "it-IT": "Quiraing, Trotternish, isola di Skye, Scozia (© Matt Anderson Photography/Getty Images)",
-      "es-ES": "El Quiraing, Trotternish, Isla de Skye, Escocia (© Matt Anderson Photography/Getty Images)",
-      "pt-BR": "O Quiraing, Trotternish, Ilha de Skye, Escócia (© Matt Anderson Photography/Getty Images)",
-      "ja-JP": "クイラング、トロッターニッシュ半島、スカイ島、スコットランド (© Matt Anderson Photography/Getty Images)",
-      "zh-CN": "奎雷英，特罗特尼什半岛，斯凯岛，苏格兰 (© Matt Anderson Photography/Getty Images)",
-      "en-IN": "The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)",
-      "en-US": "© Matt Anderson Photography/Getty Images"
-    },
-    "descs": {
-      "en-GB": "Happy St Andrew's Day! To celebrate Scotland's national day, we're looking out over one of the country's most otherworldly landscapes, formed by ancient landslides on the Isle of Skye. Millions of years ago, thick layers of lava settled here on top of weaker sedimentary rocks, before gradually sliding down towards the sea. This created steep slopes, hidden plateaus and jagged rock formations along the Trotternish Peninsula, which forms the northernmost tip of Skye.",
-      "en-CA": "On the northern edge of Scotland's Isle of Skye, the Quiraing showcases a landscape shaped by powerful geological forces over millions of years. Towering cliffs, rolling plateaus and rugged rock formations create one of the country's most dramatic vistas, drawing hikers, photographers and nature lovers from around the world. Formed when layers of volcanic rock gradually slipped over softer ground, the area remains in slow motion today, with parts of the landslide still shifting each year. Beyond its striking scenery, the Quiraing is steeped in local history and legend, while the surrounding Isle of Skye offers a rich mix of coastal views, ancient castles and picturesque villages set against some of Scotland's most spectacular natural scenery.",
-      "de-DE": "Frohen Sankt-Andreas-Tag! Um diesen schottischen Feiertag zu feiern, werfen wir einen Blick auf eine der außergewöhnlichsten Landschaften Schottlands, die durch gewaltige Erdrutsche auf der Insel Skye entstanden ist. Vor Millionen von Jahren lagerten sich hier Schichten aus schwerer Lava auf weichem Lehm und Felsgestein ab, bevor sie allmählich in Richtung Meer abrutschten. So entstanden steile Hänge, versteckte Hochebenen und zerklüftete Felsformationen auf der Halbinsel Trotternish, die die nördlichste Spitze von Skye bildet.",
-      "fr-FR": "Nous vous invitons aujourd’hui à contempler l'un des paysages les plus singuliers d'Écosse. Il y a des millions d'années sur l'île de Skye, des couches de lave se sont déposées sur les sols d'argile et de roches tendres, avant de glisser progressivement vers la mer. Ce phénomène a donné naissance à des formations rocheuses déchiquetées le long de la péninsule de Trotternish, au nord de l'île de Skye.",
-      "es-ES": "¡Feliz Día de San Andrés! Para celebrar la fiesta escocesa, contemplamos uno de los paisajes más extraordinarios de Escocia, formado por antiguos deslizamientos de tierra en la isla de Skye. Hace millones de años, capas de lava pesada se asentaron aquí sobre arcilla y roca blandas y fueron deslizándose poco a poco hacia el mar. De ese proceso resultaron empinadas laderas, mesetas ocultas y formaciones rocosas escarpadas a lo largo de la península de Trotternish, que constituye el extremo norte de Skye.",
-      "ja-JP": "今も動き続ける大地. クイラング、トロッターニッシュ半島、スカイ島、スコットランド. スコットランドのスカイ島にあるクイラングは、長い年月をかけた地滑りによって生まれた不思議な景観で知られています。かつて重い溶岩の層が柔らかい岩の上に重なり、少しずつ海に向かって滑り落ちたことで、切り立った崖や独特の形をした岩が生まれました。驚くことに、今も地面は毎年数cmずつ動いているといわれています。緑豊かな丘と荒々しい岩山が織りなす景色は、スカイ島ならではの見どころです。",
-      "en-IN": "We're looking out over one of Scotland's most otherworldly landscapes, formed by ancient landslides on the Isle of Skye. Millions of years ago, layers of heavy lava settled here on top of soft clay and rock, before gradually sliding down towards the sea. It left steep slopes, hidden plateaus and jagged rock formations along the Trotternish Peninsula, which forms Skye's northernmost tip.",
-      "en-US": "Happy St. Andrew's Day! To celebrate the Scottish holiday, we're looking out over one of Scotland's most otherworldly landscapes, formed by ancient landslides on the Isle of Skye. Millions of years ago, layers of heavy lava settled here on top of soft clay and rock, before gradually sliding down toward the sea. It left steep slopes, hidden plateaus, and jagged rock formations along the Trotternish Peninsula, which forms Skye's northernmost tip.",
-      "it-IT": "Oggi è il giorno di Sant’Andrea e, per celebrare il patrono della Scozia, lo sguardo si posa sul Quiraing, uno dei paesaggi più sorprendenti dell’isola di Skye. Milioni di anni fa, pesanti strati di lava scivolarono lentamente verso il mare, creando le formazioni frastagliate che vediamo oggi sulla penisola di Trotternish, dove la terra continua a muoversi di qualche centimetro ogni anno. Si racconta che un tempo i contadini del luogo nascondessero il bestiame tra queste rocce, per sottrarlo alle razzie vichinghe. Tra storie del passato, antichi castelli e villaggi pittoreschi, Skye conserva ancora oggi il suo fascino selvaggio.",
-      "pt-BR": "Hoje é Dia de Santo André. Na Escócia, a data tem um significado especial, já que ele é o santo padroeiro do país. Para marcar a ocasião, a imagem de hoje nos leva a uma das paisagens mais impressionantes da Escócia, formada por antigos deslizamentos de terra na Ilha de Skye. Há milhões de anos, pesadas camadas de lava se acumularam sobre argila e rochas mais macias e, aos poucos, deslizaram em direção ao mar. Esse processo deixou encostas íngremes, planaltos escondidos e formações rochosas irregulares ao longo da Península de Trotternish, que forma a extremidade norte da Ilha de Skye.",
-      "zh-CN": "圣安德鲁日快乐！值此苏格兰节日，我们来欣赏斯凯岛上一片宛如异世的景观，它由古老的山体滑坡塑造。数百万年前，厚重的熔岩层覆盖在较软的黏土和岩石之上，随后逐渐向海边滑移，在斯凯岛最北端的特罗特尼什半岛留下陡坡、隐秘的高地和嶙峋的岩石。"
-    },
-    "quickFacts": {
-      "zh-CN": "相传圣鲁尔将圣安德鲁的圣物从希腊带到苏格兰，并在如今圣安德鲁斯镇附近遭遇海难。"
-    },
-    "captions": {
-      "en-GB": "St Andrew's Day",
-      "en-CA": "Isle of Skye, Scotland",
-      "de-DE": "Sankt-Andreas-Tag",
-      "fr-FR": "Le Quiraing, Île de Skye",
-      "it-IT": "",
-      "es-ES": "El Quiraing, Isla de Skye, Escocia",
-      "pt-BR": "",
-      "ja-JP": "スカイ島のクイラング",
-      "zh-CN": "",
-      "en-IN": "The Quiraing, Trotternish, Isle of Skye, Scotland"
-    },
-    "copyrightlinks": {
-      "en-GB": "https://www.bing.com/search?q=St+Andrew%27s+Day&form=hpcapt&filters=HpDate%3a%2220261130_0000%22",
-      "en-CA": "https://www.bing.com/search?q=Isle+of+Skye+Scotland&form=hpcapt&filters=HpDate%3a%2220261130_0500%22",
-      "de-DE": "https://www.bing.com/search?q=Sankt-Andreas-Tag&form=hpcapt&filters=HpDate%3a%2220261129_2300%22",
-      "fr-FR": "https://www.bing.com/search?q=Le+Quiraing%2c+%c3%8ele+de+Skye&form=hpcapt&filters=HpDate%3a%2220261129_2300%22",
-      "it-IT": "https://www.bing.com/search?q=Giorno+di+Sant%27Andrea&form=hpcapt",
-      "es-ES": "https://www.bing.com/search?q=St+Andrew%27s+Day&form=hpcapt&filters=HpDate%3a%2220261129_2300%22",
-      "pt-BR": "https://www.bing.com/search?q=Dia+de+Santo+Andr%c3%a9&form=hpcapt&mkt=pt-br",
-      "ja-JP": "https://www.bing.com/search?q=%e3%82%af%e3%82%a4%e3%83%a9%e3%83%b3%e3%82%b0+%e3%82%b9%e3%82%ab%e3%82%a4%e5%b3%b6&form=hpcapt&filters=HpDate%3a%2220261129_1500%22",
-      "zh-CN": "https://www.bing.com/search?q=%e8%8b%8f%e6%a0%bc%e5%85%b0%e6%96%af%e5%87%af%e5%b2%9b%e7%89%b9%e7%bd%97%e7%89%b9%e5%b0%bc%e4%bb%80%e5%8d%8a%e5%b2%9b&form=hpcapt&mkt=zh-cn",
-      "en-IN": "https://www.bing.com/search?q=The+Quiraing+Isle+of+Skye+Scotland&form=hpcapt&filters=HpDate%3a%2220261129_1830%22"
-    },
-    "urlbases": {
-      "en-GB": "/th?id=OHR.QuiraingSkye_EN-GB0968932187",
-      "en-CA": "/th?id=OHR.QuiraingSkye_EN-CA9494783607",
-      "de-DE": "/th?id=OHR.QuiraingSkye_DE-DE2362722760",
-      "fr-FR": "/th?id=OHR.QuiraingSkye_FR-FR9667514460",
-      "it-IT": "/th?id=OHR.QuiraingSkye_IT-IT5756435802",
-      "es-ES": "/th?id=OHR.QuiraingSkye_ES-ES0028590333",
-      "pt-BR": "/th?id=OHR.QuiraingSkye_PT-BR3981040674",
-      "ja-JP": "/th?id=OHR.QuiraingSkye_JA-JP6082295235",
-      "zh-CN": "/th?id=OHR.QuiraingSkye_ZH-CN0793055710",
-      "en-IN": "/th?id=OHR.QuiraingSkye_EN-IN7608776732"
-    }
-  },
-  "RFHilo": {
-    "name": "RFHilo",
-    "urlbase": "/th?id=OHR.RFHilo_EN-GB7287228600",
-    "date": "20261126",
-    "dateFormatted": "November 26, 2026",
-    "markets": [
-      {
-        "code": "en-GB",
-        "name": "UK",
-        "flag": "gb"
-      },
-      {
-        "code": "en-CA",
-        "name": "CA",
-        "flag": "ca"
-      },
-      {
-        "code": "de-DE",
-        "name": "DE",
-        "flag": "de"
-      },
-      {
-        "code": "fr-FR",
-        "name": "FR",
-        "flag": "fr"
-      },
-      {
-        "code": "it-IT",
-        "name": "IT",
-        "flag": "it"
-      },
-      {
-        "code": "es-ES",
-        "name": "ES",
-        "flag": "es"
-      },
-      {
-        "code": "pt-BR",
-        "name": "BR",
-        "flag": "br"
-      },
-      {
-        "code": "ja-JP",
-        "name": "JP",
-        "flag": "jp"
-      },
-      {
-        "code": "zh-CN",
-        "name": "CN",
-        "flag": "cn"
-      },
-      {
-        "code": "en-IN",
-        "name": "IN",
-        "flag": "in"
-      }
-    ],
-    "titles": {
-      "en-GB": "Where rainbows fall. Rainbow Falls on the Wailuku River, Hawaii",
-      "en-CA": "Where rainbows fall. Rainbow Falls on the Wailuku River, Hawaii",
-      "de-DE": "Wo Regenbogen fallen. Rainbow Falls am Wailuku River, Hawaii",
-      "fr-FR": "Là où tombent les arcs-en-ciel. Chutes Rainbow sur la rivière Wailuku, Hawaii",
-      "it-IT": "Dove nascono gli arcobaleni",
-      "es-ES": "Un arcoíris entre la selva. Rainbow Falls, río Wailuku, Hilo, Hawái, Estados Unidos",
-      "pt-BR": "Arco-íris em queda livre",
-      "ja-JP": "虹が舞い降りる滝. ワイルク川のレインボー・フォールズ、ハワイ州",
-      "zh-CN": "怀卢库河上的彩虹瀑布，希洛市，夏威夷州，美国",
-      "en-IN": "Where rainbows fall. Rainbow Falls on the Wailuku River, Hawaii"
-    },
-    "copyrights": {
-      "en-GB": "Rainbow Falls on the Wailuku River, Hilo, Hawaii, USA (© Peter Unger/Getty Images)",
-      "en-CA": "Rainbow Falls on the Wailuku River, Hilo, Hawaii, USA (© Peter Unger/Getty Images)",
-      "de-DE": "Rainbow Falls am Wailuku River, Hilo, Hawaii, USA (© Peter Unger/Getty Images)",
-      "fr-FR": "Cascades Rainbow sur la rivière Wailuku, Hilo, Hawaï, États-Unis (© Peter Unger/Getty Images)",
-      "it-IT": "Rainbow Falls sul fiume Wailuku, Hilo, Hawaii, Stati Uniti (© Peter Unger/Getty Images)",
-      "es-ES": "Rainbow Falls, río Wailuku, Hilo, Hawái, Estados Unidos (© Peter Unger/Getty Images)",
-      "pt-BR": "Rainbow Falls no rio Wailuku, Hilo, Havaí, EUA (© Peter Unger/Getty Images)",
-      "ja-JP": "ワイルク川のレインボー・フォールズ、ヒロ、ハワイ州、アメリカ (© Peter Unger/Getty Images)",
-      "zh-CN": "怀卢库河上的彩虹瀑布，希洛市，夏威夷州，美国 (© Peter Unger/Getty Images)",
-      "en-IN": "Rainbow Falls on the Wailuku River, Hilo, Hawaii, USA (© Peter Unger/Getty Images)"
-    },
-    "descs": {
-      "en-GB": "Water, sunlight and lush greenery come together at Rainbow Falls in Hilo, on the island of Hawaii. Here, the Wailuku River plunges around 24 metres over a lava ledge, sending mist into the air as it reaches the pool below. On sunny mornings, the mist can catch the light and produce the colourful rainbows that gave the falls their name. Known in Hawaiian as Waiānuenue, meaning 'rainbow water', this striking waterfall is surrounded by tropical vegetation and has a special place in Hawaiian legend.",
-      "en-CA": "Water, sunlight and lush greenery come together at Rainbow Falls in Hilo, on Hawaii's Big Island. Here, the Wailuku River plunges around 24 metres over a lava ledge, sending mist into the air as it reaches the pool below. On sunny mornings, that mist can catch the light and produce the colourful rainbows that gave the falls their name. Known in Hawaiian as Waiānuenue, meaning 'rainbow water', this striking waterfall is surrounded by tropical vegetation and has a special place in Hawaiian legend.",
-      "de-DE": "Wasser, Sonnenlicht und üppige Vegetation harmonieren perfekt miteinander bei den Rainbow Falls in Hilo auf Hawaiis Big Island. Der Wailuku River fällt 24 Meter über einen Lavafelsen in die Tiefe und wirbelt dabei Wassernebel in die Luft, bevor er in das darunter liegende Becken stürzt. Bei sonnigem Wetter fängt dieser Nebel das Licht ein und erzeugt die farbenprächtigen Regenbögen, die den Wasserfällen ihren Namen gaben. Auf Hawaiianisch als „Waiānuenue“ bekannt, was so viel wie „Regenbogenwasser“ bedeutet, nimmt dieses Naturwunder inmitten der tropischen Landschaft einen besonderen Platz in der hawaiianischen Mythologie ein.",
-      "fr-FR": "L'eau, la lumière et la végétation luxuriante se mêlent harmonieusement pour mettre en valeur les chutes Rainbow de Hilo, sur la Grande Île d'Hawaï. Ici, la rivière Wailuku dévale une paroi de lave de 24 mètres, projetant un voile de brume dans les airs lorsqu'elle atteint le bassin en contrebas. Les matins ensoleillés, cette brume capte la lumière et forme des arcs-en-ciel saisissants qui ont donné leur nom à cette cascade.",
-      "es-ES": "Rainbow Falls cae unos 24 metros sobre una antigua gruta de lava en el río Wailuku, cerca de Hilo, en la isla de Hawái. Su nombre se debe a los arcoíris que suelen formarse en la bruma cuando la luz del sol alcanza la cascada durante la mañana.",
-      "ja-JP": "ハワイ島ヒロにあるレインボー・フォールズでは、水と光、緑豊かな自然がひとつになった景色が広がります。ワイルク川が溶岩の岩棚から約24m下へと流れ落ち、滝つぼからは水しぶきが霧のように立ちのぼります。晴れた日の朝には、この霧に日差しが当たって虹がかかることがあり、それが滝の名前の由来になりました。ハワイ語では「ワイアーヌエヌエ」と呼ばれ、「虹の水」という意味があります。熱帯の木々に囲まれたこの滝は、古くから伝わる伝説にも登場する特別な場所です。",
-      "en-IN": "Water, sunlight and lush greenery come together at Rainbow Falls in Hilo, on Hawaii's Big Island. Here, the Wailuku River plunges 24 metres over a lava ledge, sending mist into the air as it reaches the pool below. On sunny mornings, that mist can catch the light and produce the colourful rainbows that gave the falls their name. Known in Hawaiian as Waiānuenue, meaning 'rainbow water', this striking waterfall is surrounded by tropical vegetation and has a special place in Hawaiian legend.",
-      "it-IT": "Acqua, luce e vegetazione tropicale si incontrano alle Rainbow Falls di Hilo, sulla “Big Island” delle Hawaii. Qui, il fiume Wailuku compie un salto di circa 24 metri da una parete di lava, sollevando una spettacolare nube di spruzzi prima di raggiungere lo specchio d’acqua sottostante. Nelle mattinate di sole, la luce attraversa la nuvola di gocce, creando i suggestivi arcobaleni che danno il nome a questo luogo. Conosciute in hawaiano come Waiānuenue (acqua arcobaleno), e circondate da una vegetazione lussureggiante, queste maestose cascate occupano un posto speciale nelle leggende dell’isola.",
-      "pt-BR": "Água, luz do sol e vegetação exuberante se encontram nas Rainbow Falls, em Hilo, na Ilha Grande do Havaí. Ali, o rio Wailuku despenca cerca de 24 metros sobre uma formação rochosa de lava, criando uma névoa ao atingir o poço abaixo. Nas manhãs ensolaradas, essa névoa pode captar a luz e formar os arco-íris coloridos que deram nome à cachoeira. Conhecida em havaiano como Waiānuenue, que significa “água do arco-íris”, essa impressionante queda-d’água é cercada por vegetação tropical e ocupa um lugar especial nas lendas havaianas.",
-      "zh-CN": "在夏威夷大岛的希洛，水流、阳光与葱郁绿意交汇于彩虹瀑布。威陆库河的河水从80英尺高的熔岩岩壁上奔流而下，落入下方的水潭时激起水雾。晴朗的早晨，阳光照进水雾，便可能映出为瀑布赋名的绚丽彩虹。这座壮观的瀑布在夏威夷语中称为瓦伊阿努埃努埃（Waiānuenue），意为“彩虹之水”；它四周环绕着热带植被，在夏威夷传说中也占有特殊地位。"
-    },
-    "quickFacts": {
-      "zh-CN": "根据夏威夷传说，彩虹瀑布下方的洞穴曾是希娜的居所；她是半神毛伊的母亲。"
-    },
-    "captions": {
-      "en-GB": "Rainbow Falls on the Wailuku River, Hawaii",
-      "en-CA": "Rainbow Falls on the Wailuku River, Hawaii",
-      "de-DE": "Rainbow Falls am Wailuku River, Hawaii",
-      "fr-FR": "Chutes Rainbow sur la rivière Wailuku, Hawaii",
-      "it-IT": "",
-      "es-ES": "Rainbow Falls, río Wailuku, Hilo, Hawái, Estados Unidos",
-      "pt-BR": "",
-      "ja-JP": "ワイルク川のレインボー・フォールズ、ハワイ州",
-      "zh-CN": "",
-      "en-IN": "Rainbow Falls on the Wailuku River, Hawaii"
-    },
-    "copyrightlinks": {
-      "en-GB": "https://www.bing.com/search?q=Rainbow+Falls+Wailuku+River+Hawaii&form=hpcapt&filters=HpDate%3a%2220261126_0000%22",
-      "en-CA": "https://www.bing.com/search?q=Rainbow+Falls+Wailuku+River+Hawaii&form=hpcapt&filters=HpDate%3a%2220261126_0500%22",
-      "de-DE": "https://www.bing.com/search?q=Rainbow+Falls+Hawaii+Vereinigte+Staaten&form=hpcapt&filters=HpDate%3a%2220261125_2300%22",
-      "fr-FR": "https://www.bing.com/search?q=Chutes+Rainbow+Wailuku+Hawa%c3%af&form=hpcapt&filters=HpDate%3a%2220261125_2300%22",
-      "it-IT": "https://www.bing.com/search?q=Cascate+Rainbow+Falls+Fiume+Wailuku+Hawaii&form=hpcapt",
-      "es-ES": "https://www.bing.com/search?q=Rainbow+Falls+R%c3%ado+Wailuku+Haw%c3%a1i&form=hpcapt&filters=HpDate%3a%2220261125_2300%22",
-      "pt-BR": "https://www.bing.com/search?q=Rainbow+Falls+Rio+Wailuku+no+Hava%c3%ad&form=hpcapt&mkt=pt-br",
-      "ja-JP": "https://www.bing.com/search?q=%e3%83%ac%e3%82%a4%e3%83%b3%e3%83%9c%e3%83%bc%e3%83%bb%e3%83%95%e3%82%a9%e3%83%bc%e3%83%ab%e3%82%ba+%e3%83%af%e3%82%a4%e3%83%ab%e3%82%af%e5%b7%9d+%e3%83%8f%e3%83%af%e3%82%a4&form=hpcapt&filters=HpDate%3a%2220261125_1500%22",
-      "zh-CN": "https://www.bing.com/search?q=%e5%a4%8f%e5%a8%81%e5%a4%b7%e5%b7%9e%e6%80%80%e5%8d%a2%e5%ba%93%e6%b2%b3%e7%9a%84%e5%bd%a9%e8%99%b9%e7%80%91%e5%b8%83&form=hpcapt&mkt=zh-cn",
-      "en-IN": "https://www.bing.com/search?q=Rainbow+Falls+Wailuku+River+Hawaii&form=hpcapt&filters=HpDate%3a%2220261125_1830%22"
-    },
-    "urlbases": {
-      "en-GB": "/th?id=OHR.RFHilo_EN-GB7287228600",
-      "en-CA": "/th?id=OHR.RFHilo_EN-CA6698357173",
-      "de-DE": "/th?id=OHR.RFHilo_DE-DE3182652312",
-      "fr-FR": "/th?id=OHR.RFHilo_FR-FR7467471346",
-      "it-IT": "/th?id=OHR.RFHilo_IT-IT3377596162",
-      "es-ES": "/th?id=OHR.RFHilo_ES-ES7516757686",
-      "pt-BR": "/th?id=OHR.RFHilo_PT-BR6954250665",
-      "ja-JP": "/th?id=OHR.RFHilo_JA-JP7653681991",
-      "zh-CN": "/th?id=OHR.RFHilo_ZH-CN5962114314",
-      "en-IN": "/th?id=OHR.RFHilo_EN-IN3818497787"
     }
   },
   "FirstFrost": {
