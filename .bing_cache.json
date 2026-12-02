@@ -1,4 +1,148 @@
 {
+  "ValettaSunrise": {
+    "name": "ValettaSunrise",
+    "urlbase": "/th?id=OHR.ValettaSunrise_EN-US6993641480",
+    "date": "20261202",
+    "dateFormatted": "December 02, 2026",
+    "markets": [
+      {
+        "code": "en-US",
+        "name": "US",
+        "flag": "us"
+      },
+      {
+        "code": "en-GB",
+        "name": "UK",
+        "flag": "gb"
+      },
+      {
+        "code": "en-CA",
+        "name": "CA",
+        "flag": "ca"
+      },
+      {
+        "code": "de-DE",
+        "name": "DE",
+        "flag": "de"
+      },
+      {
+        "code": "fr-FR",
+        "name": "FR",
+        "flag": "fr"
+      },
+      {
+        "code": "it-IT",
+        "name": "IT",
+        "flag": "it"
+      },
+      {
+        "code": "es-ES",
+        "name": "ES",
+        "flag": "es"
+      },
+      {
+        "code": "pt-BR",
+        "name": "BR",
+        "flag": "br"
+      },
+      {
+        "code": "ja-JP",
+        "name": "JP",
+        "flag": "jp"
+      },
+      {
+        "code": "zh-CN",
+        "name": "CN",
+        "flag": "cn"
+      },
+      {
+        "code": "en-IN",
+        "name": "IN",
+        "flag": "in"
+      }
+    ],
+    "titles": {
+      "en-US": "Dawn over Valletta. Sunrise in Valletta, Malta",
+      "en-GB": "Dawn over Valletta. Sunrise in Valletta, Malta",
+      "en-CA": "Dawn over Valletta. Sunrise in Valletta, Malta",
+      "de-DE": "Morgendämmerung über Valletta. Sonnenaufgang in Valletta, Malta",
+      "fr-FR": "L'aube sur La Valette. Lever du soleil à La Valette, Malte",
+      "it-IT": "La Valletta al risveglio",
+      "es-ES": "Amanecer sobre La Valeta. Amanecer en La Valeta, Malta",
+      "pt-BR": "Valletta acordou bonita",
+      "ja-JP": "朝日に染まるバレッタ. 朝日に照らされるバレッタ、マルタ",
+      "zh-CN": "瓦莱塔历史名城，马耳他",
+      "en-IN": "Dawn over Valletta. Sunrise in Valletta, Malta"
+    },
+    "copyrights": {
+      "en-US": "The historic city of Valletta, Malta (© RudyBalasko/Getty Images)",
+      "en-GB": "The historic city of Valletta, Malta (© RudyBalasko/Getty Images)",
+      "en-CA": "The historic city of Valletta, Malta (© RudyBalasko/Getty Images)",
+      "de-DE": "Die Altstadt von Valletta, Malta (© RudyBalasko/Getty Images)",
+      "fr-FR": "Cité historique de la Valette, Malte (© RudyBalasko/Getty Images)",
+      "it-IT": "La Valletta, città storica, Malta (© RudyBalasko/Getty Images)",
+      "es-ES": "La ciudad histórica de La Valeta, Malta (© RudyBalasko/Getty Images)",
+      "pt-BR": "A cidade histórica de Valletta, Malta (© RudyBalasko/Getty Images)",
+      "ja-JP": "歴史ある街バレッタ、マルタ (© RudyBalasko/Getty Images)",
+      "zh-CN": "瓦莱塔历史名城，马耳他 (© RudyBalasko/Getty Images)",
+      "en-IN": "The historic city of Valletta, Malta (© RudyBalasko/Getty Images)"
+    },
+    "descs": {
+      "en-US": "The fortress city of Valletta towers above the coast of Malta, surrounded by imposing walls rising out of the Mediterranean Sea. Founded in 1566, a year after the island country came under siege from the Ottoman Empire, it was built by the ruling knights of the Order of St. John to ward off future invasions.",
+      "en-GB": "The fortress city of Valletta towers above the coast of Malta, surrounded by imposing walls rising out of the Mediterranean Sea. Founded in 1566, a year after the island was besieged by the Ottoman Empire, it was built by the ruling Knights of the Order of St John to ward off future invasions.",
+      "en-CA": "Perched on a rocky peninsula overlooking the Mediterranean, Valletta is a compact capital rich in history, architecture and cultural heritage. Founded in the 16th century by the Order of St. John, the city was designed as a fortified stronghold and remains one of Europe's most impressive examples of military planning. Built from local limestone, its streets glow with warm golden tones that are especially striking in the early morning and evening light. Historic landmarks, grand churches and fortified walls line the cityscape, reflecting centuries of resilience and strategic importance. Today, Valletta's blend of history, culture and waterfront views continues to make it one of Malta's most captivating destinations.",
+      "de-DE": "Die Festungsstadt Valletta thront über der Küste Maltas, geschützt durch die hoch aus dem Mittelmeer ragende, imposante Stadtmauer. Gegründet wurde die befestigte Stadt von den damaligen Herrschern, den Rittern des Johanniterordens, im Jahr 1566. Ein Jahr, nachdem der Inselstaat vom Osmanischen Reich belagert worden war, sollte sie künftige Invasionen abwehren.",
+      "fr-FR": "La cité fortifiée de La Valette domine la côte maltaise, entourée d'imposants remparts qui surgissent au-dessus de la mer Méditerranée. Fondée en 1566, un an après le siège de l'archipel par l'Empire ottoman, elle fut édifiée par les chevaliers de l'Ordre de Saint-Jean afin de prévenir toute invasion future. Elle porte le nom de son Grand maitre, le Français Jean de la Valette.",
+      "es-ES": "La ciudad fortificada de La Valeta se alza sobre la costa de Malta, rodeada de imponentes murallas que emergen del mar Mediterráneo.Fundada en 1566, un año después de que la nación insular sufriera el asedio del Imperio otomano, fue construida por los caballeros de la Orden de San Juan, que gobernaban la isla, para disuadir futuras invasiones.",
+      "ja-JP": "朝日に染まるバレッタ. 歴史ある街バレッタ、マルタ. 地中海に浮かぶマルタの首都バレッタは、高い城壁に囲まれた歴史ある街です。1566年、オスマン帝国の侵攻に備え、聖ヨハネ騎士団によって築かれました。地元で採れる石灰岩で造られた建物は、太陽の光を浴びると蜂蜜色に輝きます。街全体が世界遺産に登録されており、写真でひときわ目を引く大きなドームは、カルメル山の聖母教会のものです。",
+      "en-IN": "The fortress city of Valletta towers above the coast of Malta, surrounded by imposing walls rising out of the Mediterranean Sea. Founded in 1566, a year after the island country came under siege from the Ottoman Empire, it was built by the ruling knights of the Order of St John to ward off future invasions.",
+      "it-IT": "Protetta da mura che sembrano emergere dal Mediterraneo, La Valletta venne fondata nel 1566 dall’Ordine dei Cavalieri di San Giovanni al termine dell’assedio ottomano, con lo scopo di difendere l’isola da nuove invasioni. Costruita con locale pietra calcarea, la città deve a questa roccia il suo colore dorato. Oggi La Valletta è patrimonio UNESCO e custodisce un’eccezionale concentrazione di monumenti. Nell’immagine, spiccano il campanile della Cattedrale di San Paolo e la cupola della chiesa di Nostra Signora del Carmelo, bombardata durante la Seconda guerra mondiale. Ricostruita nel 1958, la basilica testimonia la resilienza di Malta, crocevia strategico storicamente ambito dagli invasori.",
+      "pt-BR": "A cidade-fortaleza de Valletta ergue-se imponente sobre a costa de Malta, cercada por muralhas grandiosas que parecem emergir do Mar Mediterrâneo. Fundada em 1566, um ano depois de Malta ter sido sitiada pelo Império Otomano, a cidade foi construída pelos cavaleiros da Ordem de São João, que governavam a ilha, com o objetivo de repelir futuras invasões. Valletta foi erguida com calcário extraído localmente, o que lhe confere um tom cor de mel. Reconhecida como Patrimônio Mundial da UNESCO, abriga uma das maiores concentrações de monumentos históricos do mundo.",
+      "zh-CN": "堡垒之城瓦莱塔高踞马耳他海岸，四周雄伟的城墙从地中海边拔地而起。"
+    },
+    "quickFacts": {
+      "zh-CN": "尽管瓦莱塔地处多丘陵的半岛，16世纪的军事工程师仍为这座城市规划了整齐的网格状街道。"
+    },
+    "captions": {
+      "en-US": "Sunrise in Valletta, Malta",
+      "en-GB": "Sunrise in Valletta, Malta",
+      "en-CA": "Sunrise in Valletta, Malta",
+      "de-DE": "Sonnenaufgang in Valletta, Malta",
+      "fr-FR": "Lever du soleil à La Valette, Malte",
+      "it-IT": "",
+      "es-ES": "Amanecer en La Valeta, Malta",
+      "pt-BR": "",
+      "ja-JP": "朝日に照らされるバレッタ、マルタ",
+      "zh-CN": "",
+      "en-IN": "Sunrise in Valletta, Malta"
+    },
+    "copyrightlinks": {
+      "en-US": "https://www.bing.com/search?q=valletta+malta&form=hpcapt&filters=HpDate%3a%2220261202_0800%22",
+      "en-GB": "https://www.bing.com/search?q=valletta+malta&form=hpcapt&filters=HpDate%3a%2220261202_0000%22",
+      "en-CA": "https://www.bing.com/search?q=valletta+malta&form=hpcapt&filters=HpDate%3a%2220261202_0500%22",
+      "de-DE": "https://www.bing.com/search?q=Valletta%2c+Malta&form=hpcapt&filters=HpDate%3a%2220261201_2300%22",
+      "fr-FR": "https://www.bing.com/search?q=la+valette+malte&form=hpcapt&filters=HpDate%3a%2220261201_2300%22",
+      "it-IT": "https://www.bing.com/search?q=La+Valletta+Malta&form=hpcapt",
+      "es-ES": "https://www.bing.com/search?q=valletta+malta&form=hpcapt&filters=HpDate%3a%2220261201_2300%22",
+      "pt-BR": "https://www.bing.com/search?q=valletta+malta&form=hpcapt&mkt=pt-br",
+      "ja-JP": "https://www.bing.com/search?q=%e3%83%90%e3%83%ac%e3%83%83%e3%82%bf+%e3%83%9e%e3%83%ab%e3%82%bf&form=hpcapt&filters=HpDate%3a%2220261201_1500%22",
+      "zh-CN": "https://www.bing.com/search?q=%e7%93%a6%e8%8e%b1%e5%a1%94+%e9%a9%ac%e8%80%b3%e4%bb%96&form=hpcapt&mkt=zh-cn",
+      "en-IN": "https://www.bing.com/search?q=valletta+malta&form=hpcapt&filters=HpDate%3a%2220261201_1830%22"
+    },
+    "urlbases": {
+      "en-US": "/th?id=OHR.ValettaSunrise_EN-US6993641480",
+      "en-GB": "/th?id=OHR.ValettaSunrise_EN-GB2954604986",
+      "en-CA": "/th?id=OHR.ValettaSunrise_EN-CA4720770252",
+      "de-DE": "/th?id=OHR.ValettaSunrise_DE-DE8288666758",
+      "fr-FR": "/th?id=OHR.ValettaSunrise_FR-FR3681826465",
+      "it-IT": "/th?id=OHR.ValettaSunrise_IT-IT6961262669",
+      "es-ES": "/th?id=OHR.ValettaSunrise_ES-ES7433688038",
+      "pt-BR": "/th?id=OHR.ValettaSunrise_PT-BR7022481952",
+      "ja-JP": "/th?id=OHR.ValettaSunrise_JA-JP6687467601",
+      "zh-CN": "/th?id=OHR.ValettaSunrise_ZH-CN2806828520",
+      "en-IN": "/th?id=OHR.ValettaSunrise_EN-IN8479375270"
+    }
+  },
   "EmperorAntarctica": {
     "name": "EmperorAntarctica",
     "urlbase": "/th?id=OHR.EmperorAntarctica_EN-US6872270978",
@@ -825,7 +969,7 @@
       "es-ES": "Centinelas de piedra y nieve. Sunset Point, Parque Nacional Bryce Canyon, Utah",
       "pt-BR": "Até o deserto sente frio",
       "ja-JP": "赤い奇岩の雪化粧. ブライスキャニオン国立公園、ユタ州",
-      "zh-CN": "日落观景点，布莱斯峡谷国家公园，犹他州",
+      "zh-CN": "美国西南部的一场雪",
       "en-IN": "When snow meets red rock. Bryce Canyon National Park, Utah, USA"
     },
     "copyrights": {
@@ -1672,21 +1816,6 @@
         "code": "pt-BR",
         "name": "BR",
         "flag": "br"
-      },
-      {
-        "code": "ja-JP",
-        "name": "JP",
-        "flag": "jp"
-      },
-      {
-        "code": "zh-CN",
-        "name": "CN",
-        "flag": "cn"
-      },
-      {
-        "code": "en-IN",
-        "name": "IN",
-        "flag": "in"
       }
     ],
     "titles": {
@@ -1739,10 +1868,7 @@
       "fr-FR": "Journée mondiale de la philosophie",
       "it-IT": "",
       "es-ES": "Día Mundial de la Filosofía",
-      "pt-BR": "",
-      "ja-JP": "世界哲学の日",
-      "zh-CN": "",
-      "en-IN": "World Philosophy Day"
+      "pt-BR": ""
     },
     "copyrightlinks": {
       "en-US": "https://www.bing.com/search?q=World+Philosophy+Day&form=hpcapt&filters=HpDate%3a%2220261119_0800%22",
@@ -1752,10 +1878,7 @@
       "fr-FR": "https://www.bing.com/search?q=Journ%c3%a9e+mondiale+de+la+philosophie&form=hpcapt&filters=HpDate%3a%2220261118_2300%22",
       "it-IT": "https://www.bing.com/search?q=Giornata+Mondiale+della+Filosofia&form=hpcapt",
       "es-ES": "https://www.bing.com/search?q=D%c3%ada+Mundial+de+la+Filosof%c3%ada&form=hpcapt&filters=HpDate%3a%2220261118_2300%22",
-      "pt-BR": "https://www.bing.com/search?q=Dia+Mundial+da+Filosofia&form=hpcapt&mkt=pt-br",
-      "ja-JP": "https://www.bing.com/search?q=%e4%b8%96%e7%95%8c%e5%93%b2%e5%ad%a6%e3%81%ae%e6%97%a5&form=hpcapt&filters=HpDate%3a%2220261118_1500%22",
-      "zh-CN": "https://www.bing.com/search?q=%e4%b8%96%e7%95%8c%e5%93%b2%e5%ad%a6%e6%97%a5&form=hpcapt&mkt=zh-cn",
-      "en-IN": "https://www.bing.com/search?q=World+Philosophy+Day&form=hpcapt&filters=HpDate%3a%2220261118_1830%22"
+      "pt-BR": "https://www.bing.com/search?q=Dia+Mundial+da+Filosofia&form=hpcapt&mkt=pt-br"
     },
     "urlbases": {
       "en-US": "/th?id=OHR.KnowledgeSculpture_EN-US9746703110",
@@ -1765,10 +1888,220 @@
       "fr-FR": "/th?id=OHR.KnowledgeSculpture_FR-FR2837374405",
       "it-IT": "/th?id=OHR.KnowledgeSculpture_IT-IT1368212298",
       "es-ES": "/th?id=OHR.KnowledgeSculpture_ES-ES4863914751",
-      "pt-BR": "/th?id=OHR.KnowledgeSculpture_PT-BR4000726900",
-      "ja-JP": "/th?id=OHR.KnowledgeSculpture_JA-JP6514822082",
-      "zh-CN": "/th?id=OHR.KnowledgeSculpture_ZH-CN3168800853",
-      "en-IN": "/th?id=OHR.KnowledgeSculpture_EN-IN5790560543"
+      "pt-BR": "/th?id=OHR.KnowledgeSculpture_PT-BR4000726900"
+    }
+  },
+  "RFHilo": {
+    "name": "RFHilo",
+    "urlbase": "/th?id=OHR.RFHilo_EN-GB7287228600",
+    "date": "20261126",
+    "dateFormatted": "November 26, 2026",
+    "markets": [
+      {
+        "code": "en-GB",
+        "name": "UK",
+        "flag": "gb"
+      },
+      {
+        "code": "en-CA",
+        "name": "CA",
+        "flag": "ca"
+      },
+      {
+        "code": "de-DE",
+        "name": "DE",
+        "flag": "de"
+      },
+      {
+        "code": "fr-FR",
+        "name": "FR",
+        "flag": "fr"
+      },
+      {
+        "code": "it-IT",
+        "name": "IT",
+        "flag": "it"
+      },
+      {
+        "code": "es-ES",
+        "name": "ES",
+        "flag": "es"
+      },
+      {
+        "code": "pt-BR",
+        "name": "BR",
+        "flag": "br"
+      },
+      {
+        "code": "ja-JP",
+        "name": "JP",
+        "flag": "jp"
+      },
+      {
+        "code": "zh-CN",
+        "name": "CN",
+        "flag": "cn"
+      },
+      {
+        "code": "en-IN",
+        "name": "IN",
+        "flag": "in"
+      }
+    ],
+    "titles": {
+      "en-GB": "Where rainbows fall. Rainbow Falls on the Wailuku River, Hawaii",
+      "en-CA": "Where rainbows fall. Rainbow Falls on the Wailuku River, Hawaii",
+      "de-DE": "Wo Regenbogen fallen. Rainbow Falls am Wailuku River, Hawaii",
+      "fr-FR": "Là où tombent les arcs-en-ciel. Chutes Rainbow sur la rivière Wailuku, Hawaii",
+      "it-IT": "Dove nascono gli arcobaleni",
+      "es-ES": "Un arcoíris entre la selva. Rainbow Falls, río Wailuku, Hilo, Hawái, Estados Unidos",
+      "pt-BR": "Arco-íris em queda livre",
+      "ja-JP": "虹が舞い降りる滝. ワイルク川のレインボー・フォールズ、ハワイ州",
+      "zh-CN": "彩虹落下的地方",
+      "en-IN": "Where rainbows fall. Rainbow Falls on the Wailuku River, Hawaii"
+    },
+    "copyrights": {
+      "en-GB": "Rainbow Falls on the Wailuku River, Hilo, Hawaii, USA (© Peter Unger/Getty Images)",
+      "en-CA": "Rainbow Falls on the Wailuku River, Hilo, Hawaii, USA (© Peter Unger/Getty Images)",
+      "de-DE": "Rainbow Falls am Wailuku River, Hilo, Hawaii, USA (© Peter Unger/Getty Images)",
+      "fr-FR": "Cascades Rainbow sur la rivière Wailuku, Hilo, Hawaï, États-Unis (© Peter Unger/Getty Images)",
+      "it-IT": "Rainbow Falls sul fiume Wailuku, Hilo, Hawaii, Stati Uniti (© Peter Unger/Getty Images)",
+      "es-ES": "Rainbow Falls, río Wailuku, Hilo, Hawái, Estados Unidos (© Peter Unger/Getty Images)",
+      "pt-BR": "Rainbow Falls no rio Wailuku, Hilo, Havaí, EUA (© Peter Unger/Getty Images)",
+      "ja-JP": "ワイルク川のレインボー・フォールズ、ヒロ、ハワイ州、アメリカ (© Peter Unger/Getty Images)",
+      "zh-CN": "怀卢库河上的彩虹瀑布，希洛市，夏威夷州，美国 (© Peter Unger/Getty Images)",
+      "en-IN": "Rainbow Falls on the Wailuku River, Hilo, Hawaii, USA (© Peter Unger/Getty Images)"
+    },
+    "descs": {
+      "en-GB": "Water, sunlight and lush greenery come together at Rainbow Falls in Hilo, on the island of Hawaii. Here, the Wailuku River plunges around 24 metres over a lava ledge, sending mist into the air as it reaches the pool below. On sunny mornings, the mist can catch the light and produce the colourful rainbows that gave the falls their name. Known in Hawaiian as Waiānuenue, meaning 'rainbow water', this striking waterfall is surrounded by tropical vegetation and has a special place in Hawaiian legend.",
+      "en-CA": "Water, sunlight and lush greenery come together at Rainbow Falls in Hilo, on Hawaii's Big Island. Here, the Wailuku River plunges around 24 metres over a lava ledge, sending mist into the air as it reaches the pool below. On sunny mornings, that mist can catch the light and produce the colourful rainbows that gave the falls their name. Known in Hawaiian as Waiānuenue, meaning 'rainbow water', this striking waterfall is surrounded by tropical vegetation and has a special place in Hawaiian legend.",
+      "de-DE": "Wasser, Sonnenlicht und üppige Vegetation harmonieren perfekt miteinander bei den Rainbow Falls in Hilo auf Hawaiis Big Island. Der Wailuku River fällt 24 Meter über einen Lavafelsen in die Tiefe und wirbelt dabei Wassernebel in die Luft, bevor er in das darunter liegende Becken stürzt. Bei sonnigem Wetter fängt dieser Nebel das Licht ein und erzeugt die farbenprächtigen Regenbögen, die den Wasserfällen ihren Namen gaben. Auf Hawaiianisch als „Waiānuenue“ bekannt, was so viel wie „Regenbogenwasser“ bedeutet, nimmt dieses Naturwunder inmitten der tropischen Landschaft einen besonderen Platz in der hawaiianischen Mythologie ein.",
+      "fr-FR": "L'eau, la lumière et la végétation luxuriante se mêlent harmonieusement pour mettre en valeur les chutes Rainbow de Hilo, sur la Grande Île d'Hawaï. Ici, la rivière Wailuku dévale une paroi de lave de 24 mètres, projetant un voile de brume dans les airs lorsqu'elle atteint le bassin en contrebas. Les matins ensoleillés, cette brume capte la lumière et forme des arcs-en-ciel saisissants qui ont donné leur nom à cette cascade.",
+      "es-ES": "Rainbow Falls cae unos 24 metros sobre una antigua gruta de lava en el río Wailuku, cerca de Hilo, en la isla de Hawái. Su nombre se debe a los arcoíris que suelen formarse en la bruma cuando la luz del sol alcanza la cascada durante la mañana.",
+      "ja-JP": "ハワイ島ヒロにあるレインボー・フォールズでは、水と光、緑豊かな自然がひとつになった景色が広がります。ワイルク川が溶岩の岩棚から約24m下へと流れ落ち、滝つぼからは水しぶきが霧のように立ちのぼります。晴れた日の朝には、この霧に日差しが当たって虹がかかることがあり、それが滝の名前の由来になりました。ハワイ語では「ワイアーヌエヌエ」と呼ばれ、「虹の水」という意味があります。熱帯の木々に囲まれたこの滝は、古くから伝わる伝説にも登場する特別な場所です。",
+      "en-IN": "Water, sunlight and lush greenery come together at Rainbow Falls in Hilo, on Hawaii's Big Island. Here, the Wailuku River plunges 24 metres over a lava ledge, sending mist into the air as it reaches the pool below. On sunny mornings, that mist can catch the light and produce the colourful rainbows that gave the falls their name. Known in Hawaiian as Waiānuenue, meaning 'rainbow water', this striking waterfall is surrounded by tropical vegetation and has a special place in Hawaiian legend.",
+      "it-IT": "Acqua, luce e vegetazione tropicale si incontrano alle Rainbow Falls di Hilo, sulla “Big Island” delle Hawaii. Qui, il fiume Wailuku compie un salto di circa 24 metri da una parete di lava, sollevando una spettacolare nube di spruzzi prima di raggiungere lo specchio d’acqua sottostante. Nelle mattinate di sole, la luce attraversa la nuvola di gocce, creando i suggestivi arcobaleni che danno il nome a questo luogo. Conosciute in hawaiano come Waiānuenue (acqua arcobaleno), e circondate da una vegetazione lussureggiante, queste maestose cascate occupano un posto speciale nelle leggende dell’isola.",
+      "pt-BR": "Água, luz do sol e vegetação exuberante se encontram nas Rainbow Falls, em Hilo, na Ilha Grande do Havaí. Ali, o rio Wailuku despenca cerca de 24 metros sobre uma formação rochosa de lava, criando uma névoa ao atingir o poço abaixo. Nas manhãs ensolaradas, essa névoa pode captar a luz e formar os arco-íris coloridos que deram nome à cachoeira. Conhecida em havaiano como Waiānuenue, que significa “água do arco-íris”, essa impressionante queda-d’água é cercada por vegetação tropical e ocupa um lugar especial nas lendas havaianas.",
+      "zh-CN": "在夏威夷大岛的希洛，水流、阳光与葱郁绿意交汇于彩虹瀑布。威陆库河的河水从80英尺高的熔岩岩壁上奔流而下，落入下方的水潭时激起水雾。晴朗的早晨，阳光照进水雾，便可能映出为瀑布赋名的绚丽彩虹。这座壮观的瀑布在夏威夷语中称为瓦伊阿努埃努埃（Waiānuenue），意为“彩虹之水”；它四周环绕着热带植被，在夏威夷传说中也占有特殊地位。"
+    },
+    "quickFacts": {
+      "zh-CN": "根据夏威夷传说，彩虹瀑布下方的洞穴曾是希娜的居所；她是半神毛伊的母亲。"
+    },
+    "captions": {
+      "en-GB": "Rainbow Falls on the Wailuku River, Hawaii",
+      "en-CA": "Rainbow Falls on the Wailuku River, Hawaii",
+      "de-DE": "Rainbow Falls am Wailuku River, Hawaii",
+      "fr-FR": "Chutes Rainbow sur la rivière Wailuku, Hawaii",
+      "it-IT": "",
+      "es-ES": "Rainbow Falls, río Wailuku, Hilo, Hawái, Estados Unidos",
+      "pt-BR": "",
+      "ja-JP": "ワイルク川のレインボー・フォールズ、ハワイ州",
+      "zh-CN": "",
+      "en-IN": "Rainbow Falls on the Wailuku River, Hawaii"
+    },
+    "copyrightlinks": {
+      "en-GB": "https://www.bing.com/search?q=Rainbow+Falls+Wailuku+River+Hawaii&form=hpcapt&filters=HpDate%3a%2220261126_0000%22",
+      "en-CA": "https://www.bing.com/search?q=Rainbow+Falls+Wailuku+River+Hawaii&form=hpcapt&filters=HpDate%3a%2220261126_0500%22",
+      "de-DE": "https://www.bing.com/search?q=Rainbow+Falls+Hawaii+Vereinigte+Staaten&form=hpcapt&filters=HpDate%3a%2220261125_2300%22",
+      "fr-FR": "https://www.bing.com/search?q=Chutes+Rainbow+Wailuku+Hawa%c3%af&form=hpcapt&filters=HpDate%3a%2220261125_2300%22",
+      "it-IT": "https://www.bing.com/search?q=Cascate+Rainbow+Falls+Fiume+Wailuku+Hawaii&form=hpcapt",
+      "es-ES": "https://www.bing.com/search?q=Rainbow+Falls+R%c3%ado+Wailuku+Haw%c3%a1i&form=hpcapt&filters=HpDate%3a%2220261125_2300%22",
+      "pt-BR": "https://www.bing.com/search?q=Rainbow+Falls+Rio+Wailuku+no+Hava%c3%ad&form=hpcapt&mkt=pt-br",
+      "ja-JP": "https://www.bing.com/search?q=%e3%83%ac%e3%82%a4%e3%83%b3%e3%83%9c%e3%83%bc%e3%83%bb%e3%83%95%e3%82%a9%e3%83%bc%e3%83%ab%e3%82%ba+%e3%83%af%e3%82%a4%e3%83%ab%e3%82%af%e5%b7%9d+%e3%83%8f%e3%83%af%e3%82%a4&form=hpcapt&filters=HpDate%3a%2220261125_1500%22",
+      "zh-CN": "https://www.bing.com/search?q=%e5%a4%8f%e5%a8%81%e5%a4%b7%e5%b7%9e%e6%80%80%e5%8d%a2%e5%ba%93%e6%b2%b3%e7%9a%84%e5%bd%a9%e8%99%b9%e7%80%91%e5%b8%83&form=hpcapt&mkt=zh-cn",
+      "en-IN": "https://www.bing.com/search?q=Rainbow+Falls+Wailuku+River+Hawaii&form=hpcapt&filters=HpDate%3a%2220261125_1830%22"
+    },
+    "urlbases": {
+      "en-GB": "/th?id=OHR.RFHilo_EN-GB7287228600",
+      "en-CA": "/th?id=OHR.RFHilo_EN-CA6698357173",
+      "de-DE": "/th?id=OHR.RFHilo_DE-DE3182652312",
+      "fr-FR": "/th?id=OHR.RFHilo_FR-FR7467471346",
+      "it-IT": "/th?id=OHR.RFHilo_IT-IT3377596162",
+      "es-ES": "/th?id=OHR.RFHilo_ES-ES7516757686",
+      "pt-BR": "/th?id=OHR.RFHilo_PT-BR6954250665",
+      "ja-JP": "/th?id=OHR.RFHilo_JA-JP7653681991",
+      "zh-CN": "/th?id=OHR.RFHilo_ZH-CN5962114314",
+      "en-IN": "/th?id=OHR.RFHilo_EN-IN3818497787"
+    }
+  },
+  "FicasBenghalensis": {
+    "name": "FicasBenghalensis",
+    "urlbase": "/th?id=OHR.FicasBenghalensis_JA-JP7585568374",
+    "date": "20261202",
+    "dateFormatted": "December 02, 2026",
+    "markets": [
+      {
+        "code": "ja-JP",
+        "name": "JP",
+        "flag": "jp"
+      },
+      {
+        "code": "zh-CN",
+        "name": "CN",
+        "flag": "cn"
+      },
+      {
+        "code": "en-IN",
+        "name": "IN",
+        "flag": "in"
+      }
+    ],
+    "titles": {
+      "ja-JP": "歴史に根を張る木. 遺跡に根を張るベンガルボダイジュ、ラジャスタン州、インド",
+      "zh-CN": "拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度",
+      "en-IN": "Rooted in history. Indian banyan tree on ruin, Rajasthan",
+      "en-US": "Rooted in history. Indian banyan tree on arch ruin, Ranthambore National Park, India",
+      "en-GB": "Rooted in history. Indian banyan tree on arch ruin, Ranthambore National Park, India",
+      "en-CA": "Rooted in history. Indian banyan tree on arch ruin, Ranthambore National Park, India",
+      "de-DE": "In der Geschichte verwurzelt. Indischer Banyanbaum auf einer alten Ruine, Ranthambore-Nationalpark, Indien",
+      "fr-FR": "Les racines de l'Histoire. Banyan indien sur une arche en ruines, Parc national de Ranthambore, Inde",
+      "it-IT": "Radici nel passato. Baniano sulle rovine di un arco, Parco Nazionale di Ranthambore, India",
+      "es-ES": "Raíces en la historia. Baniano indio sobre un arco en ruinas, Parque Nacional de Ranthambore, India",
+      "pt-BR": "História pela raiz. Figueira-de-bengala sobre ruína em arco, Parque Nacional de Ranthambore, Índia"
+    },
+    "copyrights": {
+      "ja-JP": "アーチ状の遺跡に根を張るベンガルボダイジュ、ランタンボール国立公園、インド (© Vincent Grafhorst/Minden Pictures)",
+      "zh-CN": "拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度 (© Vincent Grafhorst/Minden Pictures)",
+      "en-IN": "Indian banyan tree on arch ruin, Ranthambore National Park (© Vincent Grafhorst/Minden Pictures)",
+      "en-US": "© Vincent Grafhorst/Minden Pictures",
+      "en-GB": "© Vincent Grafhorst/Minden Pictures",
+      "en-CA": "© Vincent Grafhorst/Minden Pictures",
+      "de-DE": "© Vincent Grafhorst/Minden Pictures",
+      "fr-FR": "© Vincent Grafhorst/Minden Pictures",
+      "it-IT": "© Vincent Grafhorst/Minden Pictures",
+      "es-ES": "© Vincent Grafhorst/Minden Pictures",
+      "pt-BR": "© Vincent Grafhorst/Minden Pictures"
+    },
+    "descs": {
+      "ja-JP": "インドのランタンボール国立公園では、古い遺跡に根を張るベンガルボダイジュの姿が見られます。この木は、鳥が運んだ種から芽を出し、枝から気根を地面へ伸ばして、やがて太い幹のように成長していきます。大きく枝を広げた木は、野生動物に実やすみかを与え、人々には心地よい木陰をつくります。公園には10世紀にさかのぼる遺跡も残されており、古い石造りの建物を包み込むように伸びる根が、自然と歴史が重なり合う独特の景観を生み出しています。",
+      "en-IN": "Deep within Ranthambore National Park, Indian banyan trees take root. Unlike the trees that grow from the ground up, banyan seeds sprout on branches, buildings or ruins, dropped by passing birds. Once there, their aerial roots descend to the ground, slowly thickening into branch-supporting trunks. This allows the fig trees to spread over huge areas, providing fruit and shelter for wildlife and welcome shade for people.",
+      "en-US": "Deep within Ranthambore National Park, Indian banyan trees take root. Let the other trees grow from the ground up; banyan seeds sprout on branches, buildings, or ruins, dropped by passing birds. Once there, their aerial roots descend to the ground, slowly thickening into branch-supporting trunks. This allows the fig trees to spread over huge areas, providing fruit and shelter for wildlife, and welcome shade for people.",
+      "en-GB": "Deep within Ranthambore National Park, Indian banyan trees take root. Let other trees grow from the ground up; banyan seeds sprout on branches, buildings or ruins, dropped by passing birds. Once there, their aerial roots descend to the ground, slowly thickening into branch-supporting trunks. This allows the fig trees to spread over vast areas, providing fruit and shelter for wildlife, and welcome shade for people.",
+      "en-CA": "Deep within Rajasthan's Ranthambore National Park, banyan trees demonstrate nature's remarkable ability to reclaim and transform the landscape. Unlike most trees, banyans often begin life high above the ground, taking root on existing structures before sending aerial roots downward. Over time, these roots thicken into sturdy trunks, allowing the tree to spread across vast areas and create shelter for countless species. In today's scene, a sprawling banyan envelops a centuries-old stone arch, blending history and nature into a single striking image. Surrounded by the park's ancient ruins and rich wildlife, the tree stands as a powerful reminder that even the most enduring human-made structures eventually become part of the natural world once again.",
+      "de-DE": "Tief im Inneren des Ranthambore-Nationalparks schlagen indische Banyanbäume Wurzeln. Während andere Bäume aus der Erde wachsen, keimen die Samen der Banyanbäume auf Ästen, Gebäuden oder Ruinen, wo sie von vorbeifliegenden Vögeln fallen gelassen wurden. Von dort aus senken sich ihre Luftwurzeln zum Boden hinab und verdicken sich langsam zu Stämmen, die die Äste stützen. So können sich die Feigenbäume über riesige Flächen ausbreiten, Wildtieren Früchte und Schutz bieten und den Menschen willkommenen Schatten spenden.",
+      "fr-FR": "Au cœur du parc national de Ranthambore, au nord-ouest de l’Inde, les banians poussent de manière originale. Leurs graines déposées par les oiseaux de passage germent sur les branches, les bâtiments ou les ruines. Leurs racines aériennes grandissent et descendent ensuite vers le sol, s’épaississant peu à peu pour former des troncs. Cela permet ainsi aux figuiers de s’étendre sur de vastes étendues, offrant des fruits et un abri à la faune sauvage, ainsi qu’une ombre bienvenue aux visiteurs.",
+      "it-IT": "Nel Parco Nazionale di Ranthambore, in India, i baniani mettono radici dove meno te lo aspetti. I semi, trasportati dagli uccelli di passaggio, cadono sugli alberi sottostanti o sulle antiche rovine, germogliando ad altezze inusuali. Nel tempo, le radici si espandono fino al suolo, diventando nuovi tronchi che offrono frutti e riparo agli animali, nonché una fresca ombra ai visitatori. Nell’immagine, un baniano avvolge un antico arco di pietra, tra le rovine del parco, alcune risalenti al X secolo. Lentamente, la foresta si riprende ciò che l’uomo un tempo aveva costruito.",
+      "es-ES": "En lo más profundo del Parque Nacional de Ranthambore echan raíces los banianos indios. Mientras los demás árboles crecen de abajo arriba, las semillas del baniano brotan en ramas, edificios o ruinas, depositadas por las aves que pasan. Una vez allí, sus raíces aéreas descienden hasta el suelo y se van engrosando hasta convertirse en troncos que sostienen las ramas. Esto permite que estas higueras se extiendan por enormes superficies, y den fruto y cobijo a la fauna y una sombra bienvenida a las personas.",
+      "pt-BR": "Nas profundezas do Parque Nacional de Ranthambore, as figueiras-de-bengala criam raízes. Ao contrário de outras árvores que crescem a partir do solo, suas sementes brotam em galhos, construções ou ruínas, levadas até ali por aves que passam pelo local. Uma vez estabelecidas, suas raízes aéreas descem até o chão e engrossam aos poucos até se tornarem troncos que sustentam os galhos. Isso permite que essas figueiras se espalhem por áreas extensas, oferecendo frutos e abrigo à vida selvagem, além de uma sombra bem-vinda para as pessoas.",
+      "zh-CN": "在伦滕波尔国家公园深处，孟加拉榕扎下根来。其他树木从地面向上生长，而榕树的种子却由过往的鸟儿播撒，落在树枝、建筑或遗迹上萌发。随后，它们的气生根向地面伸展，逐渐长粗，成为支撑枝条的树干。这样，榕树便能向四周延展，覆盖广阔区域，为野生动物提供果实和栖身之所，也为人们带来荫凉。"
+    },
+    "quickFacts": {
+      "zh-CN": "孟加拉榕依靠微小的梅森榕小蜂（Eupristina masoni）传粉；除了醒目的气生根，它们还与这种昆虫有着密切的共生关系。"
+    },
+    "captions": {
+      "ja-JP": "遺跡に根を張るベンガルボダイジュ、ラジャスタン州、インド",
+      "zh-CN": "",
+      "en-IN": "Indian banyan tree on ruin, Rajasthan"
+    },
+    "copyrightlinks": {
+      "ja-JP": "https://www.bing.com/search?q=%e3%83%a9%e3%83%b3%e3%82%bf%e3%83%b3%e3%83%9c%e3%83%bc%e3%83%ab%e5%9b%bd%e7%ab%8b%e5%85%ac%e5%9c%92&form=hpcapt&filters=HpDate%3a%2220261202_1500%22",
+      "zh-CN": "https://www.bing.com/search?q=%e4%bc%a6%e6%bb%95%e6%b3%a2%e5%b0%94%e5%9b%bd%e5%ae%b6%e5%85%ac%e5%9b%ad&form=hpcapt&mkt=zh-cn",
+      "en-IN": "https://www.bing.com/search?q=Ranthambore+National+Park&form=hpcapt&filters=HpDate%3a%2220261202_1830%22"
+    },
+    "urlbases": {
+      "ja-JP": "/th?id=OHR.FicasBenghalensis_JA-JP7585568374",
+      "zh-CN": "/th?id=OHR.FicasBenghalensis_ZH-CN3012138144",
+      "en-IN": "/th?id=OHR.FicasBenghalensis_EN-IN3320512938"
     }
   },
   "BarnOwlsUnite": {
@@ -1923,139 +2256,6 @@
       "ja-JP": "/th?id=OHR.BarnOwlsUnite_JA-JP5990292316",
       "zh-CN": "/th?id=OHR.BarnOwlsUnite_ZH-CN2930153291",
       "en-IN": "/th?id=OHR.BarnOwlsUnite_EN-IN2617869555"
-    }
-  },
-  "RFHilo": {
-    "name": "RFHilo",
-    "urlbase": "/th?id=OHR.RFHilo_EN-GB7287228600",
-    "date": "20261126",
-    "dateFormatted": "November 26, 2026",
-    "markets": [
-      {
-        "code": "en-GB",
-        "name": "UK",
-        "flag": "gb"
-      },
-      {
-        "code": "en-CA",
-        "name": "CA",
-        "flag": "ca"
-      },
-      {
-        "code": "de-DE",
-        "name": "DE",
-        "flag": "de"
-      },
-      {
-        "code": "fr-FR",
-        "name": "FR",
-        "flag": "fr"
-      },
-      {
-        "code": "it-IT",
-        "name": "IT",
-        "flag": "it"
-      },
-      {
-        "code": "es-ES",
-        "name": "ES",
-        "flag": "es"
-      },
-      {
-        "code": "pt-BR",
-        "name": "BR",
-        "flag": "br"
-      },
-      {
-        "code": "ja-JP",
-        "name": "JP",
-        "flag": "jp"
-      },
-      {
-        "code": "zh-CN",
-        "name": "CN",
-        "flag": "cn"
-      },
-      {
-        "code": "en-IN",
-        "name": "IN",
-        "flag": "in"
-      }
-    ],
-    "titles": {
-      "en-GB": "Where rainbows fall. Rainbow Falls on the Wailuku River, Hawaii",
-      "en-CA": "Where rainbows fall. Rainbow Falls on the Wailuku River, Hawaii",
-      "de-DE": "Wo Regenbogen fallen. Rainbow Falls am Wailuku River, Hawaii",
-      "fr-FR": "Là où tombent les arcs-en-ciel. Chutes Rainbow sur la rivière Wailuku, Hawaii",
-      "it-IT": "Dove nascono gli arcobaleni",
-      "es-ES": "Un arcoíris entre la selva. Rainbow Falls, río Wailuku, Hilo, Hawái, Estados Unidos",
-      "pt-BR": "Arco-íris em queda livre",
-      "ja-JP": "虹が舞い降りる滝. ワイルク川のレインボー・フォールズ、ハワイ州",
-      "zh-CN": "怀卢库河上的彩虹瀑布，希洛市，夏威夷州，美国",
-      "en-IN": "Where rainbows fall. Rainbow Falls on the Wailuku River, Hawaii"
-    },
-    "copyrights": {
-      "en-GB": "Rainbow Falls on the Wailuku River, Hilo, Hawaii, USA (© Peter Unger/Getty Images)",
-      "en-CA": "Rainbow Falls on the Wailuku River, Hilo, Hawaii, USA (© Peter Unger/Getty Images)",
-      "de-DE": "Rainbow Falls am Wailuku River, Hilo, Hawaii, USA (© Peter Unger/Getty Images)",
-      "fr-FR": "Cascades Rainbow sur la rivière Wailuku, Hilo, Hawaï, États-Unis (© Peter Unger/Getty Images)",
-      "it-IT": "Rainbow Falls sul fiume Wailuku, Hilo, Hawaii, Stati Uniti (© Peter Unger/Getty Images)",
-      "es-ES": "Rainbow Falls, río Wailuku, Hilo, Hawái, Estados Unidos (© Peter Unger/Getty Images)",
-      "pt-BR": "Rainbow Falls no rio Wailuku, Hilo, Havaí, EUA (© Peter Unger/Getty Images)",
-      "ja-JP": "ワイルク川のレインボー・フォールズ、ヒロ、ハワイ州、アメリカ (© Peter Unger/Getty Images)",
-      "zh-CN": "怀卢库河上的彩虹瀑布，希洛市，夏威夷州，美国 (© Peter Unger/Getty Images)",
-      "en-IN": "Rainbow Falls on the Wailuku River, Hilo, Hawaii, USA (© Peter Unger/Getty Images)"
-    },
-    "descs": {
-      "en-GB": "Water, sunlight and lush greenery come together at Rainbow Falls in Hilo, on the island of Hawaii. Here, the Wailuku River plunges around 24 metres over a lava ledge, sending mist into the air as it reaches the pool below. On sunny mornings, the mist can catch the light and produce the colourful rainbows that gave the falls their name. Known in Hawaiian as Waiānuenue, meaning 'rainbow water', this striking waterfall is surrounded by tropical vegetation and has a special place in Hawaiian legend.",
-      "en-CA": "Water, sunlight and lush greenery come together at Rainbow Falls in Hilo, on Hawaii's Big Island. Here, the Wailuku River plunges around 24 metres over a lava ledge, sending mist into the air as it reaches the pool below. On sunny mornings, that mist can catch the light and produce the colourful rainbows that gave the falls their name. Known in Hawaiian as Waiānuenue, meaning 'rainbow water', this striking waterfall is surrounded by tropical vegetation and has a special place in Hawaiian legend.",
-      "de-DE": "Wasser, Sonnenlicht und üppige Vegetation harmonieren perfekt miteinander bei den Rainbow Falls in Hilo auf Hawaiis Big Island. Der Wailuku River fällt 24 Meter über einen Lavafelsen in die Tiefe und wirbelt dabei Wassernebel in die Luft, bevor er in das darunter liegende Becken stürzt. Bei sonnigem Wetter fängt dieser Nebel das Licht ein und erzeugt die farbenprächtigen Regenbögen, die den Wasserfällen ihren Namen gaben. Auf Hawaiianisch als „Waiānuenue“ bekannt, was so viel wie „Regenbogenwasser“ bedeutet, nimmt dieses Naturwunder inmitten der tropischen Landschaft einen besonderen Platz in der hawaiianischen Mythologie ein.",
-      "fr-FR": "L'eau, la lumière et la végétation luxuriante se mêlent harmonieusement pour mettre en valeur les chutes Rainbow de Hilo, sur la Grande Île d'Hawaï. Ici, la rivière Wailuku dévale une paroi de lave de 24 mètres, projetant un voile de brume dans les airs lorsqu'elle atteint le bassin en contrebas. Les matins ensoleillés, cette brume capte la lumière et forme des arcs-en-ciel saisissants qui ont donné leur nom à cette cascade.",
-      "es-ES": "Rainbow Falls cae unos 24 metros sobre una antigua gruta de lava en el río Wailuku, cerca de Hilo, en la isla de Hawái. Su nombre se debe a los arcoíris que suelen formarse en la bruma cuando la luz del sol alcanza la cascada durante la mañana.",
-      "ja-JP": "ハワイ島ヒロにあるレインボー・フォールズでは、水と光、緑豊かな自然がひとつになった景色が広がります。ワイルク川が溶岩の岩棚から約24m下へと流れ落ち、滝つぼからは水しぶきが霧のように立ちのぼります。晴れた日の朝には、この霧に日差しが当たって虹がかかることがあり、それが滝の名前の由来になりました。ハワイ語では「ワイアーヌエヌエ」と呼ばれ、「虹の水」という意味があります。熱帯の木々に囲まれたこの滝は、古くから伝わる伝説にも登場する特別な場所です。",
-      "en-IN": "Water, sunlight and lush greenery come together at Rainbow Falls in Hilo, on Hawaii's Big Island. Here, the Wailuku River plunges 24 metres over a lava ledge, sending mist into the air as it reaches the pool below. On sunny mornings, that mist can catch the light and produce the colourful rainbows that gave the falls their name. Known in Hawaiian as Waiānuenue, meaning 'rainbow water', this striking waterfall is surrounded by tropical vegetation and has a special place in Hawaiian legend.",
-      "it-IT": "Acqua, luce e vegetazione tropicale si incontrano alle Rainbow Falls di Hilo, sulla “Big Island” delle Hawaii. Qui, il fiume Wailuku compie un salto di circa 24 metri da una parete di lava, sollevando una spettacolare nube di spruzzi prima di raggiungere lo specchio d’acqua sottostante. Nelle mattinate di sole, la luce attraversa la nuvola di gocce, creando i suggestivi arcobaleni che danno il nome a questo luogo. Conosciute in hawaiano come Waiānuenue (acqua arcobaleno), e circondate da una vegetazione lussureggiante, queste maestose cascate occupano un posto speciale nelle leggende dell’isola.",
-      "pt-BR": "Água, luz do sol e vegetação exuberante se encontram nas Rainbow Falls, em Hilo, na Ilha Grande do Havaí. Ali, o rio Wailuku despenca cerca de 24 metros sobre uma formação rochosa de lava, criando uma névoa ao atingir o poço abaixo. Nas manhãs ensolaradas, essa névoa pode captar a luz e formar os arco-íris coloridos que deram nome à cachoeira. Conhecida em havaiano como Waiānuenue, que significa “água do arco-íris”, essa impressionante queda-d’água é cercada por vegetação tropical e ocupa um lugar especial nas lendas havaianas.",
-      "zh-CN": "在夏威夷大岛的希洛，水流、阳光与葱郁绿意交汇于彩虹瀑布。威陆库河的河水从80英尺高的熔岩岩壁上奔流而下，落入下方的水潭时激起水雾。晴朗的早晨，阳光照进水雾，便可能映出为瀑布赋名的绚丽彩虹。这座壮观的瀑布在夏威夷语中称为瓦伊阿努埃努埃（Waiānuenue），意为“彩虹之水”；它四周环绕着热带植被，在夏威夷传说中也占有特殊地位。"
-    },
-    "quickFacts": {
-      "zh-CN": "根据夏威夷传说，彩虹瀑布下方的洞穴曾是希娜的居所；她是半神毛伊的母亲。"
-    },
-    "captions": {
-      "en-GB": "Rainbow Falls on the Wailuku River, Hawaii",
-      "en-CA": "Rainbow Falls on the Wailuku River, Hawaii",
-      "de-DE": "Rainbow Falls am Wailuku River, Hawaii",
-      "fr-FR": "Chutes Rainbow sur la rivière Wailuku, Hawaii",
-      "it-IT": "",
-      "es-ES": "Rainbow Falls, río Wailuku, Hilo, Hawái, Estados Unidos",
-      "pt-BR": "",
-      "ja-JP": "ワイルク川のレインボー・フォールズ、ハワイ州",
-      "zh-CN": "",
-      "en-IN": "Rainbow Falls on the Wailuku River, Hawaii"
-    },
-    "copyrightlinks": {
-      "en-GB": "https://www.bing.com/search?q=Rainbow+Falls+Wailuku+River+Hawaii&form=hpcapt&filters=HpDate%3a%2220261126_0000%22",
-      "en-CA": "https://www.bing.com/search?q=Rainbow+Falls+Wailuku+River+Hawaii&form=hpcapt&filters=HpDate%3a%2220261126_0500%22",
-      "de-DE": "https://www.bing.com/search?q=Rainbow+Falls+Hawaii+Vereinigte+Staaten&form=hpcapt&filters=HpDate%3a%2220261125_2300%22",
-      "fr-FR": "https://www.bing.com/search?q=Chutes+Rainbow+Wailuku+Hawa%c3%af&form=hpcapt&filters=HpDate%3a%2220261125_2300%22",
-      "it-IT": "https://www.bing.com/search?q=Cascate+Rainbow+Falls+Fiume+Wailuku+Hawaii&form=hpcapt",
-      "es-ES": "https://www.bing.com/search?q=Rainbow+Falls+R%c3%ado+Wailuku+Haw%c3%a1i&form=hpcapt&filters=HpDate%3a%2220261125_2300%22",
-      "pt-BR": "https://www.bing.com/search?q=Rainbow+Falls+Rio+Wailuku+no+Hava%c3%ad&form=hpcapt&mkt=pt-br",
-      "ja-JP": "https://www.bing.com/search?q=%e3%83%ac%e3%82%a4%e3%83%b3%e3%83%9c%e3%83%bc%e3%83%bb%e3%83%95%e3%82%a9%e3%83%bc%e3%83%ab%e3%82%ba+%e3%83%af%e3%82%a4%e3%83%ab%e3%82%af%e5%b7%9d+%e3%83%8f%e3%83%af%e3%82%a4&form=hpcapt&filters=HpDate%3a%2220261125_1500%22",
-      "zh-CN": "https://www.bing.com/search?q=%e5%a4%8f%e5%a8%81%e5%a4%b7%e5%b7%9e%e6%80%80%e5%8d%a2%e5%ba%93%e6%b2%b3%e7%9a%84%e5%bd%a9%e8%99%b9%e7%80%91%e5%b8%83&form=hpcapt&mkt=zh-cn",
-      "en-IN": "https://www.bing.com/search?q=Rainbow+Falls+Wailuku+River+Hawaii&form=hpcapt&filters=HpDate%3a%2220261125_1830%22"
-    },
-    "urlbases": {
-      "en-GB": "/th?id=OHR.RFHilo_EN-GB7287228600",
-      "en-CA": "/th?id=OHR.RFHilo_EN-CA6698357173",
-      "de-DE": "/th?id=OHR.RFHilo_DE-DE3182652312",
-      "fr-FR": "/th?id=OHR.RFHilo_FR-FR7467471346",
-      "it-IT": "/th?id=OHR.RFHilo_IT-IT3377596162",
-      "es-ES": "/th?id=OHR.RFHilo_ES-ES7516757686",
-      "pt-BR": "/th?id=OHR.RFHilo_PT-BR6954250665",
-      "ja-JP": "/th?id=OHR.RFHilo_JA-JP7653681991",
-      "zh-CN": "/th?id=OHR.RFHilo_ZH-CN5962114314",
-      "en-IN": "/th?id=OHR.RFHilo_EN-IN3818497787"
     }
   },
   "TrailCedars": {
