@@ -1,4 +1,148 @@
 {
+  "FicasBenghalensis": {
+    "name": "FicasBenghalensis",
+    "urlbase": "/th?id=OHR.FicasBenghalensis_EN-US7128870149",
+    "date": "20261203",
+    "dateFormatted": "December 03, 2026",
+    "markets": [
+      {
+        "code": "en-US",
+        "name": "US",
+        "flag": "us"
+      },
+      {
+        "code": "en-GB",
+        "name": "UK",
+        "flag": "gb"
+      },
+      {
+        "code": "en-CA",
+        "name": "CA",
+        "flag": "ca"
+      },
+      {
+        "code": "de-DE",
+        "name": "DE",
+        "flag": "de"
+      },
+      {
+        "code": "fr-FR",
+        "name": "FR",
+        "flag": "fr"
+      },
+      {
+        "code": "it-IT",
+        "name": "IT",
+        "flag": "it"
+      },
+      {
+        "code": "es-ES",
+        "name": "ES",
+        "flag": "es"
+      },
+      {
+        "code": "pt-BR",
+        "name": "BR",
+        "flag": "br"
+      },
+      {
+        "code": "ja-JP",
+        "name": "JP",
+        "flag": "jp"
+      },
+      {
+        "code": "zh-CN",
+        "name": "CN",
+        "flag": "cn"
+      },
+      {
+        "code": "en-IN",
+        "name": "IN",
+        "flag": "in"
+      }
+    ],
+    "titles": {
+      "en-US": "Rooted in history. Indian banyan tree on ruin, Rajasthan, India",
+      "en-GB": "Rooted in history. Indian banyan tree on ruin, Rajasthan, India",
+      "en-CA": "Rooted in history. Indian banyan tree on ruin, Rajasthan, India",
+      "de-DE": "In der Geschichte verwurzelt. Banyanbaum auf einer Ruine, Rajasthan, Indien",
+      "fr-FR": "Les racines de l’Histoire. Banyan enveloppant une ruine, Rajasthan, Inde",
+      "it-IT": "Radici nel passato",
+      "es-ES": "Raíces en la historia. Baniano indio sobre unas ruinas, Rajastán, India",
+      "pt-BR": "História pela raiz",
+      "ja-JP": "歴史に根を張る木. 遺跡に根を張るベンガルボダイジュ、ラジャスタン州、インド",
+      "zh-CN": "拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度",
+      "en-IN": "Rooted in history. Indian banyan tree on ruin, Rajasthan"
+    },
+    "copyrights": {
+      "en-US": "Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)",
+      "en-GB": "Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)",
+      "en-CA": "Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)",
+      "de-DE": "Indischer Banyanbaum auf einer alten Ruine, Ranthambore-Nationalpark, Indien (© Vincent Grafhorst/Minden Pictures)",
+      "fr-FR": "Banyan indien sur une arche en ruines, Parc national de Ranthambore, Inde (© Vincent Grafhorst/Minden Pictures)",
+      "it-IT": "Baniano sulle rovine di un arco, Parco Nazionale di Ranthambore, India (© Vincent Grafhorst/Minden Pictures)",
+      "es-ES": "Baniano indio sobre un arco en ruinas, Parque Nacional de Ranthambore, India (© Vincent Grafhorst/Minden Pictures)",
+      "pt-BR": "Figueira-de-bengala sobre ruína em arco, Parque Nacional de Ranthambore, Índia (© Vincent Grafhorst/Minden Pictures)",
+      "ja-JP": "アーチ状の遺跡に根を張るベンガルボダイジュ、ランタンボール国立公園、インド (© Vincent Grafhorst/Minden Pictures)",
+      "zh-CN": "拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度 (© Vincent Grafhorst/Minden Pictures)",
+      "en-IN": "Indian banyan tree on arch ruin, Ranthambore National Park (© Vincent Grafhorst/Minden Pictures)"
+    },
+    "descs": {
+      "en-US": "Deep within Ranthambore National Park, Indian banyan trees take root. Let the other trees grow from the ground up; banyan seeds sprout on branches, buildings, or ruins, dropped by passing birds. Once there, their aerial roots descend to the ground, slowly thickening into branch-supporting trunks. This allows the fig trees to spread over huge areas, providing fruit and shelter for wildlife, and welcome shade for people.",
+      "en-GB": "Deep within Ranthambore National Park, Indian banyan trees take root. Let other trees grow from the ground up; banyan seeds sprout on branches, buildings or ruins, dropped by passing birds. Once there, their aerial roots descend to the ground, slowly thickening into branch-supporting trunks. This allows the fig trees to spread over vast areas, providing fruit and shelter for wildlife, and welcome shade for people.",
+      "en-CA": "Deep within Rajasthan's Ranthambore National Park, banyan trees demonstrate nature's remarkable ability to reclaim and transform the landscape. Unlike most trees, banyans often begin life high above the ground, taking root on existing structures before sending aerial roots downward. Over time, these roots thicken into sturdy trunks, allowing the tree to spread across vast areas and create shelter for countless species. In today's scene, a sprawling banyan envelops a centuries-old stone arch, blending history and nature into a single striking image. Surrounded by the park's ancient ruins and rich wildlife, the tree stands as a powerful reminder that even the most enduring human-made structures eventually become part of the natural world once again.",
+      "de-DE": "Tief im Inneren des Ranthambore-Nationalparks schlagen indische Banyanbäume Wurzeln. Während andere Bäume aus der Erde wachsen, keimen die Samen der Banyanbäume auf Ästen, Gebäuden oder Ruinen, wo sie von vorbeifliegenden Vögeln fallen gelassen wurden. Von dort aus senken sich ihre Luftwurzeln zum Boden hinab und verdicken sich langsam zu Stämmen, die die Äste stützen. So können sich die Feigenbäume über riesige Flächen ausbreiten, Wildtieren Früchte und Schutz bieten und den Menschen willkommenen Schatten spenden.",
+      "fr-FR": "Au cœur du parc national de Ranthambore, au nord-ouest de l’Inde, les banians poussent de manière originale. Leurs graines déposées par les oiseaux de passage germent sur les branches, les bâtiments ou les ruines. Leurs racines aériennes grandissent et descendent ensuite vers le sol, s’épaississant peu à peu pour former des troncs. Cela permet ainsi aux figuiers de s’étendre sur de vastes étendues, offrant des fruits et un abri à la faune sauvage, ainsi qu’une ombre bienvenue aux visiteurs.",
+      "es-ES": "En lo más profundo del Parque Nacional de Ranthambore echan raíces los banianos indios. Mientras los demás árboles crecen de abajo arriba, las semillas del baniano brotan en ramas, edificios o ruinas, depositadas por las aves que pasan. Una vez allí, sus raíces aéreas descienden hasta el suelo y se van engrosando hasta convertirse en troncos que sostienen las ramas. Esto permite que estas higueras se extiendan por enormes superficies, y den fruto y cobijo a la fauna y una sombra bienvenida a las personas.",
+      "ja-JP": "インドのランタンボール国立公園では、古い遺跡に根を張るベンガルボダイジュの姿が見られます。この木は、鳥が運んだ種から芽を出し、枝から気根を地面へ伸ばして、やがて太い幹のように成長していきます。大きく枝を広げた木は、野生動物に実やすみかを与え、人々には心地よい木陰をつくります。公園には10世紀にさかのぼる遺跡も残されており、古い石造りの建物を包み込むように伸びる根が、自然と歴史が重なり合う独特の景観を生み出しています。",
+      "en-IN": "Deep within Ranthambore National Park, Indian banyan trees take root. Unlike the trees that grow from the ground up, banyan seeds sprout on branches, buildings or ruins, dropped by passing birds. Once there, their aerial roots descend to the ground, slowly thickening into branch-supporting trunks. This allows the fig trees to spread over huge areas, providing fruit and shelter for wildlife and welcome shade for people.",
+      "it-IT": "Nel Parco Nazionale di Ranthambore, in India, i baniani mettono radici dove meno te lo aspetti. I semi, trasportati dagli uccelli di passaggio, cadono sugli alberi sottostanti o sulle antiche rovine, germogliando ad altezze inusuali. Nel tempo, le radici si espandono fino al suolo, diventando nuovi tronchi che offrono frutti e riparo agli animali, nonché una fresca ombra ai visitatori. Nell’immagine, un baniano avvolge un antico arco di pietra, tra le rovine del parco, alcune risalenti al X secolo. Lentamente, la foresta si riprende ciò che l’uomo un tempo aveva costruito.",
+      "pt-BR": "Nas profundezas do Parque Nacional de Ranthambore, as figueiras-de-bengala criam raízes. Ao contrário de outras árvores que crescem a partir do solo, suas sementes brotam em galhos, construções ou ruínas, levadas até ali por aves que passam pelo local. Uma vez estabelecidas, suas raízes aéreas descem até o chão e engrossam aos poucos até se tornarem troncos que sustentam os galhos. Isso permite que essas figueiras se espalhem por áreas extensas, oferecendo frutos e abrigo à vida selvagem, além de uma sombra bem-vinda para as pessoas.",
+      "zh-CN": "在伦滕波尔国家公园深处，孟加拉榕扎下根来。其他树木从地面向上生长，而榕树的种子却由过往的鸟儿播撒，落在树枝、建筑或遗迹上萌发。随后，它们的气生根向地面伸展，逐渐长粗，成为支撑枝条的树干。这样，榕树便能向四周延展，覆盖广阔区域，为野生动物提供果实和栖身之所，也为人们带来荫凉。"
+    },
+    "quickFacts": {
+      "zh-CN": "孟加拉榕依靠微小的梅森榕小蜂（Eupristina masoni）传粉；除了醒目的气生根，它们还与这种昆虫有着密切的共生关系。"
+    },
+    "captions": {
+      "en-US": "Indian banyan tree on ruin, Rajasthan, India",
+      "en-GB": "Indian banyan tree on ruin, Rajasthan, India",
+      "en-CA": "Indian banyan tree on ruin, Rajasthan, India",
+      "de-DE": "Banyanbaum auf einer Ruine, Rajasthan, Indien",
+      "fr-FR": "Banyan enveloppant une ruine, Rajasthan, Inde",
+      "it-IT": "",
+      "es-ES": "Baniano indio sobre unas ruinas, Rajastán, India",
+      "pt-BR": "",
+      "ja-JP": "遺跡に根を張るベンガルボダイジュ、ラジャスタン州、インド",
+      "zh-CN": "",
+      "en-IN": "Indian banyan tree on ruin, Rajasthan"
+    },
+    "copyrightlinks": {
+      "en-US": "https://www.bing.com/search?q=Ranthambore+National+Park&form=hpcapt&filters=HpDate%3a%2220261203_0800%22",
+      "en-GB": "https://www.bing.com/search?q=Ranthambore+National+Park&form=hpcapt&filters=HpDate%3a%2220261203_0000%22",
+      "en-CA": "https://www.bing.com/search?q=Ranthambore+National+Park&form=hpcapt&filters=HpDate%3a%2220261203_0500%22",
+      "de-DE": "https://www.bing.com/search?q=Ranthambore-Nationalpark&form=hpcapt&filters=HpDate%3a%2220261202_2300%22",
+      "fr-FR": "https://www.bing.com/search?q=Parc+national+de+Ranthambore&form=hpcapt&filters=HpDate%3a%2220261202_2300%22",
+      "it-IT": "https://www.bing.com/search?q=Parco+Nazionale+di+Ranthambore&form=hpcapt",
+      "es-ES": "https://www.bing.com/search?q=Parque+Nacional+Ranthambore&form=hpcapt&filters=HpDate%3a%2220261202_2300%22",
+      "pt-BR": "https://www.bing.com/search?q=Parque+Nacional+de+Ranthambore&form=hpcapt&mkt=pt-br",
+      "ja-JP": "https://www.bing.com/search?q=%e3%83%a9%e3%83%b3%e3%82%bf%e3%83%b3%e3%83%9c%e3%83%bc%e3%83%ab%e5%9b%bd%e7%ab%8b%e5%85%ac%e5%9c%92&form=hpcapt&filters=HpDate%3a%2220261202_1500%22",
+      "zh-CN": "https://www.bing.com/search?q=%e4%bc%a6%e6%bb%95%e6%b3%a2%e5%b0%94%e5%9b%bd%e5%ae%b6%e5%85%ac%e5%9b%ad&form=hpcapt&mkt=zh-cn",
+      "en-IN": "https://www.bing.com/search?q=Ranthambore+National+Park&form=hpcapt&filters=HpDate%3a%2220261202_1830%22"
+    },
+    "urlbases": {
+      "en-US": "/th?id=OHR.FicasBenghalensis_EN-US7128870149",
+      "en-GB": "/th?id=OHR.FicasBenghalensis_EN-GB5925866069",
+      "en-CA": "/th?id=OHR.FicasBenghalensis_EN-CA9767595945",
+      "de-DE": "/th?id=OHR.FicasBenghalensis_DE-DE0055546952",
+      "fr-FR": "/th?id=OHR.FicasBenghalensis_FR-FR8483922744",
+      "it-IT": "/th?id=OHR.FicasBenghalensis_IT-IT7386722000",
+      "es-ES": "/th?id=OHR.FicasBenghalensis_ES-ES7672672064",
+      "pt-BR": "/th?id=OHR.FicasBenghalensis_PT-BR4607538254",
+      "ja-JP": "/th?id=OHR.FicasBenghalensis_JA-JP7585568374",
+      "zh-CN": "/th?id=OHR.FicasBenghalensis_ZH-CN3012138144",
+      "en-IN": "/th?id=OHR.FicasBenghalensis_EN-IN3320512938"
+    }
+  },
   "ValettaSunrise": {
     "name": "ValettaSunrise",
     "urlbase": "/th?id=OHR.ValettaSunrise_EN-US6993641480",
@@ -791,7 +935,7 @@
       "es-ES": "Cintas grises y doradas. Face Canyon, Lago Powell, Utah",
       "pt-BR": "Quando a pedra vira ouro",
       "ja-JP": "灰色と黄金色が織りなす風景. フェイス・キャニオン、パウエル湖、ユタ州",
-      "zh-CN": "夕阳下的孤峰，鲍威尔湖脸峡谷，犹他州，美国",
+      "zh-CN": "灰金交织的峡谷",
       "en-IN": "Ribbons of grey and gold. Face Canyon, Lake Powell, Utah"
     },
     "copyrights": {
@@ -814,7 +958,7 @@
       "de-DE": "Versteckt in einer uralten Sandsteinlandschaft ist der Face Canyon einer von 96 Canyons, die sich vom Lake Powell im Süden Utahs aus erstrecken. Viele liegen weit abseits von Straßen und wären schwer zu erreichen, wären sie nicht vom See überflutet worden, der 1963 während des Baus des Glen-Canyon-Staudamms entstand. Der See erstreckt sich etwa 300 Kilometer entlang von Flussläufen und Canyons, die man mit dem Boot, Kajak oder anderen Wassersportgeräten erkunden kann.",
       "fr-FR": "Dissimulé au cœur d’un paysage de grès, Face Canyon est l’un des 96 canyons qui s’étendent depuis le lac Powell, au sud de l’Utah. Nombre d’entre eux seraient difficiles d’accès s’ils n’avaient pas été submergés par les eaux du lac.  Le lac Powell est le deuxième plus grand lac artificiel des États-Unis. Formé en 1963 lors de la construction du barrage de Glen Canyon, il s’étire sur près de 300 km.",
       "es-ES": "Oculto en un antiguo paisaje de arenisca, Face Canyon es uno de los 96 cañones que se extienden desde el Lago Powell, en el sur de Utah. Muchos están lejos de las carreteras y serían difíciles de alcanzar si no los hubiera inundado el lago, creado en 1963 durante la construcción de la presa de Glen Canyon. Las aguas del lago remontan unos 300 km por arroyos y cañones que se pueden explorar en barco, en kayak o en moto acuática.",
-      "ja-JP": "灰色と黄金色が織りなす風景. 夕暮れの岩山、フェイス・キャニオン、パウエル湖、ユタ州、アメリカ. ユタ州南部のパウエル湖には、砂岩に囲まれた数多くの峡谷が広がっています。その一つ、フェイス・キャニオンは、切り立った岩壁と静かな湖面が美しい場所です。パウエル湖はダムの建設によって生まれた人工湖で、ボートやカヤックで峡谷を巡ることができます。夕暮れには岩肌が黄金色に染まり、幻想的な景色が広がります。高い岩壁が強い日差しを遮ってくれるため、暑い日でも日陰でひと息つけます。",
+      "ja-JP": "ユタ州南部のパウエル湖には、砂岩に囲まれた数多くの峡谷が広がっています。その一つ、フェイス・キャニオンは、切り立った岩壁と静かな湖面が美しい場所です。パウエル湖はダムの建設によって生まれた人工湖で、ボートやカヤックで峡谷を巡ることができます。夕暮れには岩肌が黄金色に染まり、幻想的な景色が広がります。高い岩壁が強い日差しを遮ってくれるため、暑い日でも日陰でひと息つけます。",
       "en-IN": "Hidden within an ancient sandstone landscape, Face Canyon is one of 96 canyons stretching out from Lake Powell in southern Utah. Many are far from roads and would be hard to reach if they hadn't been flooded by the lake, created in 1963 during the construction of the Glen Canyon Dam. The lake's waters back up about 300 kilometres, along creeks and canyons which you can explore by boat, kayak or personal watercraft.",
       "it-IT": "Nascosto tra secolari paesaggi di arenaria, Face Canyon è uno dei 96 valloni che si diramano dal Lago Powell, nello Utah meridionale. Le formazioni rocciose meno accessibili via terra possono essere raggiunte in barca o kayak attraversando le acque del lago, creato nel 1963 con la costruzione della diga di Glen Canyon. Riempito per 17 anni fino a raggiungere il suo massimo livello, è il secondo bacino artificiale più grande degli Stati Uniti. Tra acque blu e imponenti pareti di arenaria, il Lago Powell regala panorami spettacolari, che diventano ancora più suggestivi all’ora del tramonto.",
       "pt-BR": "Escondido em uma antiga paisagem de arenito, Face Canyon é um dos 96 cânions que se estendem a partir de Lake Powell, no sul de Utah. Muitos deles ficam longe das estradas e seriam de difícil acesso se não tivessem sido inundados pelas águas do lago, formado em 1963 durante a construção da Barragem de Glen Canyon. As águas de Lake Powell se estendem por cerca de 300 quilômetros ao longo de riachos e cânions, que podem ser explorados de barco, caiaque ou moto aquática.",
@@ -1649,55 +1793,20 @@
         "flag": "ca"
       },
       {
-        "code": "de-DE",
-        "name": "DE",
-        "flag": "de"
-      },
-      {
-        "code": "fr-FR",
-        "name": "FR",
-        "flag": "fr"
-      },
-      {
-        "code": "it-IT",
-        "name": "IT",
-        "flag": "it"
-      },
-      {
-        "code": "es-ES",
-        "name": "ES",
-        "flag": "es"
-      },
-      {
         "code": "pt-BR",
         "name": "BR",
         "flag": "br"
-      },
-      {
-        "code": "ja-JP",
-        "name": "JP",
-        "flag": "jp"
-      },
-      {
-        "code": "zh-CN",
-        "name": "CN",
-        "flag": "cn"
-      },
-      {
-        "code": "en-IN",
-        "name": "IN",
-        "flag": "in"
       }
     ],
     "titles": {
       "en-US": "Feasting in the fjords. Diving humpback whale, Kvaloya, Troms, Northern Norway",
       "en-GB": "Feasting in the fjords. Diving humpback whale, Kvaloya, Troms, Northern Norway",
       "en-CA": "Feasting in the fjords. Diving humpback whale, Kvaloya, Troms, Northern Norway",
+      "pt-BR": "Banquete entre fiordes",
       "de-DE": "Festmahl in den Fjorden. Tauchender Buckelwal, Norwegen",
       "fr-FR": "Festin dans les fjords. Plongée dans les eaux glacées, Kvaløya",
       "it-IT": "A banchetto tra i fiordi",
       "es-ES": "Un festín en los fiordos. Ballena jorobada sumergiéndose, Kvaløya, Noruega",
-      "pt-BR": "Banquete entre fiordes",
       "ja-JP": "フィヨルドを訪れる冬の使者. 潜るザトウクジラ、クヴァロイア島、トロムス県、ノルウェー",
       "zh-CN": "在峡湾中大快朵颐",
       "en-IN": "Feasting in the fjords. Diving humpback whale, Kvaloya, Troms, Northern Norway"
@@ -1706,11 +1815,11 @@
       "en-US": "Diving humpback whale, Kvaloya, Troms, Northern Norway (© Espen Bergersen/Minden Pictures)",
       "en-GB": "Diving humpback whale, Kvaloya, Troms, Northern Norway (© Espen Bergersen/Minden Pictures)",
       "en-CA": "Diving humpback whale, Kvaloya, Troms, Northern Norway (© Espen Bergersen/Minden Pictures)",
+      "pt-BR": "Baleia-jubarte (Megaptera novaeangliae) mergulhando, Kvaløya, Troms, norte da Noruega (© Espen Bergersen/Minden Pictures)",
       "de-DE": "Tauchender Buckelwal (Megaptera novaeangliae) Kvaloya, Troms, Norwegen (© Espen Bergersen/Minden Pictures)",
       "fr-FR": "Baleine à bosse plongeant, Kvaløya, Troms, Norvège (© Espen Bergersen/Minden Pictures)",
       "it-IT": "Megattera (Megaptera novaeangliae) in immersione, Kvaløya, Troms, Norvegia settentrionale (© Espen Bergersen/Minden Pictures)",
       "es-ES": "Ballena jorobada (Megaptera novaeangliae) sumergiéndose, Kvaløya, Troms, norte de Noruega (© Espen Bergersen/Minden Pictures)",
-      "pt-BR": "Baleia-jubarte (Megaptera novaeangliae) mergulhando, Kvaløya, Troms, norte da Noruega (© Espen Bergersen/Minden Pictures)",
       "ja-JP": "潜るザトウクジラ、クヴァロイア島、トロムス県、ノルウェー (© Espen Bergersen/Minden Pictures)",
       "zh-CN": "正在潜水的座头鲸，挪威北部特罗姆斯的克瓦尔岛 (© Espen Bergersen/Minden Pictures)",
       "en-IN": "Diving humpback whale, Kvaløya, Troms, Northern Norway (© Espen Bergersen/Minden Pictures)"
@@ -1735,160 +1844,19 @@
       "en-US": "Diving humpback whale, Kvaloya, Troms, Northern Norway",
       "en-GB": "Diving humpback whale, Kvaloya, Troms, Northern Norway",
       "en-CA": "Diving humpback whale, Kvaloya, Troms, Northern Norway",
-      "de-DE": "Tauchender Buckelwal, Norwegen",
-      "fr-FR": "Plongée dans les eaux glacées, Kvaløya",
-      "it-IT": "",
-      "es-ES": "Ballena jorobada sumergiéndose, Kvaløya, Noruega",
-      "pt-BR": "",
-      "ja-JP": "潜るザトウクジラ、クヴァロイア島、トロムス県、ノルウェー",
-      "zh-CN": "",
-      "en-IN": "Diving humpback whale, Kvaloya, Troms, Northern Norway"
+      "pt-BR": ""
     },
     "copyrightlinks": {
       "en-US": "https://www.bing.com/search?q=humpback+whales&form=hpcapt&filters=HpDate%3a%2220261120_0800%22",
       "en-GB": "https://www.bing.com/search?q=humpback+whales&form=hpcapt&filters=HpDate%3a%2220261120_0000%22",
       "en-CA": "https://www.bing.com/search?q=humpback+whales&form=hpcapt&filters=HpDate%3a%2220261120_0500%22",
-      "de-DE": "https://www.bing.com/search?q=Buckelwal&form=hpcapt&filters=HpDate%3a%2220261119_2300%22",
-      "fr-FR": "https://www.bing.com/search?q=baleine+%c3%a0+bosse&form=hpcapt&filters=HpDate%3a%2220261119_2300%22",
-      "it-IT": "https://www.bing.com/search?q=megattera&form=hpcapt",
-      "es-ES": "https://www.bing.com/search?q=ballenas+jorobadas&form=hpcapt&filters=HpDate%3a%2220261119_2300%22",
-      "pt-BR": "https://www.bing.com/search?q=baleias-jubarte&form=hpcapt&mkt=pt-br",
-      "ja-JP": "https://www.bing.com/search?q=%e3%82%b6%e3%83%88%e3%82%a6%e3%82%af%e3%82%b8%e3%83%a9&form=hpcapt&filters=HpDate%3a%2220261119_1500%22",
-      "zh-CN": "https://www.bing.com/search?q=%e5%ba%a7%e5%a4%b4%e9%b2%b8&form=hpcapt&mkt=zh-cn",
-      "en-IN": "https://www.bing.com/search?q=humpback+whales&form=hpcapt&filters=HpDate%3a%2220261119_1830%22"
+      "pt-BR": "https://www.bing.com/search?q=baleias-jubarte&form=hpcapt&mkt=pt-br"
     },
     "urlbases": {
       "en-US": "/th?id=OHR.Megaptera_EN-US1728719939",
       "en-GB": "/th?id=OHR.Megaptera_EN-GB2786065203",
       "en-CA": "/th?id=OHR.Megaptera_EN-CA5111539661",
-      "de-DE": "/th?id=OHR.Megaptera_DE-DE6966438629",
-      "fr-FR": "/th?id=OHR.Megaptera_FR-FR4844041131",
-      "it-IT": "/th?id=OHR.Megaptera_IT-IT1232088954",
-      "es-ES": "/th?id=OHR.Megaptera_ES-ES5370739195",
-      "pt-BR": "/th?id=OHR.Megaptera_PT-BR4336826763",
-      "ja-JP": "/th?id=OHR.Megaptera_JA-JP4163269980",
-      "zh-CN": "/th?id=OHR.Megaptera_ZH-CN3361807823",
-      "en-IN": "/th?id=OHR.Megaptera_EN-IN2800635615"
-    }
-  },
-  "KnowledgeSculpture": {
-    "name": "KnowledgeSculpture",
-    "urlbase": "/th?id=OHR.KnowledgeSculpture_EN-US9746703110",
-    "date": "20261119",
-    "dateFormatted": "November 19, 2026",
-    "markets": [
-      {
-        "code": "en-US",
-        "name": "US",
-        "flag": "us"
-      },
-      {
-        "code": "en-GB",
-        "name": "UK",
-        "flag": "gb"
-      },
-      {
-        "code": "en-CA",
-        "name": "CA",
-        "flag": "ca"
-      },
-      {
-        "code": "de-DE",
-        "name": "DE",
-        "flag": "de"
-      },
-      {
-        "code": "fr-FR",
-        "name": "FR",
-        "flag": "fr"
-      },
-      {
-        "code": "it-IT",
-        "name": "IT",
-        "flag": "it"
-      },
-      {
-        "code": "es-ES",
-        "name": "ES",
-        "flag": "es"
-      },
-      {
-        "code": "pt-BR",
-        "name": "BR",
-        "flag": "br"
-      }
-    ],
-    "titles": {
-      "en-US": "Where ideas take shape. World Philosophy Day",
-      "en-GB": "Where ideas take shape. World Philosophy Day",
-      "en-CA": "Where ideas take shape. World Philosophy Day",
-      "de-DE": "Wo Ideen Gestalt annehmen. Welttag der Philosophie",
-      "fr-FR": "Quand les idées prennent forme. Journée mondiale de la philosophie",
-      "it-IT": "Dove le idee prendono forma",
-      "es-ES": "Donde las ideas cobran forma. Día Mundial de la Filosofía",
-      "pt-BR": "Cabeça cheia de ideias",
-      "ja-JP": "アイデアが形になる場所. 世界哲学の日",
-      "zh-CN": "思想在此成形",
-      "en-IN": "Where ideas take shape. World Philosophy Day"
-    },
-    "copyrights": {
-      "en-US": "The \"Body of Knowledge\" sculpture by Jaume Plensa at Goethe University in Frankfurt, Germany (© Todamo/Shutterstock)",
-      "en-GB": "The \"Body of Knowledge\" sculpture by Jaume Plensa at Goethe University in Frankfurt, Germany (© Todamo/Shutterstock)",
-      "en-CA": "The \"Body of Knowledge\" sculpture by Jaume Plensa at Goethe University in Frankfurt, Germany (© Todamo/Shutterstock)",
-      "de-DE": "Die Skulptur „Body of Knowledge“ von Jaume Plensa an der Goethe-Universität in Frankfurt am Main (© Todamo/Shutterstock)",
-      "fr-FR": "\"Body of Knowledge\" sculpture de Jaume Plensa, Université Goethe de Francfort, Allemagne (© Todamo/Shutterstock)",
-      "it-IT": "\"Body of Knowledge\", scultura di Jaume Plensa, Università Goethe, Francoforte, Germania (© Todamo/Shutterstock)",
-      "es-ES": "La escultura “El cuerpo del conocimiento”, de Jaume Plensa, en la Universidad de Goethe, en Fráncfort, Alemania (© Todamo/Shutterstock)",
-      "pt-BR": "Escultura \"Body of Knowledge\", de Jaume Plensa, na Universidade Goethe em Frankfurt, Alemanha (© Todamo/Shutterstock)",
-      "ja-JP": "ジャウメ・プレンサの彫刻「ボディ・オブ・ノレッジ」、ゲーテ大学、フランクフルト、ドイツ (© Todamo/Shutterstock)",
-      "zh-CN": "雕塑《知识之躯》，由豪梅·普兰萨创作，位于德国法兰克福的法兰克福歌德大学 (© Todamo/Shutterstock)",
-      "en-IN": "The \"Body of Knowledge\" sculpture by Jaume Plensa at Goethe University in Frankfurt, Germany (© Todamo/Shutterstock)"
-    },
-    "descs": {
-      "en-US": "It's World Philosophy Day, when big thinkers gather to discuss life's eternal mysteries. To celebrate, today's image features the \"Body of Knowledge\" sculpture at Goethe University in Frankfurt, Germany, which molds steel letters from eight different alphabets into a human form. Spanish artist Jaume Plensa explains: \"Our body is the home of the spirit. The place in which ideas live.\" On World Philosophy Day, we're all encouraged to look beyond easy answers and explore the questions that shape us, and the world around us.",
-      "en-GB": "It's World Philosophy Day, when thinkers come together to explore life's enduring questions. To mark the occasion, today's image features \"Body of Knowledge\", a sculpture at Goethe University in Frankfurt, Germany. Created by Spanish artist Jaume Plensa, it combines steel letters from eight different alphabets to form a human figure. Plensa explains: 'Our body is the home of the spirit. The place in which ideas live.'",
-      "en-CA": "It's World Philosophy Day, when big thinkers gather to discuss life's eternal mysteries. To celebrate, today's image features the \"Body of Knowledge\" sculpture at Goethe University in Frankfurt, Germany, which molds steel letters from eight different alphabets into a human form. Spanish artist Jaume Plensa explains: \"Our body is the home of the spirit. The place in which ideas live.\" On World Philosophy Day, we're all encouraged to look beyond easy answers and explore the questions that shape us, and the world around us.",
-      "de-DE": "Heute ist der Welttag der Philosophie, an dem sich große Denker versammeln, um über die ewigen Geheimnisse des Lebens zu diskutieren. Zu diesem Anlass zeigt das heutige Bild die Skulptur „Body of Knowledge“ an der Goethe-Universität in Frankfurt, bei der Stahlbuchstaben aus acht verschiedenen Alphabeten zu einer menschlichen Gestalt geformt sind. Der spanische Künstler Jaume Plensa erklärt: „Unser Körper ist der Sitz des Geistes. Der Ort, an dem Ideen leben.“ Am Welttag der Philosophie sind wir alle dazu aufgerufen, den Blick über einfache Antworten hinaus zu richten und die Fragen zu ergründen, die uns und die Welt um uns herum prägen.",
-      "fr-FR": "La Journée mondiale de la philosophie est l’occasion de débattre des mystères éternels de l’existence. Pour marquer l’événement, l’image du jour met à l’honneur la sculpture « Body of Knowledge » (Corps du savoir), située à l’université Goethe de Francfort, en Allemagne. Elle représente une silhouette humaine façonnée à partir de lettres en acier issues de huit alphabets différents. Pour l’artiste espagnol Jaume Plensa «Notre corps est la demeure de l’esprit. Le lieu où habitent les idées».",
-      "es-ES": "Hoy es el Día Mundial de la Filosofía, una ocasión para debatir los grandes enigmas de la vida. La imagen muestra la escultura «El cuerpo del conocimiento», situada en la Universidad Goethe de Fráncfort, Alemania, que reúne letras de acero de ocho alfabetos distintos para formar una figura humana.",
-      "ja-JP": "今日は世界哲学の日です。ドイツ・フランクフルトのゲーテ大学には、8種類の文字を組み合わせて人の姿をかたどった金属の彫刻「ボディ・オブ・ノレッジ」が置かれています。スペイン出身のアーティスト、ジャウメ・プレンサは「私たちの体は精神の住まいであり、アイデアが息づく場所です」と語っています。簡単な答えに飛びつかず、自分や世界を形づくる問いに向き合ってみませんか。",
-      "en-IN": "It's World Philosophy Day, when big thinkers gather to discuss life's eternal mysteries. To celebrate, today's image features the 'Body of Knowledge' sculpture at Goethe University in Frankfurt, Germany, which moulds steel letters from eight different alphabets into a human form. Spanish artist Jaume Plensa explains: 'Our body is the home of the spirit. The place in which ideas live.' On World Philosophy Day, we're all encouraged to look beyond easy answers and explore the questions that shape us, and the world around us.",
-      "it-IT": "È la Giornata Mondiale della Filosofia, dedicata ai grandi misteri della vita. L’immagine ci porta all’Università Goethe di Francoforte, in Germania, dove la scultura “Body of Knowledge” (Corpo del Sapere), dell’artista spagnolo Jaume Plensa, dà forma a una figura umana grazie a lettere d’acciaio, provenienti da otto alfabeti diversi, intrecciate tra loro. Come spiega l’artista, il corpo è la dimora dello spirito, il luogo in cui vivono le idee. La ricorrenza invita a guardare oltre le risposte più semplici e a riflettere sulle domande che plasmano l’essere umano ed il mondo che lo circonda.",
-      "pt-BR": "Hoje é o Dia Mundial da Filosofia, quando grandes pensadores se reúnem para discutir os mistérios eternos da vida. Para celebrar a data, a imagem de hoje mostra a escultura Body of Knowledge (“Corpo do Conhecimento”), na Universidade Goethe, em Frankfurt, na Alemanha. A obra reúne letras de aço de oito alfabetos diferentes para formar uma figura humana. O artista espanhol Jaume Plensa explica: “Nosso corpo é o lar do espírito. O lugar onde vivem as ideias.” No Dia Mundial da Filosofia, todos somos convidados a ir além das respostas fáceis e explorar as perguntas que moldam quem somos e o mundo ao nosso redor.",
-      "zh-CN": "今天是世界哲学日，思想家们齐聚一堂，探讨人生中永恒的谜题。为庆祝这一节日，今天的图片展示了位于德国法兰克福的法兰克福歌德大学的雕塑《知识之躯》：来自八种不同文字体系的钢制字母被塑造成一个人形。西班牙艺术家豪梅·普兰萨解释道：‘我们的身体是精神的家园，是思想栖居的地方。’在世界哲学日，我们都受到鼓励，去超越简单的答案，探索塑造我们自身和周围世界的问题。"
-    },
-    "quickFacts": {
-      "zh-CN": "豪梅·普兰萨的《知识之躯》于2009年受法兰克福歌德大学委托，以彩绘不锈钢制成，尺寸为800×526× 526厘米。"
-    },
-    "captions": {
-      "en-US": "World Philosophy Day",
-      "en-GB": "World Philosophy Day",
-      "en-CA": "World Philosophy Day",
-      "de-DE": "Welttag der Philosophie",
-      "fr-FR": "Journée mondiale de la philosophie",
-      "it-IT": "",
-      "es-ES": "Día Mundial de la Filosofía",
-      "pt-BR": ""
-    },
-    "copyrightlinks": {
-      "en-US": "https://www.bing.com/search?q=World+Philosophy+Day&form=hpcapt&filters=HpDate%3a%2220261119_0800%22",
-      "en-GB": "https://www.bing.com/search?q=World+Philosophy+Day&form=hpcapt&filters=HpDate%3a%2220261119_0000%22",
-      "en-CA": "https://www.bing.com/search?q=World+Philosophy+Day&form=hpcapt&filters=HpDate%3a%2220261119_0500%22",
-      "de-DE": "https://www.bing.com/search?q=Welttag+der+Philosophie&form=hpcapt&filters=HpDate%3a%2220261118_2300%22",
-      "fr-FR": "https://www.bing.com/search?q=Journ%c3%a9e+mondiale+de+la+philosophie&form=hpcapt&filters=HpDate%3a%2220261118_2300%22",
-      "it-IT": "https://www.bing.com/search?q=Giornata+Mondiale+della+Filosofia&form=hpcapt",
-      "es-ES": "https://www.bing.com/search?q=D%c3%ada+Mundial+de+la+Filosof%c3%ada&form=hpcapt&filters=HpDate%3a%2220261118_2300%22",
-      "pt-BR": "https://www.bing.com/search?q=Dia+Mundial+da+Filosofia&form=hpcapt&mkt=pt-br"
-    },
-    "urlbases": {
-      "en-US": "/th?id=OHR.KnowledgeSculpture_EN-US9746703110",
-      "en-GB": "/th?id=OHR.KnowledgeSculpture_EN-GB1364284090",
-      "en-CA": "/th?id=OHR.KnowledgeSculpture_EN-CA4919138764",
-      "de-DE": "/th?id=OHR.KnowledgeSculpture_DE-DE3802350761",
-      "fr-FR": "/th?id=OHR.KnowledgeSculpture_FR-FR2837374405",
-      "it-IT": "/th?id=OHR.KnowledgeSculpture_IT-IT1368212298",
-      "es-ES": "/th?id=OHR.KnowledgeSculpture_ES-ES4863914751",
-      "pt-BR": "/th?id=OHR.KnowledgeSculpture_PT-BR4000726900"
+      "pt-BR": "/th?id=OHR.Megaptera_PT-BR4336826763"
     }
   },
   "RFHilo": {
@@ -2024,12 +1992,32 @@
       "en-IN": "/th?id=OHR.RFHilo_EN-IN3818497787"
     }
   },
-  "FicasBenghalensis": {
-    "name": "FicasBenghalensis",
-    "urlbase": "/th?id=OHR.FicasBenghalensis_JA-JP7585568374",
-    "date": "20261202",
-    "dateFormatted": "December 02, 2026",
+  "CheetahLove": {
+    "name": "CheetahLove",
+    "urlbase": "/th?id=OHR.CheetahLove_DE-DE0745931439",
+    "date": "20261203",
+    "dateFormatted": "December 03, 2026",
     "markets": [
+      {
+        "code": "de-DE",
+        "name": "DE",
+        "flag": "de"
+      },
+      {
+        "code": "fr-FR",
+        "name": "FR",
+        "flag": "fr"
+      },
+      {
+        "code": "it-IT",
+        "name": "IT",
+        "flag": "it"
+      },
+      {
+        "code": "es-ES",
+        "name": "ES",
+        "flag": "es"
+      },
       {
         "code": "ja-JP",
         "name": "JP",
@@ -2047,61 +2035,193 @@
       }
     ],
     "titles": {
-      "ja-JP": "歴史に根を張る木. 遺跡に根を張るベンガルボダイジュ、ラジャスタン州、インド",
-      "zh-CN": "拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度",
-      "en-IN": "Rooted in history. Indian banyan tree on ruin, Rajasthan",
-      "en-US": "Rooted in history. Indian banyan tree on arch ruin, Ranthambore National Park, India",
-      "en-GB": "Rooted in history. Indian banyan tree on arch ruin, Ranthambore National Park, India",
-      "en-CA": "Rooted in history. Indian banyan tree on arch ruin, Ranthambore National Park, India",
-      "de-DE": "In der Geschichte verwurzelt. Indischer Banyanbaum auf einer alten Ruine, Ranthambore-Nationalpark, Indien",
-      "fr-FR": "Les racines de l'Histoire. Banyan indien sur une arche en ruines, Parc national de Ranthambore, Inde",
-      "it-IT": "Radici nel passato. Baniano sulle rovine di un arco, Parco Nazionale di Ranthambore, India",
-      "es-ES": "Raíces en la historia. Baniano indio sobre un arco en ruinas, Parque Nacional de Ranthambore, India",
-      "pt-BR": "História pela raiz. Figueira-de-bengala sobre ruína em arco, Parque Nacional de Ranthambore, Índia"
+      "de-DE": "Schnell wie der Blitz. Internationaler Tag des Geparden",
+      "fr-FR": "Un sprinter naturel. Journée internationale du guépard",
+      "it-IT": "Macchie indelebili nella savana",
+      "es-ES": "Un lugar duradero para la vida salvaje. Día Internacional del Guepardo",
+      "ja-JP": "野生で生き続けるために. 国際チーターの日",
+      "zh-CN": "雌猎豹与幼崽，桑布鲁地区，肯尼亚",
+      "en-IN": "A lasting spot in the wild. International Cheetah Day",
+      "en-US": "A lasting spot in the wild. Cheetah female and cub, Samburu, Kenya",
+      "en-GB": "A lasting spot in the wild. Cheetah female and cub, Samburu, Kenya",
+      "en-CA": "A lasting spot in the wild. Cheetah female and cub, Samburu, Kenya",
+      "pt-BR": "Aqui, a mãe é o refúgio. Fêmea de guepardo e filhote, Samburu, Quênia"
     },
     "copyrights": {
-      "ja-JP": "アーチ状の遺跡に根を張るベンガルボダイジュ、ランタンボール国立公園、インド (© Vincent Grafhorst/Minden Pictures)",
-      "zh-CN": "拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度 (© Vincent Grafhorst/Minden Pictures)",
-      "en-IN": "Indian banyan tree on arch ruin, Ranthambore National Park (© Vincent Grafhorst/Minden Pictures)",
-      "en-US": "© Vincent Grafhorst/Minden Pictures",
-      "en-GB": "© Vincent Grafhorst/Minden Pictures",
-      "en-CA": "© Vincent Grafhorst/Minden Pictures",
-      "de-DE": "© Vincent Grafhorst/Minden Pictures",
-      "fr-FR": "© Vincent Grafhorst/Minden Pictures",
-      "it-IT": "© Vincent Grafhorst/Minden Pictures",
-      "es-ES": "© Vincent Grafhorst/Minden Pictures",
-      "pt-BR": "© Vincent Grafhorst/Minden Pictures"
+      "de-DE": "Gepardenweibchen mit Jungtier, Samburu, Kenia (© Andy Rouse/Nature Picture Library)",
+      "fr-FR": "Guéparde et son petit, Samburu, Kenya (© Andy Rouse/Nature Picture Library)",
+      "it-IT": "Un ghepardo col suo cucciolo, Samburu, Kenya (© Andy Rouse/Nature Picture Library)",
+      "es-ES": "Hembra de guepardo y su cría, Samburu, Kenia (© Andy Rouse/Nature Picture Library)",
+      "ja-JP": "チーターの母子、サンブル、ケニア (© Andy Rouse/Nature Picture Library)",
+      "zh-CN": "雌猎豹与幼崽，桑布鲁地区，肯尼亚 (© Andy Rouse/Nature Picture Library)",
+      "en-IN": "Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)",
+      "en-US": "© Andy Rouse/Nature Picture Library",
+      "en-GB": "© Andy Rouse/Nature Picture Library",
+      "en-CA": "© Andy Rouse/Nature Picture Library",
+      "pt-BR": "© Andy Rouse/Nature Picture Library"
     },
     "descs": {
-      "ja-JP": "インドのランタンボール国立公園では、古い遺跡に根を張るベンガルボダイジュの姿が見られます。この木は、鳥が運んだ種から芽を出し、枝から気根を地面へ伸ばして、やがて太い幹のように成長していきます。大きく枝を広げた木は、野生動物に実やすみかを与え、人々には心地よい木陰をつくります。公園には10世紀にさかのぼる遺跡も残されており、古い石造りの建物を包み込むように伸びる根が、自然と歴史が重なり合う独特の景観を生み出しています。",
-      "en-IN": "Deep within Ranthambore National Park, Indian banyan trees take root. Unlike the trees that grow from the ground up, banyan seeds sprout on branches, buildings or ruins, dropped by passing birds. Once there, their aerial roots descend to the ground, slowly thickening into branch-supporting trunks. This allows the fig trees to spread over huge areas, providing fruit and shelter for wildlife and welcome shade for people.",
-      "en-US": "Deep within Ranthambore National Park, Indian banyan trees take root. Let the other trees grow from the ground up; banyan seeds sprout on branches, buildings, or ruins, dropped by passing birds. Once there, their aerial roots descend to the ground, slowly thickening into branch-supporting trunks. This allows the fig trees to spread over huge areas, providing fruit and shelter for wildlife, and welcome shade for people.",
-      "en-GB": "Deep within Ranthambore National Park, Indian banyan trees take root. Let other trees grow from the ground up; banyan seeds sprout on branches, buildings or ruins, dropped by passing birds. Once there, their aerial roots descend to the ground, slowly thickening into branch-supporting trunks. This allows the fig trees to spread over vast areas, providing fruit and shelter for wildlife, and welcome shade for people.",
-      "en-CA": "Deep within Rajasthan's Ranthambore National Park, banyan trees demonstrate nature's remarkable ability to reclaim and transform the landscape. Unlike most trees, banyans often begin life high above the ground, taking root on existing structures before sending aerial roots downward. Over time, these roots thicken into sturdy trunks, allowing the tree to spread across vast areas and create shelter for countless species. In today's scene, a sprawling banyan envelops a centuries-old stone arch, blending history and nature into a single striking image. Surrounded by the park's ancient ruins and rich wildlife, the tree stands as a powerful reminder that even the most enduring human-made structures eventually become part of the natural world once again.",
-      "de-DE": "Tief im Inneren des Ranthambore-Nationalparks schlagen indische Banyanbäume Wurzeln. Während andere Bäume aus der Erde wachsen, keimen die Samen der Banyanbäume auf Ästen, Gebäuden oder Ruinen, wo sie von vorbeifliegenden Vögeln fallen gelassen wurden. Von dort aus senken sich ihre Luftwurzeln zum Boden hinab und verdicken sich langsam zu Stämmen, die die Äste stützen. So können sich die Feigenbäume über riesige Flächen ausbreiten, Wildtieren Früchte und Schutz bieten und den Menschen willkommenen Schatten spenden.",
-      "fr-FR": "Au cœur du parc national de Ranthambore, au nord-ouest de l’Inde, les banians poussent de manière originale. Leurs graines déposées par les oiseaux de passage germent sur les branches, les bâtiments ou les ruines. Leurs racines aériennes grandissent et descendent ensuite vers le sol, s’épaississant peu à peu pour former des troncs. Cela permet ainsi aux figuiers de s’étendre sur de vastes étendues, offrant des fruits et un abri à la faune sauvage, ainsi qu’une ombre bienvenue aux visiteurs.",
-      "it-IT": "Nel Parco Nazionale di Ranthambore, in India, i baniani mettono radici dove meno te lo aspetti. I semi, trasportati dagli uccelli di passaggio, cadono sugli alberi sottostanti o sulle antiche rovine, germogliando ad altezze inusuali. Nel tempo, le radici si espandono fino al suolo, diventando nuovi tronchi che offrono frutti e riparo agli animali, nonché una fresca ombra ai visitatori. Nell’immagine, un baniano avvolge un antico arco di pietra, tra le rovine del parco, alcune risalenti al X secolo. Lentamente, la foresta si riprende ciò che l’uomo un tempo aveva costruito.",
-      "es-ES": "En lo más profundo del Parque Nacional de Ranthambore echan raíces los banianos indios. Mientras los demás árboles crecen de abajo arriba, las semillas del baniano brotan en ramas, edificios o ruinas, depositadas por las aves que pasan. Una vez allí, sus raíces aéreas descienden hasta el suelo y se van engrosando hasta convertirse en troncos que sostienen las ramas. Esto permite que estas higueras se extiendan por enormes superficies, y den fruto y cobijo a la fauna y una sombra bienvenida a las personas.",
-      "pt-BR": "Nas profundezas do Parque Nacional de Ranthambore, as figueiras-de-bengala criam raízes. Ao contrário de outras árvores que crescem a partir do solo, suas sementes brotam em galhos, construções ou ruínas, levadas até ali por aves que passam pelo local. Uma vez estabelecidas, suas raízes aéreas descem até o chão e engrossam aos poucos até se tornarem troncos que sustentam os galhos. Isso permite que essas figueiras se espalhem por áreas extensas, oferecendo frutos e abrigo à vida selvagem, além de uma sombra bem-vinda para as pessoas.",
-      "zh-CN": "在伦滕波尔国家公园深处，孟加拉榕扎下根来。其他树木从地面向上生长，而榕树的种子却由过往的鸟儿播撒，落在树枝、建筑或遗迹上萌发。随后，它们的气生根向地面伸展，逐渐长粗，成为支撑枝条的树干。这样，榕树便能向四周延展，覆盖广阔区域，为野生动物提供果实和栖身之所，也为人们带来荫凉。"
+      "de-DE": "Als die schnellsten Landtiere der Welt sind Geparden auf Geschwindigkeit ausgelegt. Ihre schlanken Körper, halb einziehbaren Krallen sowie ihre langen Beine und Schwänze verleihen ihnen Gleichgewicht, Bodenhaftung und ermöglichen scharfe Kurven. Sie können in nur wenigen Sekunden von 0 auf 100 km/h beschleunigen – schneller als viele Sportwagen. Geparden brüllen nicht, sondern kommunizieren durch Zwitschern, Schnurren, Knurren und Jaulen, das man schon aus kilometerweiter Entfernung hören kann. Trotz ihrer erstaunlichen Fähigkeiten gehören Geparden zu den am stärksten gefährdeten Großkatzen der Welt.",
+      "fr-FR": "Animal le plus rapide au monde, le guépard est fait pour la vitesse. Son corps élancé, ses griffes semi-rétractables, ses longues pattes et sa queue lui permettent de garder son équilibre, d’avoir une bonne adhérence au sol et d’effectuer des virages serrés. Le guépard peut détaler de l’arrêt et atteindre 96 km/h en quelques secondes, soit plus vite que de nombreuses voitures de sport. Les guépards ne rugissent pas. Ils communiquent plutôt par des gazouillis, des ronronnements, des grognements et des cris aigus, qui peuvent être entendus à des kilomètres de distance. Mais les guépards comptent également parmi les grands félins les plus menacés au monde.",
+      "es-ES": "Como los animales terrestres más rápidos del mundo, los guepardos están hechos para la velocidad. Su cuerpo esbelto, sus garras semirretráctiles y sus largas patas y cola les ayudan con el equilibrio, la tracción y los giros bruscos. Pueden acelerar de 0 a 97 km/h en solo unos segundos, más rápido que muchos coches deportivos. Los guepardos no rugen: se comunican mediante chirridos, ronroneos, gruñidos y gañidos, y se les puede oír a kilómetros de distancia. Por muy extraordinarios que sean, también son uno de los grandes felinos más amenazados del mundo.",
+      "ja-JP": "12月4日は「国際チーターの日」です。地上最速の動物として知られるチーターは、細身の体や長い脚と尾を生かして、驚くほどの速さで走ります。意外にもライオンのようにほえることはなく、鳥のさえずりに似た高い声や、のどを鳴らすような声など、さまざまな鳴き声で仲間とコミュニケーションを取ります。写真は、ケニアのサンブルで寄り添うチーターの母子です。この日をきっかけに、チーターが暮らす自然にも少し目を向けてみませんか。",
+      "en-IN": "As the world's fastest land animals, cheetahs are built for speed. Their slender bodies, semi-retractable claws and long legs and tails help with balance, traction and sharp turns. They can accelerate from 0 to 100 kilometres per hour in just a few seconds – faster than many sports cars. Cheetahs don't roar, instead communicating through chirps, purrs, growls and yelps and can be heard from kilometres away. As remarkable as cheetahs are, they're also one of the most endangered big cats in the world.",
+      "en-US": "As the world's fastest land animals, cheetahs are built for speed. Their slender bodies, semi-retractable claws, and long legs and tails help with balance, traction, and sharp turns. They can accelerate from 0 to 60 miles per hour in just a few seconds—faster than many sports cars. Cheetahs don't roar, instead communicating through chirps, purrs, growls, and yelps, and can be heard from miles away. As remarkable as cheetahs are, they're also one of the most endangered big cats in the world.",
+      "en-GB": "As the world's fastest land animals, cheetahs are built for speed. Their slender bodies, semi-retractable claws, long legs and tails help with balance, traction and sharp turns. They can accelerate from 0–60 mph in just a few seconds – faster than many sports cars. Cheetahs don't roar; instead, they communicate through chirps, purrs, growls and yelps. As remarkable as cheetahs are, they're also among the world's most threatened big cats.",
+      "en-CA": "In today's image, a cheetah and her cub rest together on the African savannah, a reminder of both the beauty and fragility of one of the world's most remarkable predators. Built for incredible bursts of speed, cheetahs can outrun almost any land animal, yet they face threats they cannot escape so easily. Across Africa, habitat loss, declining prey populations and human-wildlife conflict have placed growing pressure on cheetah populations. Observances such as International Cheetah Day and World Wildlife Conservation Day highlight the importance of protecting these iconic cats and the ecosystems they depend on. Conservation programs, habitat preservation and community partnerships are helping give cheetahs and future generations a better chance to thrive in the wild.",
+      "it-IT": "Grazie a corpi snelli e lunghe zampe, i ghepardi sono i più veloci animali terrestri in assoluto. Possono accelerare da 0 a 100 km/h in pochi secondi, più rapidamente di molte auto sportive. A differenza di altri felini, non emettono ruggiti ma comunicano con ringhi, fusa e richiami acuti, udibili anche a grande distanza. Oggi, la Giornata Internazionale del Ghepardo e la Giornata Mondiale per la Conservazione della Fauna Selvatica ricordano quanto sia importante proteggere i ghepardi, i loro cuccioli e i vulnerabili habitat da cui dipendono, minacciati pericolosamente dall’uomo.",
+      "pt-BR": "Os guepardos são os animais terrestres mais rápidos do mundo e têm um corpo perfeitamente adaptado à velocidade. Seus corpos esguios, garras semirretráteis, pernas longas e caudas compridas ajudam no equilíbrio, na tração e nas mudanças bruscas de direção. Eles conseguem acelerar de 0 a cerca de 97 km/h em apenas alguns segundos — mais rápido do que muitos carros esportivos. Os guepardos não rugem; em vez disso, se comunicam por meio de chilreios, ronronados, rosnados e ganidos, que podem ser ouvidos a quilômetros de distância. Por mais impressionantes que sejam, eles também estão entre os grandes felinos mais ameaçados do mundo.",
+      "zh-CN": "猎豹是世界上跑得最快的陆地动物，身体构造天生适合疾驰。它们身形修长，爪子可部分伸缩，长腿和长尾有助于保持平衡、抓牢地面并急速转弯。它们只需短短几秒就能从静止加速到每小时60英里（约97公里），比许多跑车还快。猎豹不会吼叫，而是通过啁啾声、呼噜声、低吼和尖叫交流；这些声音在数英里外也能听到。猎豹如此非凡，却也是世界上最濒危的大型猫科动物之一。"
     },
     "quickFacts": {
-      "zh-CN": "孟加拉榕依靠微小的梅森榕小蜂（Eupristina masoni）传粉；除了醒目的气生根，它们还与这种昆虫有着密切的共生关系。"
+      "zh-CN": "全速奔跑时，猎豹每一步可跨越6至7米，步幅远超其身长，因而能以大跨步迅速前进。"
     },
     "captions": {
-      "ja-JP": "遺跡に根を張るベンガルボダイジュ、ラジャスタン州、インド",
+      "de-DE": "Internationaler Tag des Geparden",
+      "fr-FR": "Journée internationale du guépard",
+      "it-IT": "",
+      "es-ES": "Día Internacional del Guepardo",
+      "ja-JP": "国際チーターの日",
       "zh-CN": "",
-      "en-IN": "Indian banyan tree on ruin, Rajasthan"
+      "en-IN": "International Cheetah Day"
     },
     "copyrightlinks": {
-      "ja-JP": "https://www.bing.com/search?q=%e3%83%a9%e3%83%b3%e3%82%bf%e3%83%b3%e3%83%9c%e3%83%bc%e3%83%ab%e5%9b%bd%e7%ab%8b%e5%85%ac%e5%9c%92&form=hpcapt&filters=HpDate%3a%2220261202_1500%22",
-      "zh-CN": "https://www.bing.com/search?q=%e4%bc%a6%e6%bb%95%e6%b3%a2%e5%b0%94%e5%9b%bd%e5%ae%b6%e5%85%ac%e5%9b%ad&form=hpcapt&mkt=zh-cn",
-      "en-IN": "https://www.bing.com/search?q=Ranthambore+National+Park&form=hpcapt&filters=HpDate%3a%2220261202_1830%22"
+      "de-DE": "https://www.bing.com/search?q=Internationaler+Tag+des+Geparden&form=hpcapt&filters=HpDate%3a%2220261203_2300%22",
+      "fr-FR": "https://www.bing.com/search?q=Journ%c3%a9e+internationale+du+gu%c3%a9pard&form=hpcapt&filters=HpDate%3a%2220261203_2300%22",
+      "it-IT": "https://www.bing.com/search?q=giornata+internazionale+del+ghepardo&form=hpcapt",
+      "es-ES": "https://www.bing.com/search?q=d%c3%ada+internacional+del+guepardo&form=hpcapt&filters=HpDate%3a%2220261203_2300%22",
+      "ja-JP": "https://www.bing.com/search?q=%e5%9b%bd%e9%9a%9b%e3%83%81%e3%83%bc%e3%82%bf%e3%83%bc%e3%81%ae%e6%97%a5&form=hpcapt&filters=HpDate%3a%2220261203_1500%22",
+      "zh-CN": "https://www.bing.com/search?q=%e5%9b%bd%e9%99%85%e7%8c%8e%e8%b1%b9%e6%97%a5&form=hpcapt&mkt=zh-cn",
+      "en-IN": "https://www.bing.com/search?q=international+cheetah+day&form=hpcapt&filters=HpDate%3a%2220261203_1830%22"
     },
     "urlbases": {
-      "ja-JP": "/th?id=OHR.FicasBenghalensis_JA-JP7585568374",
-      "zh-CN": "/th?id=OHR.FicasBenghalensis_ZH-CN3012138144",
-      "en-IN": "/th?id=OHR.FicasBenghalensis_EN-IN3320512938"
+      "de-DE": "/th?id=OHR.CheetahLove_DE-DE0745931439",
+      "fr-FR": "/th?id=OHR.CheetahLove_FR-FR2952592865",
+      "it-IT": "/th?id=OHR.CheetahLove_IT-IT8909260700",
+      "es-ES": "/th?id=OHR.CheetahLove_ES-ES7886653547",
+      "ja-JP": "/th?id=OHR.CheetahLove_JA-JP7837288221",
+      "zh-CN": "/th?id=OHR.CheetahLove_ZH-CN3674247757",
+      "en-IN": "/th?id=OHR.CheetahLove_EN-IN8834942764"
+    }
+  },
+  "KnowledgeSculpture": {
+    "name": "KnowledgeSculpture",
+    "urlbase": "/th?id=OHR.KnowledgeSculpture_EN-US9746703110",
+    "date": "20261119",
+    "dateFormatted": "November 19, 2026",
+    "markets": [
+      {
+        "code": "en-US",
+        "name": "US",
+        "flag": "us"
+      },
+      {
+        "code": "en-GB",
+        "name": "UK",
+        "flag": "gb"
+      },
+      {
+        "code": "en-CA",
+        "name": "CA",
+        "flag": "ca"
+      },
+      {
+        "code": "de-DE",
+        "name": "DE",
+        "flag": "de"
+      },
+      {
+        "code": "fr-FR",
+        "name": "FR",
+        "flag": "fr"
+      },
+      {
+        "code": "it-IT",
+        "name": "IT",
+        "flag": "it"
+      },
+      {
+        "code": "es-ES",
+        "name": "ES",
+        "flag": "es"
+      },
+      {
+        "code": "pt-BR",
+        "name": "BR",
+        "flag": "br"
+      }
+    ],
+    "titles": {
+      "en-US": "Where ideas take shape. World Philosophy Day",
+      "en-GB": "Where ideas take shape. World Philosophy Day",
+      "en-CA": "Where ideas take shape. World Philosophy Day",
+      "de-DE": "Wo Ideen Gestalt annehmen. Welttag der Philosophie",
+      "fr-FR": "Quand les idées prennent forme. Journée mondiale de la philosophie",
+      "it-IT": "Dove le idee prendono forma",
+      "es-ES": "Donde las ideas cobran forma. Día Mundial de la Filosofía",
+      "pt-BR": "Cabeça cheia de ideias",
+      "ja-JP": "アイデアが形になる場所. 世界哲学の日",
+      "zh-CN": "思想在此成形",
+      "en-IN": "Where ideas take shape. World Philosophy Day"
+    },
+    "copyrights": {
+      "en-US": "The \"Body of Knowledge\" sculpture by Jaume Plensa at Goethe University in Frankfurt, Germany (© Todamo/Shutterstock)",
+      "en-GB": "The \"Body of Knowledge\" sculpture by Jaume Plensa at Goethe University in Frankfurt, Germany (© Todamo/Shutterstock)",
+      "en-CA": "The \"Body of Knowledge\" sculpture by Jaume Plensa at Goethe University in Frankfurt, Germany (© Todamo/Shutterstock)",
+      "de-DE": "Die Skulptur „Body of Knowledge“ von Jaume Plensa an der Goethe-Universität in Frankfurt am Main (© Todamo/Shutterstock)",
+      "fr-FR": "\"Body of Knowledge\" sculpture de Jaume Plensa, Université Goethe de Francfort, Allemagne (© Todamo/Shutterstock)",
+      "it-IT": "\"Body of Knowledge\", scultura di Jaume Plensa, Università Goethe, Francoforte, Germania (© Todamo/Shutterstock)",
+      "es-ES": "La escultura “El cuerpo del conocimiento”, de Jaume Plensa, en la Universidad de Goethe, en Fráncfort, Alemania (© Todamo/Shutterstock)",
+      "pt-BR": "Escultura \"Body of Knowledge\", de Jaume Plensa, na Universidade Goethe em Frankfurt, Alemanha (© Todamo/Shutterstock)",
+      "ja-JP": "ジャウメ・プレンサの彫刻「ボディ・オブ・ノレッジ」、ゲーテ大学、フランクフルト、ドイツ (© Todamo/Shutterstock)",
+      "zh-CN": "雕塑《知识之躯》，由豪梅·普兰萨创作，位于德国法兰克福的法兰克福歌德大学 (© Todamo/Shutterstock)",
+      "en-IN": "The \"Body of Knowledge\" sculpture by Jaume Plensa at Goethe University in Frankfurt, Germany (© Todamo/Shutterstock)"
+    },
+    "descs": {
+      "en-US": "It's World Philosophy Day, when big thinkers gather to discuss life's eternal mysteries. To celebrate, today's image features the \"Body of Knowledge\" sculpture at Goethe University in Frankfurt, Germany, which molds steel letters from eight different alphabets into a human form. Spanish artist Jaume Plensa explains: \"Our body is the home of the spirit. The place in which ideas live.\" On World Philosophy Day, we're all encouraged to look beyond easy answers and explore the questions that shape us, and the world around us.",
+      "en-GB": "It's World Philosophy Day, when thinkers come together to explore life's enduring questions. To mark the occasion, today's image features \"Body of Knowledge\", a sculpture at Goethe University in Frankfurt, Germany. Created by Spanish artist Jaume Plensa, it combines steel letters from eight different alphabets to form a human figure. Plensa explains: 'Our body is the home of the spirit. The place in which ideas live.'",
+      "en-CA": "It's World Philosophy Day, when big thinkers gather to discuss life's eternal mysteries. To celebrate, today's image features the \"Body of Knowledge\" sculpture at Goethe University in Frankfurt, Germany, which molds steel letters from eight different alphabets into a human form. Spanish artist Jaume Plensa explains: \"Our body is the home of the spirit. The place in which ideas live.\" On World Philosophy Day, we're all encouraged to look beyond easy answers and explore the questions that shape us, and the world around us.",
+      "de-DE": "Heute ist der Welttag der Philosophie, an dem sich große Denker versammeln, um über die ewigen Geheimnisse des Lebens zu diskutieren. Zu diesem Anlass zeigt das heutige Bild die Skulptur „Body of Knowledge“ an der Goethe-Universität in Frankfurt, bei der Stahlbuchstaben aus acht verschiedenen Alphabeten zu einer menschlichen Gestalt geformt sind. Der spanische Künstler Jaume Plensa erklärt: „Unser Körper ist der Sitz des Geistes. Der Ort, an dem Ideen leben.“ Am Welttag der Philosophie sind wir alle dazu aufgerufen, den Blick über einfache Antworten hinaus zu richten und die Fragen zu ergründen, die uns und die Welt um uns herum prägen.",
+      "fr-FR": "La Journée mondiale de la philosophie est l’occasion de débattre des mystères éternels de l’existence. Pour marquer l’événement, l’image du jour met à l’honneur la sculpture « Body of Knowledge » (Corps du savoir), située à l’université Goethe de Francfort, en Allemagne. Elle représente une silhouette humaine façonnée à partir de lettres en acier issues de huit alphabets différents. Pour l’artiste espagnol Jaume Plensa «Notre corps est la demeure de l’esprit. Le lieu où habitent les idées».",
+      "es-ES": "Hoy es el Día Mundial de la Filosofía, una ocasión para debatir los grandes enigmas de la vida. La imagen muestra la escultura «El cuerpo del conocimiento», situada en la Universidad Goethe de Fráncfort, Alemania, que reúne letras de acero de ocho alfabetos distintos para formar una figura humana.",
+      "ja-JP": "今日は世界哲学の日です。ドイツ・フランクフルトのゲーテ大学には、8種類の文字を組み合わせて人の姿をかたどった金属の彫刻「ボディ・オブ・ノレッジ」が置かれています。スペイン出身のアーティスト、ジャウメ・プレンサは「私たちの体は精神の住まいであり、アイデアが息づく場所です」と語っています。簡単な答えに飛びつかず、自分や世界を形づくる問いに向き合ってみませんか。",
+      "en-IN": "It's World Philosophy Day, when big thinkers gather to discuss life's eternal mysteries. To celebrate, today's image features the 'Body of Knowledge' sculpture at Goethe University in Frankfurt, Germany, which moulds steel letters from eight different alphabets into a human form. Spanish artist Jaume Plensa explains: 'Our body is the home of the spirit. The place in which ideas live.' On World Philosophy Day, we're all encouraged to look beyond easy answers and explore the questions that shape us, and the world around us.",
+      "it-IT": "È la Giornata Mondiale della Filosofia, dedicata ai grandi misteri della vita. L’immagine ci porta all’Università Goethe di Francoforte, in Germania, dove la scultura “Body of Knowledge” (Corpo del Sapere), dell’artista spagnolo Jaume Plensa, dà forma a una figura umana grazie a lettere d’acciaio, provenienti da otto alfabeti diversi, intrecciate tra loro. Come spiega l’artista, il corpo è la dimora dello spirito, il luogo in cui vivono le idee. La ricorrenza invita a guardare oltre le risposte più semplici e a riflettere sulle domande che plasmano l’essere umano ed il mondo che lo circonda.",
+      "pt-BR": "Hoje é o Dia Mundial da Filosofia, quando grandes pensadores se reúnem para discutir os mistérios eternos da vida. Para celebrar a data, a imagem de hoje mostra a escultura Body of Knowledge (“Corpo do Conhecimento”), na Universidade Goethe, em Frankfurt, na Alemanha. A obra reúne letras de aço de oito alfabetos diferentes para formar uma figura humana. O artista espanhol Jaume Plensa explica: “Nosso corpo é o lar do espírito. O lugar onde vivem as ideias.” No Dia Mundial da Filosofia, todos somos convidados a ir além das respostas fáceis e explorar as perguntas que moldam quem somos e o mundo ao nosso redor.",
+      "zh-CN": "今天是世界哲学日，思想家们齐聚一堂，探讨人生中永恒的谜题。为庆祝这一节日，今天的图片展示了位于德国法兰克福的法兰克福歌德大学的雕塑《知识之躯》：来自八种不同文字体系的钢制字母被塑造成一个人形。西班牙艺术家豪梅·普兰萨解释道：‘我们的身体是精神的家园，是思想栖居的地方。’在世界哲学日，我们都受到鼓励，去超越简单的答案，探索塑造我们自身和周围世界的问题。"
+    },
+    "quickFacts": {
+      "zh-CN": "豪梅·普兰萨的《知识之躯》于2009年受法兰克福歌德大学委托，以彩绘不锈钢制成，尺寸为800×526× 526厘米。"
+    },
+    "captions": {
+      "en-US": "World Philosophy Day",
+      "en-GB": "World Philosophy Day",
+      "en-CA": "World Philosophy Day",
+      "de-DE": "Welttag der Philosophie",
+      "fr-FR": "Journée mondiale de la philosophie",
+      "it-IT": "",
+      "es-ES": "Día Mundial de la Filosofía",
+      "pt-BR": ""
+    },
+    "copyrightlinks": {
+      "en-US": "https://www.bing.com/search?q=World+Philosophy+Day&form=hpcapt&filters=HpDate%3a%2220261119_0800%22",
+      "en-GB": "https://www.bing.com/search?q=World+Philosophy+Day&form=hpcapt&filters=HpDate%3a%2220261119_0000%22",
+      "en-CA": "https://www.bing.com/search?q=World+Philosophy+Day&form=hpcapt&filters=HpDate%3a%2220261119_0500%22",
+      "de-DE": "https://www.bing.com/search?q=Welttag+der+Philosophie&form=hpcapt&filters=HpDate%3a%2220261118_2300%22",
+      "fr-FR": "https://www.bing.com/search?q=Journ%c3%a9e+mondiale+de+la+philosophie&form=hpcapt&filters=HpDate%3a%2220261118_2300%22",
+      "it-IT": "https://www.bing.com/search?q=Giornata+Mondiale+della+Filosofia&form=hpcapt",
+      "es-ES": "https://www.bing.com/search?q=D%c3%ada+Mundial+de+la+Filosof%c3%ada&form=hpcapt&filters=HpDate%3a%2220261118_2300%22",
+      "pt-BR": "https://www.bing.com/search?q=Dia+Mundial+da+Filosofia&form=hpcapt&mkt=pt-br"
+    },
+    "urlbases": {
+      "en-US": "/th?id=OHR.KnowledgeSculpture_EN-US9746703110",
+      "en-GB": "/th?id=OHR.KnowledgeSculpture_EN-GB1364284090",
+      "en-CA": "/th?id=OHR.KnowledgeSculpture_EN-CA4919138764",
+      "de-DE": "/th?id=OHR.KnowledgeSculpture_DE-DE3802350761",
+      "fr-FR": "/th?id=OHR.KnowledgeSculpture_FR-FR2837374405",
+      "it-IT": "/th?id=OHR.KnowledgeSculpture_IT-IT1368212298",
+      "es-ES": "/th?id=OHR.KnowledgeSculpture_ES-ES4863914751",
+      "pt-BR": "/th?id=OHR.KnowledgeSculpture_PT-BR4000726900"
     }
   },
   "BarnOwlsUnite": {
