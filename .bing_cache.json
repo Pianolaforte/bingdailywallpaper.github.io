@@ -1,4 +1,148 @@
 {
+  "CheetahLove": {
+    "name": "CheetahLove",
+    "urlbase": "/th?id=OHR.CheetahLove_EN-US7276134357",
+    "date": "20261204",
+    "dateFormatted": "December 04, 2026",
+    "markets": [
+      {
+        "code": "en-US",
+        "name": "US",
+        "flag": "us"
+      },
+      {
+        "code": "en-GB",
+        "name": "UK",
+        "flag": "gb"
+      },
+      {
+        "code": "en-CA",
+        "name": "CA",
+        "flag": "ca"
+      },
+      {
+        "code": "de-DE",
+        "name": "DE",
+        "flag": "de"
+      },
+      {
+        "code": "fr-FR",
+        "name": "FR",
+        "flag": "fr"
+      },
+      {
+        "code": "it-IT",
+        "name": "IT",
+        "flag": "it"
+      },
+      {
+        "code": "es-ES",
+        "name": "ES",
+        "flag": "es"
+      },
+      {
+        "code": "pt-BR",
+        "name": "BR",
+        "flag": "br"
+      },
+      {
+        "code": "ja-JP",
+        "name": "JP",
+        "flag": "jp"
+      },
+      {
+        "code": "zh-CN",
+        "name": "CN",
+        "flag": "cn"
+      },
+      {
+        "code": "en-IN",
+        "name": "IN",
+        "flag": "in"
+      }
+    ],
+    "titles": {
+      "en-US": "A lasting spot in the wild. International Cheetah Day",
+      "en-GB": "A lasting spot in the wild. International Cheetah Day",
+      "en-CA": "A lasting spot in the wild. International Cheetah Day",
+      "de-DE": "Schnell wie der Blitz. Internationaler Tag des Geparden",
+      "fr-FR": "Un sprinter naturel. Journée internationale du guépard",
+      "it-IT": "Macchie indelebili nella savana",
+      "es-ES": "Un lugar duradero para la vida salvaje. Día Internacional del Guepardo",
+      "pt-BR": "Aqui, a mãe é o refúgio",
+      "ja-JP": "野生で生き続けるために. 国際チーターの日",
+      "zh-CN": "雌猎豹与幼崽，桑布鲁地区，肯尼亚",
+      "en-IN": "A lasting spot in the wild. International Cheetah Day"
+    },
+    "copyrights": {
+      "en-US": "Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)",
+      "en-GB": "Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)",
+      "en-CA": "Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)",
+      "de-DE": "Gepardenweibchen mit Jungtier, Samburu, Kenia (© Andy Rouse/Nature Picture Library)",
+      "fr-FR": "Guéparde et son petit, Samburu, Kenya (© Andy Rouse/Nature Picture Library)",
+      "it-IT": "Un ghepardo col suo cucciolo, Samburu, Kenya (© Andy Rouse/Nature Picture Library)",
+      "es-ES": "Hembra de guepardo y su cría, Samburu, Kenia (© Andy Rouse/Nature Picture Library)",
+      "pt-BR": "Fêmea de guepardo e filhote, Samburu, Quênia (© Andy Rouse/Nature Picture Library)",
+      "ja-JP": "チーターの母子、サンブル、ケニア (© Andy Rouse/Nature Picture Library)",
+      "zh-CN": "雌猎豹与幼崽，桑布鲁地区，肯尼亚 (© Andy Rouse/Nature Picture Library)",
+      "en-IN": "Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)"
+    },
+    "descs": {
+      "en-US": "As the world's fastest land animals, cheetahs are built for speed. Their slender bodies, semi-retractable claws, and long legs and tails help with balance, traction, and sharp turns. They can accelerate from 0 to 60 miles per hour in just a few seconds—faster than many sports cars. Cheetahs don't roar, instead communicating through chirps, purrs, growls, and yelps, and can be heard from miles away. As remarkable as cheetahs are, they're also one of the most endangered big cats in the world.",
+      "en-GB": "As the world's fastest land animals, cheetahs are built for speed. Their slender bodies, semi-retractable claws, long legs and tails help with balance, traction and sharp turns. They can accelerate from 0–60 mph in just a few seconds – faster than many sports cars. Cheetahs don't roar; instead, they communicate through chirps, purrs, growls and yelps. As remarkable as cheetahs are, they're also among the world's most threatened big cats.",
+      "en-CA": "In today's image, a cheetah and her cub rest together on the African savannah, a reminder of both the beauty and fragility of one of the world's most remarkable predators. Built for incredible bursts of speed, cheetahs can outrun almost any land animal, yet they face threats they cannot escape so easily. Across Africa, habitat loss, declining prey populations and human-wildlife conflict have placed growing pressure on cheetah populations. Observances such as International Cheetah Day and World Wildlife Conservation Day highlight the importance of protecting these iconic cats and the ecosystems they depend on. Conservation programs, habitat preservation and community partnerships are helping give cheetahs and future generations a better chance to thrive in the wild.",
+      "de-DE": "Als die schnellsten Landtiere der Welt sind Geparden auf Geschwindigkeit ausgelegt. Ihre schlanken Körper, halb einziehbaren Krallen sowie ihre langen Beine und Schwänze verleihen ihnen Gleichgewicht, Bodenhaftung und ermöglichen scharfe Kurven. Sie können in nur wenigen Sekunden von 0 auf 100 km/h beschleunigen – schneller als viele Sportwagen. Geparden brüllen nicht, sondern kommunizieren durch Zwitschern, Schnurren, Knurren und Jaulen, das man schon aus kilometerweiter Entfernung hören kann. Trotz ihrer erstaunlichen Fähigkeiten gehören Geparden zu den am stärksten gefährdeten Großkatzen der Welt.",
+      "fr-FR": "Animal le plus rapide au monde, le guépard est fait pour la vitesse. Son corps élancé, ses griffes semi-rétractables, ses longues pattes et sa queue lui permettent de garder son équilibre, d’avoir une bonne adhérence au sol et d’effectuer des virages serrés. Le guépard peut détaler de l’arrêt et atteindre 96 km/h en quelques secondes, soit plus vite que de nombreuses voitures de sport. Les guépards ne rugissent pas. Ils communiquent plutôt par des gazouillis, des ronronnements, des grognements et des cris aigus, qui peuvent être entendus à des kilomètres de distance. Mais les guépards comptent également parmi les grands félins les plus menacés au monde.",
+      "es-ES": "Como los animales terrestres más rápidos del mundo, los guepardos están hechos para la velocidad. Su cuerpo esbelto, sus garras semirretráctiles y sus largas patas y cola les ayudan con el equilibrio, la tracción y los giros bruscos. Pueden acelerar de 0 a 97 km/h en solo unos segundos, más rápido que muchos coches deportivos. Los guepardos no rugen: se comunican mediante chirridos, ronroneos, gruñidos y gañidos, y se les puede oír a kilómetros de distancia. Por muy extraordinarios que sean, también son uno de los grandes felinos más amenazados del mundo.",
+      "ja-JP": "12月4日は「国際チーターの日」です。地上最速の動物として知られるチーターは、細身の体や長い脚と尾を生かして、驚くほどの速さで走ります。意外にもライオンのようにほえることはなく、鳥のさえずりに似た高い声や、のどを鳴らすような声など、さまざまな鳴き声で仲間とコミュニケーションを取ります。写真は、ケニアのサンブルで寄り添うチーターの母子です。この日をきっかけに、チーターが暮らす自然にも少し目を向けてみませんか。",
+      "en-IN": "As the world's fastest land animals, cheetahs are built for speed. Their slender bodies, semi-retractable claws and long legs and tails help with balance, traction and sharp turns. They can accelerate from 0 to 100 kilometres per hour in just a few seconds – faster than many sports cars. Cheetahs don't roar, instead communicating through chirps, purrs, growls and yelps and can be heard from kilometres away. As remarkable as cheetahs are, they're also one of the most endangered big cats in the world.",
+      "it-IT": "Grazie a corpi snelli e lunghe zampe, i ghepardi sono i più veloci animali terrestri in assoluto. Possono accelerare da 0 a 100 km/h in pochi secondi, più rapidamente di molte auto sportive. A differenza di altri felini, non emettono ruggiti ma comunicano con ringhi, fusa e richiami acuti, udibili anche a grande distanza. Oggi, la Giornata Internazionale del Ghepardo e la Giornata Mondiale per la Conservazione della Fauna Selvatica ricordano quanto sia importante proteggere i ghepardi, i loro cuccioli e i vulnerabili habitat da cui dipendono, minacciati pericolosamente dall’uomo.",
+      "pt-BR": "Os guepardos são os animais terrestres mais rápidos do mundo e têm um corpo perfeitamente adaptado à velocidade. Seus corpos esguios, garras semirretráteis, pernas longas e caudas compridas ajudam no equilíbrio, na tração e nas mudanças bruscas de direção. Eles conseguem acelerar de 0 a cerca de 97 km/h em apenas alguns segundos — mais rápido do que muitos carros esportivos. Os guepardos não rugem; em vez disso, se comunicam por meio de chilreios, ronronados, rosnados e ganidos, que podem ser ouvidos a quilômetros de distância. Por mais impressionantes que sejam, eles também estão entre os grandes felinos mais ameaçados do mundo.",
+      "zh-CN": "猎豹是世界上跑得最快的陆地动物，身体构造天生适合疾驰。它们身形修长，爪子可部分伸缩，长腿和长尾有助于保持平衡、抓牢地面并急速转弯。它们只需短短几秒就能从静止加速到每小时60英里（约97公里），比许多跑车还快。猎豹不会吼叫，而是通过啁啾声、呼噜声、低吼和尖叫交流；这些声音在数英里外也能听到。猎豹如此非凡，却也是世界上最濒危的大型猫科动物之一。"
+    },
+    "quickFacts": {
+      "zh-CN": "全速奔跑时，猎豹每一步可跨越6至7米，步幅远超其身长，因而能以大跨步迅速前进。"
+    },
+    "captions": {
+      "en-US": "International Cheetah Day",
+      "en-GB": "International Cheetah Day",
+      "en-CA": "International Cheetah Day",
+      "de-DE": "Internationaler Tag des Geparden",
+      "fr-FR": "Journée internationale du guépard",
+      "it-IT": "",
+      "es-ES": "Día Internacional del Guepardo",
+      "pt-BR": "",
+      "ja-JP": "国際チーターの日",
+      "zh-CN": "",
+      "en-IN": "International Cheetah Day"
+    },
+    "copyrightlinks": {
+      "en-US": "https://www.bing.com/search?q=international+cheetah+day&form=hpcapt&filters=HpDate%3a%2220261204_0800%22",
+      "en-GB": "https://www.bing.com/search?q=international+cheetah+day&form=hpcapt&filters=HpDate%3a%2220261204_0000%22",
+      "en-CA": "https://www.bing.com/search?q=international+cheetah+day&form=hpcapt&filters=HpDate%3a%2220261204_0500%22",
+      "de-DE": "https://www.bing.com/search?q=Internationaler+Tag+des+Geparden&form=hpcapt&filters=HpDate%3a%2220261203_2300%22",
+      "fr-FR": "https://www.bing.com/search?q=Journ%c3%a9e+internationale+du+gu%c3%a9pard&form=hpcapt&filters=HpDate%3a%2220261203_2300%22",
+      "it-IT": "https://www.bing.com/search?q=giornata+internazionale+del+ghepardo&form=hpcapt",
+      "es-ES": "https://www.bing.com/search?q=d%c3%ada+internacional+del+guepardo&form=hpcapt&filters=HpDate%3a%2220261203_2300%22",
+      "pt-BR": "https://www.bing.com/search?q=Dia+Internacional+do+Guepardo&form=hpcapt&mkt=pt-br",
+      "ja-JP": "https://www.bing.com/search?q=%e5%9b%bd%e9%9a%9b%e3%83%81%e3%83%bc%e3%82%bf%e3%83%bc%e3%81%ae%e6%97%a5&form=hpcapt&filters=HpDate%3a%2220261203_1500%22",
+      "zh-CN": "https://www.bing.com/search?q=%e5%9b%bd%e9%99%85%e7%8c%8e%e8%b1%b9%e6%97%a5&form=hpcapt&mkt=zh-cn",
+      "en-IN": "https://www.bing.com/search?q=international+cheetah+day&form=hpcapt&filters=HpDate%3a%2220261203_1830%22"
+    },
+    "urlbases": {
+      "en-US": "/th?id=OHR.CheetahLove_EN-US7276134357",
+      "en-GB": "/th?id=OHR.CheetahLove_EN-GB3627847747",
+      "en-CA": "/th?id=OHR.CheetahLove_EN-CA0189833149",
+      "de-DE": "/th?id=OHR.CheetahLove_DE-DE0745931439",
+      "fr-FR": "/th?id=OHR.CheetahLove_FR-FR2952592865",
+      "it-IT": "/th?id=OHR.CheetahLove_IT-IT8909260700",
+      "es-ES": "/th?id=OHR.CheetahLove_ES-ES7886653547",
+      "pt-BR": "/th?id=OHR.CheetahLove_PT-BR0231011800",
+      "ja-JP": "/th?id=OHR.CheetahLove_JA-JP7837288221",
+      "zh-CN": "/th?id=OHR.CheetahLove_ZH-CN3674247757",
+      "en-IN": "/th?id=OHR.CheetahLove_EN-IN8834942764"
+    }
+  },
   "FicasBenghalensis": {
     "name": "FicasBenghalensis",
     "urlbase": "/th?id=OHR.FicasBenghalensis_EN-US7128870149",
@@ -1771,94 +1915,6 @@
       "en-IN": "/th?id=OHR.RedNice_EN-IN2901720503"
     }
   },
-  "Megaptera": {
-    "name": "Megaptera",
-    "urlbase": "/th?id=OHR.Megaptera_EN-US1728719939",
-    "date": "20261120",
-    "dateFormatted": "November 20, 2026",
-    "markets": [
-      {
-        "code": "en-US",
-        "name": "US",
-        "flag": "us"
-      },
-      {
-        "code": "en-GB",
-        "name": "UK",
-        "flag": "gb"
-      },
-      {
-        "code": "en-CA",
-        "name": "CA",
-        "flag": "ca"
-      },
-      {
-        "code": "pt-BR",
-        "name": "BR",
-        "flag": "br"
-      }
-    ],
-    "titles": {
-      "en-US": "Feasting in the fjords. Diving humpback whale, Kvaloya, Troms, Northern Norway",
-      "en-GB": "Feasting in the fjords. Diving humpback whale, Kvaloya, Troms, Northern Norway",
-      "en-CA": "Feasting in the fjords. Diving humpback whale, Kvaloya, Troms, Northern Norway",
-      "pt-BR": "Banquete entre fiordes",
-      "de-DE": "Festmahl in den Fjorden. Tauchender Buckelwal, Norwegen",
-      "fr-FR": "Festin dans les fjords. Plongée dans les eaux glacées, Kvaløya",
-      "it-IT": "A banchetto tra i fiordi",
-      "es-ES": "Un festín en los fiordos. Ballena jorobada sumergiéndose, Kvaløya, Noruega",
-      "ja-JP": "フィヨルドを訪れる冬の使者. 潜るザトウクジラ、クヴァロイア島、トロムス県、ノルウェー",
-      "zh-CN": "在峡湾中大快朵颐",
-      "en-IN": "Feasting in the fjords. Diving humpback whale, Kvaloya, Troms, Northern Norway"
-    },
-    "copyrights": {
-      "en-US": "Diving humpback whale, Kvaloya, Troms, Northern Norway (© Espen Bergersen/Minden Pictures)",
-      "en-GB": "Diving humpback whale, Kvaloya, Troms, Northern Norway (© Espen Bergersen/Minden Pictures)",
-      "en-CA": "Diving humpback whale, Kvaloya, Troms, Northern Norway (© Espen Bergersen/Minden Pictures)",
-      "pt-BR": "Baleia-jubarte (Megaptera novaeangliae) mergulhando, Kvaløya, Troms, norte da Noruega (© Espen Bergersen/Minden Pictures)",
-      "de-DE": "Tauchender Buckelwal (Megaptera novaeangliae) Kvaloya, Troms, Norwegen (© Espen Bergersen/Minden Pictures)",
-      "fr-FR": "Baleine à bosse plongeant, Kvaløya, Troms, Norvège (© Espen Bergersen/Minden Pictures)",
-      "it-IT": "Megattera (Megaptera novaeangliae) in immersione, Kvaløya, Troms, Norvegia settentrionale (© Espen Bergersen/Minden Pictures)",
-      "es-ES": "Ballena jorobada (Megaptera novaeangliae) sumergiéndose, Kvaløya, Troms, norte de Noruega (© Espen Bergersen/Minden Pictures)",
-      "ja-JP": "潜るザトウクジラ、クヴァロイア島、トロムス県、ノルウェー (© Espen Bergersen/Minden Pictures)",
-      "zh-CN": "正在潜水的座头鲸，挪威北部特罗姆斯的克瓦尔岛 (© Espen Bergersen/Minden Pictures)",
-      "en-IN": "Diving humpback whale, Kvaløya, Troms, Northern Norway (© Espen Bergersen/Minden Pictures)"
-    },
-    "descs": {
-      "en-US": "Off the coast of Kvaløya in Troms, Northern Norway, humpback whales move through the cold Arctic waters in search of a proper feast. They visit this region during the winter months, following migrating herring into the fjords. Humpbacks are famous for bubble-net feeding, a remarkable hunting technique in which whales blow rings of bubbles to corral fish before lunging upward, open-mouthed, to catch their prey. In today's image, a humpback slips beneath the icy waves under a glowing pastel sky, capturing a moment of tranquility in Norway's wild north.",
-      "en-GB": "Off the coast of Kvaløya in Troms, northern Norway, humpback whales move through the cold Arctic waters in search of a proper feast. They visit the region in winter, following migrating herring into the fjords. Humpbacks are known for their remarkable feeding techniques, including bubble-net feeding, in which some whales blow rings or walls of bubbles to corral fish before surging upwards with their mouths open to catch their prey. In today's image, a humpback slips beneath the icy waves under a glowing pastel sky, capturing a moment of tranquillity in Norway's wild north.",
-      "en-CA": "Off the coast of Kvaløya in Troms, Northern Norway, humpback whales move through the cold Arctic waters in search of a proper feast. They visit this region during the winter months, following migrating herring into the fjords. Humpbacks are famous for bubble-net feeding, a remarkable hunting technique in which whales blow rings of bubbles to corral fish before lunging upward, open-mouthed, to catch their prey. In today's image, a humpback slips beneath the icy waves under a glowing pastel sky, capturing a moment of tranquility in Norway's wild north.",
-      "de-DE": "Vor der Küste von Kvaløya in Troms, im Norden Norwegens, durchstreifen Buckelwale die kalten arktischen Gewässer auf der Suche nach einem ausgiebigen Festmahl. Sie besuchen diese Region in den Wintermonaten und folgen dabei den wandernden Heringsschwärmen in die Fjorde. Buckelwale sind bekannt für ihre „Blasennetz-Jagd“, eine bemerkenswerte Jagdtechnik, bei der die Wale Fischschwärme mit Blasenringen einkreisen, um ihre Beute dann mit weit geöffnetem Maul aufzuschnappen. Auf dem heutigen Bild gleitet ein Buckelwal durch die eisigen Wellen unter einem leuchtenden Pastellhimmel und hält einen Moment der Ruhe im wilden Norden Norwegens fest.",
-      "fr-FR": "Au large de Kvaløya, dans la région de Troms, au nord de la Norvège, des baleines à bosse parcourent les eaux arctiques glacées en quête de nourriture. Elles fréquentent cette zone durant les mois d’hiver, suivant les bancs de harengs qui migrent vers les fjords. Les baleines à bosse sont réputées pour leur technique de chasse au « filet de bulles ». Elles créent des cercles de bulles pour encercler les poissons, avant de remonter en surface, la gueule grande ouverte, pour capturer leurs proies.",
-      "es-ES": "Frente a la costa de Kvaløya, en Troms, al norte de Noruega, las ballenas jorobadas recorren las frías aguas árticas en busca de alimento. Visitan la región durante los meses de invierno mientras siguen a los arenques que migran hacia los fiordos.",
-      "ja-JP": "ノルウェー北部、トロムス県のクヴァロイア島沖には、冬になるとザトウクジラが姿を現します。北極圏の冷たいフィヨルドに、ニシンの群れを追ってやって来るのです。ザトウクジラは、泡の輪で魚の群れを囲い込む「バブルネット・フィーディング」というユニークな方法で知られています。写真は、淡いパステルカラーの空の下、クジラが静かに海へ潜っていく瞬間をとらえたものです。ノルウェー北部の大自然ならではの、穏やかなひとときが伝わってきます。",
-      "en-IN": "Off the coast of Kvaløya in Troms, Northern Norway, humpback whales move through the cold Arctic waters in search of a proper feast. They visit this region during the winter months, following migrating herring into the fjords. Humpbacks are famous for bubble-net feeding, a remarkable hunting technique in which whales blow rings of bubbles to corral fish before lunging upwards, open-mouthed, to catch their prey. In today's image, a humpback slips beneath the icy waves under a glowing pastel sky, capturing a moment of tranquillity in Norway's wild north.",
-      "it-IT": "Al largo di Kvaløya, nella Norvegia settentrionale, le megattere attraversano le acque artiche alla ricerca di un ricco banchetto. Durante l'inverno, queste enormi balene seguono i banchi di aringhe che migrano nei fiordi e, per catturarle, usano una spettacolare tecnica di caccia: soffiando anelli di bolle nel mare radunano i pesci nella stessa zona, per poi risalire verso la superficie a bocca spalancata. Nell’immagine di oggi, una megattera scivola sotto le acque gelide mentre il cielo si tinge di delicate sfumature pastello, regalando un momento di quiete nella natura selvaggia del nord della Norvegia.",
-      "pt-BR": "Ao largo da costa de Kvaløya, em Troms, no norte da Noruega, baleias-jubarte percorrem as frias águas do Ártico em busca de um verdadeiro banquete. Elas visitam essa região durante os meses de inverno, acompanhando os cardumes de arenque que migram para os fiordes. As jubartes são famosas pela técnica de caça conhecida como “rede de bolhas”, um método impressionante em que as baleias soltam anéis de bolhas para cercar os peixes antes de subirem rapidamente, de boca aberta, para capturar suas presas. Na imagem de hoje, uma baleia-jubarte desliza sob as ondas geladas, sob um céu iluminado em tons pastel, registrando um momento de tranquilidade na natureza selvagem do norte da Noruega.",
-      "zh-CN": "在挪威北部特罗姆斯的克瓦尔岛近海，座头鲸穿行于寒冷的北极海水中，寻找一顿丰盛的美餐。冬季，它们追随迁徙的鲱鱼进入峡湾，来到这一地区。座头鲸以气泡网捕食闻名：这种非凡的狩猎技巧是鲸鱼吹出一圈圈气泡，将鱼群围拢，然后张开大嘴向上猛冲，捕获猎物。在今天的图片中，一头座头鲸在柔和的霞光下潜入冰冷的波浪，定格了挪威北部荒野中宁静的一刻。"
-    },
-    "quickFacts": {
-      "zh-CN": "座头鲸尾鳍上的独特斑纹、形状和伤疤，能帮助研究人员识别不同个体，并长期追踪它们的行踪。"
-    },
-    "captions": {
-      "en-US": "Diving humpback whale, Kvaloya, Troms, Northern Norway",
-      "en-GB": "Diving humpback whale, Kvaloya, Troms, Northern Norway",
-      "en-CA": "Diving humpback whale, Kvaloya, Troms, Northern Norway",
-      "pt-BR": ""
-    },
-    "copyrightlinks": {
-      "en-US": "https://www.bing.com/search?q=humpback+whales&form=hpcapt&filters=HpDate%3a%2220261120_0800%22",
-      "en-GB": "https://www.bing.com/search?q=humpback+whales&form=hpcapt&filters=HpDate%3a%2220261120_0000%22",
-      "en-CA": "https://www.bing.com/search?q=humpback+whales&form=hpcapt&filters=HpDate%3a%2220261120_0500%22",
-      "pt-BR": "https://www.bing.com/search?q=baleias-jubarte&form=hpcapt&mkt=pt-br"
-    },
-    "urlbases": {
-      "en-US": "/th?id=OHR.Megaptera_EN-US1728719939",
-      "en-GB": "/th?id=OHR.Megaptera_EN-GB2786065203",
-      "en-CA": "/th?id=OHR.Megaptera_EN-CA5111539661",
-      "pt-BR": "/th?id=OHR.Megaptera_PT-BR4336826763"
-    }
-  },
   "RFHilo": {
     "name": "RFHilo",
     "urlbase": "/th?id=OHR.RFHilo_EN-GB7287228600",
@@ -1992,116 +2048,92 @@
       "en-IN": "/th?id=OHR.RFHilo_EN-IN3818497787"
     }
   },
-  "CheetahLove": {
-    "name": "CheetahLove",
-    "urlbase": "/th?id=OHR.CheetahLove_DE-DE0745931439",
-    "date": "20261203",
-    "dateFormatted": "December 03, 2026",
+  "Megaptera": {
+    "name": "Megaptera",
+    "urlbase": "/th?id=OHR.Megaptera_EN-US1728719939",
+    "date": "20261120",
+    "dateFormatted": "November 20, 2026",
     "markets": [
       {
-        "code": "de-DE",
-        "name": "DE",
-        "flag": "de"
+        "code": "en-US",
+        "name": "US",
+        "flag": "us"
       },
       {
-        "code": "fr-FR",
-        "name": "FR",
-        "flag": "fr"
+        "code": "en-GB",
+        "name": "UK",
+        "flag": "gb"
       },
       {
-        "code": "it-IT",
-        "name": "IT",
-        "flag": "it"
+        "code": "en-CA",
+        "name": "CA",
+        "flag": "ca"
       },
       {
-        "code": "es-ES",
-        "name": "ES",
-        "flag": "es"
-      },
-      {
-        "code": "ja-JP",
-        "name": "JP",
-        "flag": "jp"
-      },
-      {
-        "code": "zh-CN",
-        "name": "CN",
-        "flag": "cn"
-      },
-      {
-        "code": "en-IN",
-        "name": "IN",
-        "flag": "in"
+        "code": "pt-BR",
+        "name": "BR",
+        "flag": "br"
       }
     ],
     "titles": {
-      "de-DE": "Schnell wie der Blitz. Internationaler Tag des Geparden",
-      "fr-FR": "Un sprinter naturel. Journée internationale du guépard",
-      "it-IT": "Macchie indelebili nella savana",
-      "es-ES": "Un lugar duradero para la vida salvaje. Día Internacional del Guepardo",
-      "ja-JP": "野生で生き続けるために. 国際チーターの日",
-      "zh-CN": "雌猎豹与幼崽，桑布鲁地区，肯尼亚",
-      "en-IN": "A lasting spot in the wild. International Cheetah Day",
-      "en-US": "A lasting spot in the wild. Cheetah female and cub, Samburu, Kenya",
-      "en-GB": "A lasting spot in the wild. Cheetah female and cub, Samburu, Kenya",
-      "en-CA": "A lasting spot in the wild. Cheetah female and cub, Samburu, Kenya",
-      "pt-BR": "Aqui, a mãe é o refúgio. Fêmea de guepardo e filhote, Samburu, Quênia"
+      "en-US": "Feasting in the fjords. Diving humpback whale, Kvaloya, Troms, Northern Norway",
+      "en-GB": "Feasting in the fjords. Diving humpback whale, Kvaloya, Troms, Northern Norway",
+      "en-CA": "Feasting in the fjords. Diving humpback whale, Kvaloya, Troms, Northern Norway",
+      "pt-BR": "Banquete entre fiordes",
+      "de-DE": "Festmahl in den Fjorden. Tauchender Buckelwal, Norwegen",
+      "fr-FR": "Festin dans les fjords. Plongée dans les eaux glacées, Kvaløya",
+      "it-IT": "A banchetto tra i fiordi",
+      "es-ES": "Un festín en los fiordos. Ballena jorobada sumergiéndose, Kvaløya, Noruega",
+      "ja-JP": "フィヨルドを訪れる冬の使者. 潜るザトウクジラ、クヴァロイア島、トロムス県、ノルウェー",
+      "zh-CN": "在峡湾中大快朵颐",
+      "en-IN": "Feasting in the fjords. Diving humpback whale, Kvaloya, Troms, Northern Norway"
     },
     "copyrights": {
-      "de-DE": "Gepardenweibchen mit Jungtier, Samburu, Kenia (© Andy Rouse/Nature Picture Library)",
-      "fr-FR": "Guéparde et son petit, Samburu, Kenya (© Andy Rouse/Nature Picture Library)",
-      "it-IT": "Un ghepardo col suo cucciolo, Samburu, Kenya (© Andy Rouse/Nature Picture Library)",
-      "es-ES": "Hembra de guepardo y su cría, Samburu, Kenia (© Andy Rouse/Nature Picture Library)",
-      "ja-JP": "チーターの母子、サンブル、ケニア (© Andy Rouse/Nature Picture Library)",
-      "zh-CN": "雌猎豹与幼崽，桑布鲁地区，肯尼亚 (© Andy Rouse/Nature Picture Library)",
-      "en-IN": "Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)",
-      "en-US": "© Andy Rouse/Nature Picture Library",
-      "en-GB": "© Andy Rouse/Nature Picture Library",
-      "en-CA": "© Andy Rouse/Nature Picture Library",
-      "pt-BR": "© Andy Rouse/Nature Picture Library"
+      "en-US": "Diving humpback whale, Kvaloya, Troms, Northern Norway (© Espen Bergersen/Minden Pictures)",
+      "en-GB": "Diving humpback whale, Kvaloya, Troms, Northern Norway (© Espen Bergersen/Minden Pictures)",
+      "en-CA": "Diving humpback whale, Kvaloya, Troms, Northern Norway (© Espen Bergersen/Minden Pictures)",
+      "pt-BR": "Baleia-jubarte (Megaptera novaeangliae) mergulhando, Kvaløya, Troms, norte da Noruega (© Espen Bergersen/Minden Pictures)",
+      "de-DE": "Tauchender Buckelwal (Megaptera novaeangliae) Kvaloya, Troms, Norwegen (© Espen Bergersen/Minden Pictures)",
+      "fr-FR": "Baleine à bosse plongeant, Kvaløya, Troms, Norvège (© Espen Bergersen/Minden Pictures)",
+      "it-IT": "Megattera (Megaptera novaeangliae) in immersione, Kvaløya, Troms, Norvegia settentrionale (© Espen Bergersen/Minden Pictures)",
+      "es-ES": "Ballena jorobada (Megaptera novaeangliae) sumergiéndose, Kvaløya, Troms, norte de Noruega (© Espen Bergersen/Minden Pictures)",
+      "ja-JP": "潜るザトウクジラ、クヴァロイア島、トロムス県、ノルウェー (© Espen Bergersen/Minden Pictures)",
+      "zh-CN": "正在潜水的座头鲸，挪威北部特罗姆斯的克瓦尔岛 (© Espen Bergersen/Minden Pictures)",
+      "en-IN": "Diving humpback whale, Kvaløya, Troms, Northern Norway (© Espen Bergersen/Minden Pictures)"
     },
     "descs": {
-      "de-DE": "Als die schnellsten Landtiere der Welt sind Geparden auf Geschwindigkeit ausgelegt. Ihre schlanken Körper, halb einziehbaren Krallen sowie ihre langen Beine und Schwänze verleihen ihnen Gleichgewicht, Bodenhaftung und ermöglichen scharfe Kurven. Sie können in nur wenigen Sekunden von 0 auf 100 km/h beschleunigen – schneller als viele Sportwagen. Geparden brüllen nicht, sondern kommunizieren durch Zwitschern, Schnurren, Knurren und Jaulen, das man schon aus kilometerweiter Entfernung hören kann. Trotz ihrer erstaunlichen Fähigkeiten gehören Geparden zu den am stärksten gefährdeten Großkatzen der Welt.",
-      "fr-FR": "Animal le plus rapide au monde, le guépard est fait pour la vitesse. Son corps élancé, ses griffes semi-rétractables, ses longues pattes et sa queue lui permettent de garder son équilibre, d’avoir une bonne adhérence au sol et d’effectuer des virages serrés. Le guépard peut détaler de l’arrêt et atteindre 96 km/h en quelques secondes, soit plus vite que de nombreuses voitures de sport. Les guépards ne rugissent pas. Ils communiquent plutôt par des gazouillis, des ronronnements, des grognements et des cris aigus, qui peuvent être entendus à des kilomètres de distance. Mais les guépards comptent également parmi les grands félins les plus menacés au monde.",
-      "es-ES": "Como los animales terrestres más rápidos del mundo, los guepardos están hechos para la velocidad. Su cuerpo esbelto, sus garras semirretráctiles y sus largas patas y cola les ayudan con el equilibrio, la tracción y los giros bruscos. Pueden acelerar de 0 a 97 km/h en solo unos segundos, más rápido que muchos coches deportivos. Los guepardos no rugen: se comunican mediante chirridos, ronroneos, gruñidos y gañidos, y se les puede oír a kilómetros de distancia. Por muy extraordinarios que sean, también son uno de los grandes felinos más amenazados del mundo.",
-      "ja-JP": "12月4日は「国際チーターの日」です。地上最速の動物として知られるチーターは、細身の体や長い脚と尾を生かして、驚くほどの速さで走ります。意外にもライオンのようにほえることはなく、鳥のさえずりに似た高い声や、のどを鳴らすような声など、さまざまな鳴き声で仲間とコミュニケーションを取ります。写真は、ケニアのサンブルで寄り添うチーターの母子です。この日をきっかけに、チーターが暮らす自然にも少し目を向けてみませんか。",
-      "en-IN": "As the world's fastest land animals, cheetahs are built for speed. Their slender bodies, semi-retractable claws and long legs and tails help with balance, traction and sharp turns. They can accelerate from 0 to 100 kilometres per hour in just a few seconds – faster than many sports cars. Cheetahs don't roar, instead communicating through chirps, purrs, growls and yelps and can be heard from kilometres away. As remarkable as cheetahs are, they're also one of the most endangered big cats in the world.",
-      "en-US": "As the world's fastest land animals, cheetahs are built for speed. Their slender bodies, semi-retractable claws, and long legs and tails help with balance, traction, and sharp turns. They can accelerate from 0 to 60 miles per hour in just a few seconds—faster than many sports cars. Cheetahs don't roar, instead communicating through chirps, purrs, growls, and yelps, and can be heard from miles away. As remarkable as cheetahs are, they're also one of the most endangered big cats in the world.",
-      "en-GB": "As the world's fastest land animals, cheetahs are built for speed. Their slender bodies, semi-retractable claws, long legs and tails help with balance, traction and sharp turns. They can accelerate from 0–60 mph in just a few seconds – faster than many sports cars. Cheetahs don't roar; instead, they communicate through chirps, purrs, growls and yelps. As remarkable as cheetahs are, they're also among the world's most threatened big cats.",
-      "en-CA": "In today's image, a cheetah and her cub rest together on the African savannah, a reminder of both the beauty and fragility of one of the world's most remarkable predators. Built for incredible bursts of speed, cheetahs can outrun almost any land animal, yet they face threats they cannot escape so easily. Across Africa, habitat loss, declining prey populations and human-wildlife conflict have placed growing pressure on cheetah populations. Observances such as International Cheetah Day and World Wildlife Conservation Day highlight the importance of protecting these iconic cats and the ecosystems they depend on. Conservation programs, habitat preservation and community partnerships are helping give cheetahs and future generations a better chance to thrive in the wild.",
-      "it-IT": "Grazie a corpi snelli e lunghe zampe, i ghepardi sono i più veloci animali terrestri in assoluto. Possono accelerare da 0 a 100 km/h in pochi secondi, più rapidamente di molte auto sportive. A differenza di altri felini, non emettono ruggiti ma comunicano con ringhi, fusa e richiami acuti, udibili anche a grande distanza. Oggi, la Giornata Internazionale del Ghepardo e la Giornata Mondiale per la Conservazione della Fauna Selvatica ricordano quanto sia importante proteggere i ghepardi, i loro cuccioli e i vulnerabili habitat da cui dipendono, minacciati pericolosamente dall’uomo.",
-      "pt-BR": "Os guepardos são os animais terrestres mais rápidos do mundo e têm um corpo perfeitamente adaptado à velocidade. Seus corpos esguios, garras semirretráteis, pernas longas e caudas compridas ajudam no equilíbrio, na tração e nas mudanças bruscas de direção. Eles conseguem acelerar de 0 a cerca de 97 km/h em apenas alguns segundos — mais rápido do que muitos carros esportivos. Os guepardos não rugem; em vez disso, se comunicam por meio de chilreios, ronronados, rosnados e ganidos, que podem ser ouvidos a quilômetros de distância. Por mais impressionantes que sejam, eles também estão entre os grandes felinos mais ameaçados do mundo.",
-      "zh-CN": "猎豹是世界上跑得最快的陆地动物，身体构造天生适合疾驰。它们身形修长，爪子可部分伸缩，长腿和长尾有助于保持平衡、抓牢地面并急速转弯。它们只需短短几秒就能从静止加速到每小时60英里（约97公里），比许多跑车还快。猎豹不会吼叫，而是通过啁啾声、呼噜声、低吼和尖叫交流；这些声音在数英里外也能听到。猎豹如此非凡，却也是世界上最濒危的大型猫科动物之一。"
+      "en-US": "Off the coast of Kvaløya in Troms, Northern Norway, humpback whales move through the cold Arctic waters in search of a proper feast. They visit this region during the winter months, following migrating herring into the fjords. Humpbacks are famous for bubble-net feeding, a remarkable hunting technique in which whales blow rings of bubbles to corral fish before lunging upward, open-mouthed, to catch their prey. In today's image, a humpback slips beneath the icy waves under a glowing pastel sky, capturing a moment of tranquility in Norway's wild north.",
+      "en-GB": "Off the coast of Kvaløya in Troms, northern Norway, humpback whales move through the cold Arctic waters in search of a proper feast. They visit the region in winter, following migrating herring into the fjords. Humpbacks are known for their remarkable feeding techniques, including bubble-net feeding, in which some whales blow rings or walls of bubbles to corral fish before surging upwards with their mouths open to catch their prey. In today's image, a humpback slips beneath the icy waves under a glowing pastel sky, capturing a moment of tranquillity in Norway's wild north.",
+      "en-CA": "Off the coast of Kvaløya in Troms, Northern Norway, humpback whales move through the cold Arctic waters in search of a proper feast. They visit this region during the winter months, following migrating herring into the fjords. Humpbacks are famous for bubble-net feeding, a remarkable hunting technique in which whales blow rings of bubbles to corral fish before lunging upward, open-mouthed, to catch their prey. In today's image, a humpback slips beneath the icy waves under a glowing pastel sky, capturing a moment of tranquility in Norway's wild north.",
+      "de-DE": "Vor der Küste von Kvaløya in Troms, im Norden Norwegens, durchstreifen Buckelwale die kalten arktischen Gewässer auf der Suche nach einem ausgiebigen Festmahl. Sie besuchen diese Region in den Wintermonaten und folgen dabei den wandernden Heringsschwärmen in die Fjorde. Buckelwale sind bekannt für ihre „Blasennetz-Jagd“, eine bemerkenswerte Jagdtechnik, bei der die Wale Fischschwärme mit Blasenringen einkreisen, um ihre Beute dann mit weit geöffnetem Maul aufzuschnappen. Auf dem heutigen Bild gleitet ein Buckelwal durch die eisigen Wellen unter einem leuchtenden Pastellhimmel und hält einen Moment der Ruhe im wilden Norden Norwegens fest.",
+      "fr-FR": "Au large de Kvaløya, dans la région de Troms, au nord de la Norvège, des baleines à bosse parcourent les eaux arctiques glacées en quête de nourriture. Elles fréquentent cette zone durant les mois d’hiver, suivant les bancs de harengs qui migrent vers les fjords. Les baleines à bosse sont réputées pour leur technique de chasse au « filet de bulles ». Elles créent des cercles de bulles pour encercler les poissons, avant de remonter en surface, la gueule grande ouverte, pour capturer leurs proies.",
+      "es-ES": "Frente a la costa de Kvaløya, en Troms, al norte de Noruega, las ballenas jorobadas recorren las frías aguas árticas en busca de alimento. Visitan la región durante los meses de invierno mientras siguen a los arenques que migran hacia los fiordos.",
+      "ja-JP": "ノルウェー北部、トロムス県のクヴァロイア島沖には、冬になるとザトウクジラが姿を現します。北極圏の冷たいフィヨルドに、ニシンの群れを追ってやって来るのです。ザトウクジラは、泡の輪で魚の群れを囲い込む「バブルネット・フィーディング」というユニークな方法で知られています。写真は、淡いパステルカラーの空の下、クジラが静かに海へ潜っていく瞬間をとらえたものです。ノルウェー北部の大自然ならではの、穏やかなひとときが伝わってきます。",
+      "en-IN": "Off the coast of Kvaløya in Troms, Northern Norway, humpback whales move through the cold Arctic waters in search of a proper feast. They visit this region during the winter months, following migrating herring into the fjords. Humpbacks are famous for bubble-net feeding, a remarkable hunting technique in which whales blow rings of bubbles to corral fish before lunging upwards, open-mouthed, to catch their prey. In today's image, a humpback slips beneath the icy waves under a glowing pastel sky, capturing a moment of tranquillity in Norway's wild north.",
+      "it-IT": "Al largo di Kvaløya, nella Norvegia settentrionale, le megattere attraversano le acque artiche alla ricerca di un ricco banchetto. Durante l'inverno, queste enormi balene seguono i banchi di aringhe che migrano nei fiordi e, per catturarle, usano una spettacolare tecnica di caccia: soffiando anelli di bolle nel mare radunano i pesci nella stessa zona, per poi risalire verso la superficie a bocca spalancata. Nell’immagine di oggi, una megattera scivola sotto le acque gelide mentre il cielo si tinge di delicate sfumature pastello, regalando un momento di quiete nella natura selvaggia del nord della Norvegia.",
+      "pt-BR": "Ao largo da costa de Kvaløya, em Troms, no norte da Noruega, baleias-jubarte percorrem as frias águas do Ártico em busca de um verdadeiro banquete. Elas visitam essa região durante os meses de inverno, acompanhando os cardumes de arenque que migram para os fiordes. As jubartes são famosas pela técnica de caça conhecida como “rede de bolhas”, um método impressionante em que as baleias soltam anéis de bolhas para cercar os peixes antes de subirem rapidamente, de boca aberta, para capturar suas presas. Na imagem de hoje, uma baleia-jubarte desliza sob as ondas geladas, sob um céu iluminado em tons pastel, registrando um momento de tranquilidade na natureza selvagem do norte da Noruega.",
+      "zh-CN": "在挪威北部特罗姆斯的克瓦尔岛近海，座头鲸穿行于寒冷的北极海水中，寻找一顿丰盛的美餐。冬季，它们追随迁徙的鲱鱼进入峡湾，来到这一地区。座头鲸以气泡网捕食闻名：这种非凡的狩猎技巧是鲸鱼吹出一圈圈气泡，将鱼群围拢，然后张开大嘴向上猛冲，捕获猎物。在今天的图片中，一头座头鲸在柔和的霞光下潜入冰冷的波浪，定格了挪威北部荒野中宁静的一刻。"
     },
     "quickFacts": {
-      "zh-CN": "全速奔跑时，猎豹每一步可跨越6至7米，步幅远超其身长，因而能以大跨步迅速前进。"
+      "zh-CN": "座头鲸尾鳍上的独特斑纹、形状和伤疤，能帮助研究人员识别不同个体，并长期追踪它们的行踪。"
     },
     "captions": {
-      "de-DE": "Internationaler Tag des Geparden",
-      "fr-FR": "Journée internationale du guépard",
-      "it-IT": "",
-      "es-ES": "Día Internacional del Guepardo",
-      "ja-JP": "国際チーターの日",
-      "zh-CN": "",
-      "en-IN": "International Cheetah Day"
+      "en-US": "Diving humpback whale, Kvaloya, Troms, Northern Norway",
+      "en-GB": "Diving humpback whale, Kvaloya, Troms, Northern Norway",
+      "en-CA": "Diving humpback whale, Kvaloya, Troms, Northern Norway",
+      "pt-BR": ""
     },
     "copyrightlinks": {
-      "de-DE": "https://www.bing.com/search?q=Internationaler+Tag+des+Geparden&form=hpcapt&filters=HpDate%3a%2220261203_2300%22",
-      "fr-FR": "https://www.bing.com/search?q=Journ%c3%a9e+internationale+du+gu%c3%a9pard&form=hpcapt&filters=HpDate%3a%2220261203_2300%22",
-      "it-IT": "https://www.bing.com/search?q=giornata+internazionale+del+ghepardo&form=hpcapt",
-      "es-ES": "https://www.bing.com/search?q=d%c3%ada+internacional+del+guepardo&form=hpcapt&filters=HpDate%3a%2220261203_2300%22",
-      "ja-JP": "https://www.bing.com/search?q=%e5%9b%bd%e9%9a%9b%e3%83%81%e3%83%bc%e3%82%bf%e3%83%bc%e3%81%ae%e6%97%a5&form=hpcapt&filters=HpDate%3a%2220261203_1500%22",
-      "zh-CN": "https://www.bing.com/search?q=%e5%9b%bd%e9%99%85%e7%8c%8e%e8%b1%b9%e6%97%a5&form=hpcapt&mkt=zh-cn",
-      "en-IN": "https://www.bing.com/search?q=international+cheetah+day&form=hpcapt&filters=HpDate%3a%2220261203_1830%22"
+      "en-US": "https://www.bing.com/search?q=humpback+whales&form=hpcapt&filters=HpDate%3a%2220261120_0800%22",
+      "en-GB": "https://www.bing.com/search?q=humpback+whales&form=hpcapt&filters=HpDate%3a%2220261120_0000%22",
+      "en-CA": "https://www.bing.com/search?q=humpback+whales&form=hpcapt&filters=HpDate%3a%2220261120_0500%22",
+      "pt-BR": "https://www.bing.com/search?q=baleias-jubarte&form=hpcapt&mkt=pt-br"
     },
     "urlbases": {
-      "de-DE": "/th?id=OHR.CheetahLove_DE-DE0745931439",
-      "fr-FR": "/th?id=OHR.CheetahLove_FR-FR2952592865",
-      "it-IT": "/th?id=OHR.CheetahLove_IT-IT8909260700",
-      "es-ES": "/th?id=OHR.CheetahLove_ES-ES7886653547",
-      "ja-JP": "/th?id=OHR.CheetahLove_JA-JP7837288221",
-      "zh-CN": "/th?id=OHR.CheetahLove_ZH-CN3674247757",
-      "en-IN": "/th?id=OHR.CheetahLove_EN-IN8834942764"
+      "en-US": "/th?id=OHR.Megaptera_EN-US1728719939",
+      "en-GB": "/th?id=OHR.Megaptera_EN-GB2786065203",
+      "en-CA": "/th?id=OHR.Megaptera_EN-CA5111539661",
+      "pt-BR": "/th?id=OHR.Megaptera_PT-BR4336826763"
     }
   },
   "KnowledgeSculpture": {
